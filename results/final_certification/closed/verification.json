@@ -1,0 +1,30 @@
+{
+  "result": "PASS",
+  "rows": [
+    {
+      "city": "new_york",
+      "status": "OPTIMAL",
+      "objective": 49464,
+      "upper_bound": 49464,
+      "inherited_verified_scores": 17112,
+      "new_scores_recomputed": 46500,
+      "flat_universe_options_checked": 70106,
+      "selected_layouts_checked": 136,
+      "certificate_kind": "reduced_cost_integer_closure",
+      "result_sha256": "8578796e47ca937e0c92a6ee97526664520df1b2bc8c50c510f8a3d3fcd7f0a6"
+    },
+    {
+      "city": "paris",
+      "status": "OPTIMAL",
+      "objective": 47340,
+      "upper_bound": 47340,
+      "inherited_verified_scores": 15277,
+      "new_scores_recomputed": 56198,
+      "flat_universe_options_checked": 91642,
+      "selected_layouts_checked": 114,
+      "certificate_kind": "reduced_cost_integer_closure",
+      "result_sha256": "7836388fde4545069d071839aced583c30b5bbde552d15f66e9af264661d827d"
+    }
+  ],
+  "verifier_sha256": "461a51fad5f6115c1008ed6efca63b71eddf90039a3e2780eb1cfa829c2514d6"
+}

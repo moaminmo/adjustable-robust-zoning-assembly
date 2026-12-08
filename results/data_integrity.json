@@ -1,0 +1,79 @@
+{
+  "verified_raw_responses": 74,
+  "verified_raw_bytes": 97850563,
+  "nyc_mappluto_pluto_join": [
+    {
+      "borough": "MN",
+      "pluto_ids": 351,
+      "mappluto_ids": 351,
+      "matched": 351,
+      "pluto_only": [],
+      "mappluto_only": []
+    },
+    {
+      "borough": "BX",
+      "pluto_ids": 380,
+      "mappluto_ids": 380,
+      "matched": 380,
+      "pluto_only": [],
+      "mappluto_only": []
+    },
+    {
+      "borough": "BK",
+      "pluto_ids": 398,
+      "mappluto_ids": 398,
+      "matched": 398,
+      "pluto_only": [],
+      "mappluto_only": []
+    },
+    {
+      "borough": "QN",
+      "pluto_ids": 259,
+      "mappluto_ids": 258,
+      "matched": 258,
+      "pluto_only": [
+        "4137690102"
+      ],
+      "mappluto_only": []
+    },
+    {
+      "borough": "SI",
+      "pluto_ids": 283,
+      "mappluto_ids": 283,
+      "matched": 283,
+      "pluto_only": [],
+      "mappluto_only": []
+    }
+  ],
+  "nyc_totals": {
+    "pluto_rows": 1671,
+    "polygon_rows": 1672,
+    "unique_matched_bbl": 1646,
+    "valid_geometry": 1672,
+    "unverified_zoning_lots": 1672,
+    "capacity_eligible_count": 0,
+    "blocks": 45,
+    "roles": {
+      "development": 30,
+      "heldout": 15
+    },
+    "flags": {
+      "no_unique_pluto_match": 26,
+      "commercial_overlay": 206,
+      "heritage": 151,
+      "multiple_zones": 63,
+      "split_zone": 63,
+      "nonresidential_primary_zone": 41,
+      "special_district": 211
+    },
+    "topology_10ft": {
+      "edges": 2700,
+      "connected_sets_by_size": {
+        "1": 1672,
+        "2": 2700,
+        "3": 6628,
+        "4": 25619
+      }
+    }
+  }
+}

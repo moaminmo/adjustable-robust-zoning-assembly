@@ -1,0 +1,41 @@
+{
+  "registered_utc": "2026-10-23T08:09:54.587592+00:00",
+  "protocol_sha256": "25c02de2840f04728354dde40910b5d4df3b19e4e60612f95d39113f164dbf0e",
+  "code_sha256": {
+    "scripts\\benchmark_frontier_holdout.py": "0d2e95365f99b25241524c404a71ba10ce5fa33ffc331142b09f08f450ecc6f0",
+    "scripts\\benchmark_implicit.py": "b627eba6ea9b0dee653f7ccbaab828f2918f6fb777388d0a397059632eb382bf",
+    "scripts\\prepare_frontier_validation.py": "b43e811475e160d4ad29572a568416f8954a3bd74eb94a40fabc3dd596384f98",
+    "src\\geopolicy\\__init__.py": "cd3ba29175d00e65646f8bd394a3871851a7a7acc078e5a7be73727af11dd1b4",
+    "src\\geopolicy\\capacity.py": "76dc18e8fe8aa7432a5ac2b94e20b3c5933774b54d83fb2ab3893fbd65e6622c",
+    "src\\geopolicy\\column_generation.py": "f9d2dbd6f72c7d1d0ca5659ae94694d2593c60adba11a2cadb3e1e3ad97a6937",
+    "src\\geopolicy\\column_generation_anytime.py": "691a50ba01136eb64db71a617d50d6c784e9bf2c28d0bb0310c5c03305ed155f",
+    "src\\geopolicy\\column_generation_area.py": "17f67b9f2262b96e7763634a6e8d81252a51dbeeba5ba9d7a0ae9b65cb79234a",
+    "src\\geopolicy\\column_generation_frontier.py": "b79c6567d834d43f0811b09bfbd664572f5dd06da96fda52eb957add066a8004",
+    "src\\geopolicy\\completion.py": "3ecc4bc9dd091979a75002f46159ea1970f2177eeecfce917fac00ca65adc8dc",
+    "src\\geopolicy\\corner_geometry.py": "f94376977d45901f4b08773a4d7f809df47060a75e872f5f4c27d6c3e6b53fef",
+    "src\\geopolicy\\data.py": "584696160f7845840c6bae6dbb5836dedbb45797be072c13020fd20dfab9caca",
+    "src\\geopolicy\\decomposition.py": "f4281de6ace7dee11117a136f4bcae37e5a400f9b52013925768e0e2f6f3791b",
+    "src\\geopolicy\\fast_geometry.py": "8ca4ad1e9041a61911fc79e58f150a1c7f12d2829f308c14db526e8cf5f74567",
+    "src\\geopolicy\\geometry.py": "5a75e43d24c5697872fb15bb9479ee8c7fefcf2a6ec38b9fc7adc543ee31055c",
+    "src\\geopolicy\\inverse_columns.py": "c62078afce1d5dfa0c9ddf08c668e516c7c4356feb247c3dfcc514844d2e5bbb",
+    "src\\geopolicy\\lazy_geometry.py": "dc860f87cc2f90e2f402b671afebb672648b6abdee9aea28e112845367f6cf6e",
+    "src\\geopolicy\\local_frontiers.py": "5316765160d51ffdea5086fd61cddc6c417cfee7ccd140ed7744e7de7180ecb1",
+    "src\\geopolicy\\optimization.py": "685c9104aeeb2967dd02e9b2309e3f8d1db05db5ea7c5ade4a12bee2fa99f4f7",
+    "src\\geopolicy\\research.py": "54a2bd66b8d5705e02ba6ad482dbbe2752396f5cfc60b5554b82092ab0207a95",
+    "src\\geopolicy\\robust_policy.py": "48a43adff32d8d17cd67bf3df70f0abc369ba6e0163ba32cb926cac4a15df337",
+    "src\\geopolicy\\screening.py": "c7acca70c01964eb34ebe3ac65aa08c626f7c0e9c7d8e3bfab61b3e8772d8710",
+    "src\\geopolicy\\support_bounds.py": "075abd837712c1f9dc791385a878ea9acdcba37ac653c5083c070fd899bbaeb7",
+    "src\\geopolicy\\topology.py": "8f288e22b5d88eb3984857baea9a5e0a733aca6148ccca3af52c7fd8fbac1043"
+  },
+  "environment": {
+    "python": "3.14.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.4.1",
+      "shapely": "2.2.0",
+      "ortools": "9.15.6755",
+      "pyproj": "3.8.0",
+      "psutil": "7.2.2"
+    }
+  }
+}

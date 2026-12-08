@@ -1,0 +1,9 @@
+{
+  "role": "Equal per-borough allocation comparison against pooled Q = 10, D = 20",
+  "global_Q": 10,
+  "global_D": 20,
+  "local_Q": 2,
+  "local_D": 4,
+  "policy_budget": 10,
+  "rule": "Equal local ceilings (q <= 2, d <= 4) across all five boroughs"
+}

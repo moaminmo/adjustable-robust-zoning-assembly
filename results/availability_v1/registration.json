@@ -1,0 +1,29 @@
+{
+  "registered_utc": "2026-10-23T08:49:03.138623+00:00",
+  "protocol": {
+    "version": "availability_v1",
+    "groups": [
+      "development",
+      "relative_small",
+      "relative_middle",
+      "relative_large"
+    ],
+    "attribute_informed_far": true,
+    "target": "25 percent above certified attribute-informed nominal baseline",
+    "exposure_caps": [
+      20,
+      null
+    ],
+    "unit_area_sqm": 80,
+    "unavailable_physical_parcels": 1,
+    "common_policy": true,
+    "project_recourse": true,
+    "geometry": "Same verified finite catalogue, clearance/floor scenarios and declared FAR-pooling assumption.",
+    "scope": "Unavailable physical parcels, not owner counts, consent probabilities or market predictions. Conditional planning model; no legal capacity assertion.",
+    "selection_role": "Outcome-defined targets follow earlier registered baselines; new availability outcomes on previously seen geography, not a new untouched validation cohort."
+  },
+  "source_sha256": {
+    "scripts\\availability_study.py": "affc45c0c00176e064323004f08402619bbca6d38586cb757c3bb8f0e032971b",
+    "src\\geopolicy\\availability.py": "bba3f4b48b53c63182a56ad9360111d41b52522daa2a12cbc4cadaabc44d5eb7"
+  }
+}

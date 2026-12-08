@@ -1,0 +1,16 @@
+{
+  "protocol": {
+    "cases": "All eight availability_v1 nominal policies, unchanged targets",
+    "methods": [
+      "slack",
+      "hitting"
+    ],
+    "time_limit_seconds": 60,
+    "order": "Alternating paired order by row",
+    "primary": "Iteration counts and cardinality intervals",
+    "timing": "Descriptive shared process/workstation only; no timing significance or broad solver superiority claim."
+  },
+  "registered_utc": "2026-10-23T09:12:34.507367+00:00",
+  "source_sha256": "4e1a0108764cd17e091c9365f38b0c0539de0a868ccc9c4e1f0746e20b2731ab",
+  "script_sha256": "c2b56a418eca18ef3318f62abe77ef98455972c1eed7d4c15daa00ec1df5dfd7"
+}
