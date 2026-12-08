@@ -1,0 +1,2810 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859770933452,
+                40.868146630287
+              ],
+              [
+                -73.859779545062,
+                40.867874065132
+              ],
+              [
+                -73.859865225922,
+                40.867875587852
+              ],
+              [
+                -73.859856615547,
+                40.868148172688
+              ],
+              [
+                -73.859770933452,
+                40.868146630287
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530002",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2354.767929239088,
+        "perimeter_ft": 246.0856656758443,
+        "rectangularity": 0.9998915701998401,
+        "compactness": 0.4886358671655686,
+        "pluto": {
+          "bbl": "2045530002.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "2",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2410",
+          "lotfront": "24.0000000",
+          "lotdepth": "100.0500000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3368",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8680014",
+          "longitude": "-73.8598173",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859856615547,
+                40.868148172688
+              ],
+              [
+                -73.859865225922,
+                40.867875587852
+              ],
+              [
+                -73.85995458677,
+                40.867877175402
+              ],
+              [
+                -73.859945974867,
+                40.868149780619
+              ],
+              [
+                -73.859856615547,
+                40.868148172688
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530003",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2456.0461851118753,
+        "perimeter_ft": 248.13568561835538,
+        "rectangularity": 0.9998870697623722,
+        "compactness": 0.5012656439943203,
+        "pluto": {
+          "bbl": "2045530003.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "3",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2410",
+          "lotfront": "24.0000000",
+          "lotdepth": "100.0500000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3368",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8680042",
+          "longitude": "-73.8599077",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.85999877579,
+                40.868150730725
+              ],
+              [
+                -73.859945974867,
+                40.868149780619
+              ],
+              [
+                -73.85995458677,
+                40.867877175402
+              ],
+              [
+                -73.860101067895,
+                40.867879777906
+              ],
+              [
+                -73.860098205125,
+                40.867970380259
+              ],
+              [
+                -73.860095344255,
+                40.868060955209
+              ],
+              [
+                -73.860092455596,
+                40.868152416859
+              ],
+              [
+                -73.85999877579,
+                40.868150730725
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530004",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 4026.3893429125665,
+        "perimeter_ft": 279.7613733727567,
+        "rectangularity": 0.9998233064593932,
+        "compactness": 0.6464726101130398,
+        "pluto": {
+          "bbl": "2045530004.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "4",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "4477",
+          "lotfront": "44.5800000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3368",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8680044",
+          "longitude": "-73.8600234",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860098205125,
+                40.867970380259
+              ],
+              [
+                -73.860101067895,
+                40.867879777906
+              ],
+              [
+                -73.860371410677,
+                40.867884580478
+              ],
+              [
+                -73.860368547219,
+                40.867975244669
+              ],
+              [
+                -73.860098205125,
+                40.867970380259
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530006",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2470.457934706058,
+        "perimeter_ft": 215.64686998912242,
+        "rectangularity": 0.9995362191626112,
+        "compactness": 0.6675764527681717,
+        "pluto": {
+          "bbl": "2045530006.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "6",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3325",
+          "lotfront": "33.3300000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2016",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8679168",
+          "longitude": "-73.8602369",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860095344255,
+                40.868060955209
+              ],
+              [
+                -73.860098205125,
+                40.867970380259
+              ],
+              [
+                -73.860368547219,
+                40.867975244669
+              ],
+              [
+                -73.860365686718,
+                40.868065819626
+              ],
+              [
+                -73.860095344255,
+                40.868060955209
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530008",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2468.8721539017833,
+        "perimeter_ft": 215.60459424653314,
+        "rectangularity": 0.9998793952006315,
+        "compactness": 0.6674095914498038,
+        "pluto": {
+          "bbl": "2045530008.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "8",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2494",
+          "lotfront": "33.3300000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2004",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8680074",
+          "longitude": "-73.8602331",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860092455596,
+                40.868152416859
+              ],
+              [
+                -73.860095344255,
+                40.868060955209
+              ],
+              [
+                -73.860365686718,
+                40.868065819626
+              ],
+              [
+                -73.860362797504,
+                40.868157281282
+              ],
+              [
+                -73.860092455596,
+                40.868152416859
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530009",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2493.0375065721973,
+        "perimeter_ft": 216.25064695582142,
+        "rectangularity": 0.9998772845729069,
+        "compactness": 0.6699213913071804,
+        "pluto": {
+          "bbl": "2045530009.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "9",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2494",
+          "lotfront": "33.3300000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2004",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8681007",
+          "longitude": "-73.8602293",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859994380675,
+                40.868289855739
+              ],
+              [
+                -73.85999877579,
+                40.868150730725
+              ],
+              [
+                -73.860092455596,
+                40.868152416859
+              ],
+              [
+                -73.860362797504,
+                40.868157281282
+              ],
+              [
+                -73.860358403152,
+                40.868296405607
+              ],
+              [
+                -73.859994380675,
+                40.868289855739
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530010",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 5106.304580473497,
+        "perimeter_ft": 302.8261380618657,
+        "rectangularity": 0.9998581460220342,
+        "compactness": 0.6997289847023135,
+        "pluto": {
+          "bbl": "2045530010.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "10",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "5100",
+          "lotfront": "51.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "2880",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8682131",
+          "longitude": "-73.8601784",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859989910143,
+                40.868431380886
+              ],
+              [
+                -73.859992159334,
+                40.868360160207
+              ],
+              [
+                -73.859994380675,
+                40.868289855739
+              ],
+              [
+                -73.860358403152,
+                40.868296405607
+              ],
+              [
+                -73.860353933393,
+                40.868437931471
+              ],
+              [
+                -73.859989910143,
+                40.868431380886
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530012",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 5194.4312665534,
+        "perimeter_ft": 304.5760751284441,
+        "rectangularity": 0.9998587080949761,
+        "compactness": 0.7036493587200477,
+        "pluto": {
+          "bbl": "2045530012.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "12",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "5100",
+          "lotfront": "51.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2008",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8683531",
+          "longitude": "-73.8601745",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860353933393,
+                40.868437931471
+              ],
+              [
+                -73.860349513227,
+                40.868577870121
+              ],
+              [
+                -73.859985489211,
+                40.868571320225
+              ],
+              [
+                -73.859989910143,
+                40.868431380886
+              ],
+              [
+                -73.860353933393,
+                40.868437931471
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530014",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 5136.197913386981,
+        "perimeter_ft": 303.4196956396012,
+        "rectangularity": 0.9998581334366347,
+        "compactness": 0.7010743489474901,
+        "pluto": {
+          "bbl": "2045530014.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "14",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "5100",
+          "lotfront": "51.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "1.7500000",
+          "unitsres": "3",
+          "bldgarea": "2894",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8684958",
+          "longitude": "-73.8601706",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859981195183,
+                40.868707247622
+              ],
+              [
+                -73.859983278738,
+                40.868641289542
+              ],
+              [
+                -73.859985489211,
+                40.868571320225
+              ],
+              [
+                -73.860349513227,
+                40.868577870121
+              ],
+              [
+                -73.860345219018,
+                40.86871379753
+              ],
+              [
+                -73.859981195183,
+                40.868707247622
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530016",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 4988.954513592746,
+        "perimeter_ft": 300.49543987086184,
+        "rectangularity": 0.9998627464137363,
+        "compactness": 0.6942943589943863,
+        "pluto": {
+          "bbl": "2045530016.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "16",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "5100",
+          "lotfront": "51.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "1.6700000",
+          "unitsres": "2",
+          "bldgarea": "1020",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8686331",
+          "longitude": "-73.8601667",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859979062088,
+                40.86877475216
+              ],
+              [
+                -73.859981195183,
+                40.868707247622
+              ],
+              [
+                -73.860345219018,
+                40.86871379753
+              ],
+              [
+                -73.860343088142,
+                40.868781302779
+              ],
+              [
+                -73.859979062088,
+                40.86877475216
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530018",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2477.640123141664,
+        "perimeter_ft": 250.62335539718632,
+        "rectangularity": 0.9999290238302997,
+        "compactness": 0.49568412384811705,
+        "pluto": {
+          "bbl": "2045530018.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "18",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2542",
+          "lotfront": "25.4200000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "2730",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8687346",
+          "longitude": "-73.8601629",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859976700826,
+                40.868849511208
+              ],
+              [
+                -73.859979062088,
+                40.86877475216
+              ],
+              [
+                -73.860343088142,
+                40.868781302779
+              ],
+              [
+                -73.860340726365,
+                40.868856061131
+              ],
+              [
+                -73.859976700826,
+                40.868849511208
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530019",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2743.881254127337,
+        "perimeter_ft": 255.91082889999552,
+        "rectangularity": 0.9999211165481872,
+        "compactness": 0.5264993624982516,
+        "pluto": {
+          "bbl": "2045530019.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "19",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2542",
+          "lotfront": "25.5000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "2730",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8688060",
+          "longitude": "-73.8601591",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.85997427411,
+                40.868926340161
+              ],
+              [
+                -73.859976700826,
+                40.868849511208
+              ],
+              [
+                -73.860340726365,
+                40.868856061131
+              ],
+              [
+                -73.860338300068,
+                40.868932890794
+              ],
+              [
+                -73.85997427411,
+                40.868926340161
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530020",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2819.8753082743833,
+        "perimeter_ft": 257.41980927630095,
+        "rectangularity": 0.9999202657022954,
+        "compactness": 0.5347562145728466,
+        "pluto": {
+          "bbl": "2045530020.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "20",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2542",
+          "lotfront": "25.5000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "1.0000000",
+          "unitsres": "1",
+          "bldgarea": "1728",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8688828",
+          "longitude": "-73.8601589",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859972189597,
+                40.868992305264
+              ],
+              [
+                -73.85997427411,
+                40.868926340161
+              ],
+              [
+                -73.860338300068,
+                40.868932890794
+              ],
+              [
+                -73.860336216842,
+                40.868998855905
+              ],
+              [
+                -73.859972189597,
+                40.868992305264
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530021",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2421.128734832232,
+        "perimeter_ft": 249.50129426133626,
+        "rectangularity": 0.9999340209019918,
+        "compactness": 0.4887447895707877,
+        "pluto": {
+          "bbl": "2045530021.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "21",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "11",
+          "lotarea": "2542",
+          "lotfront": "25.4200000",
+          "lotdepth": "100.0000000",
+          "unitsres": "0",
+          "bldgarea": "0",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8689542",
+          "longitude": "-73.8601552",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859970022713,
+                40.869060902366
+              ],
+              [
+                -73.859972189597,
+                40.868992305264
+              ],
+              [
+                -73.860336216842,
+                40.868998855905
+              ],
+              [
+                -73.860334049407,
+                40.869067453013
+              ],
+              [
+                -73.859970022713,
+                40.869060902366
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530022",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2517.7315360573575,
+        "perimeter_ft": 251.4197282746916,
+        "rectangularity": 0.9999310096981177,
+        "compactness": 0.5005190117240347,
+        "pluto": {
+          "bbl": "2045530022.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "22",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2542",
+          "lotfront": "25.5000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "bldgarea": "1920",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8690200",
+          "longitude": "-73.8601550",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859967751716,
+                40.869132785602
+              ],
+              [
+                -73.859968183126,
+                40.869119121829
+              ],
+              [
+                -73.859970022713,
+                40.869060902366
+              ],
+              [
+                -73.860334049407,
+                40.869067453013
+              ],
+              [
+                -73.860331777878,
+                40.869139336255
+              ],
+              [
+                -73.859967751716,
+                40.869132785602
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530023",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2638.337571303229,
+        "perimeter_ft": 253.81444424223196,
+        "rectangularity": 0.9999273285475782,
+        "compactness": 0.5146447643854917,
+        "pluto": {
+          "bbl": "2045530023.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "23",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2525",
+          "lotfront": "25.5000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2016",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8690914",
+          "longitude": "-73.8601513",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860059370266,
+                40.869199756731
+              ],
+              [
+                -73.860059321562,
+                40.869201348158
+              ],
+              [
+                -73.859965639353,
+                40.869199662699
+              ],
+              [
+                -73.859967751716,
+                40.869132785602
+              ],
+              [
+                -73.860331777878,
+                40.869139336255
+              ],
+              [
+                -73.860329717356,
+                40.869204621232
+              ],
+              [
+                -73.860059370266,
+                40.869199756731
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530024",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2411.199722182819,
+        "perimeter_ft": 250.16575130641542,
+        "rectangularity": 0.982257729783065,
+        "compactness": 0.48415825761302156,
+        "pluto": {
+          "bbl": "2045530024.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "24",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2525",
+          "lotfront": "24.9200000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "2100",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8691600",
+          "longitude": "-73.8601475",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860057587259,
+                40.869256195765
+              ],
+              [
+                -73.860059321562,
+                40.869201348158
+              ],
+              [
+                -73.860059370266,
+                40.869199756731
+              ],
+              [
+                -73.860329717356,
+                40.869204621232
+              ],
+              [
+                -73.860327934578,
+                40.86926106027
+              ],
+              [
+                -73.860057587259,
+                40.869256195765
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530025",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 1538.3988431194598,
+        "perimeter_ft": 190.7233563444674,
+        "rectangularity": 0.9999209149881275,
+        "compactness": 0.5314605675812843,
+        "pluto": {
+          "bbl": "2045530025.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "25",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1500",
+          "lotfront": "20.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "2100",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8692205",
+          "longitude": "-73.8601944",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860055909332,
+                40.86930932337
+              ],
+              [
+                -73.860057587259,
+                40.869256195765
+              ],
+              [
+                -73.860327934578,
+                40.86926106027
+              ],
+              [
+                -73.860326255942,
+                40.869314187878
+              ],
+              [
+                -73.860055909332,
+                40.86930932337
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530026",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 1448.1386025864253,
+        "perimeter_ft": 188.30943958287477,
+        "rectangularity": 0.99992818657664,
+        "compactness": 0.5131871966800776,
+        "pluto": {
+          "bbl": "2045530026.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "26",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1500",
+          "lotfront": "20.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "2100",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8692753",
+          "longitude": "-73.8601907",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860054100511,
+                40.869366590788
+              ],
+              [
+                -73.860055909332,
+                40.86930932337
+              ],
+              [
+                -73.860326255942,
+                40.869314187878
+              ],
+              [
+                -73.860324447353,
+                40.869371455299
+              ],
+              [
+                -73.860054100511,
+                40.869366590788
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530027",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 1560.9777304174322,
+        "perimeter_ft": 191.32663925679003,
+        "rectangularity": 0.9999240516241236,
+        "compactness": 0.535865361873886,
+        "pluto": {
+          "bbl": "2045530027.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "27",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1500",
+          "lotfront": "20.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "2100",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8693302",
+          "longitude": "-73.8601905",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860052429531,
+                40.869419493555
+              ],
+              [
+                -73.860054100511,
+                40.869366590788
+              ],
+              [
+                -73.860324447353,
+                40.869371455299
+              ],
+              [
+                -73.860322776588,
+                40.86942435807
+              ],
+              [
+                -73.860052429531,
+                40.869419493555
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530028",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 1442.0074483729566,
+        "perimeter_ft": 188.14529879385327,
+        "rectangularity": 0.9999297890462049,
+        "compactness": 0.5119064782027418,
+        "pluto": {
+          "bbl": "2045530028.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "28",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1500",
+          "lotfront": "20.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "2100",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8693851",
+          "longitude": "-73.8601904",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.85986722567,
+                40.869472401247
+              ],
+              [
+                -73.859875892661,
+                40.869198047288
+              ],
+              [
+                -73.859965639353,
+                40.869199662699
+              ],
+              [
+                -73.860059321562,
+                40.869201348158
+              ],
+              [
+                -73.860057587259,
+                40.869256195765
+              ],
+              [
+                -73.860055909332,
+                40.86930932337
+              ],
+              [
+                -73.860054100511,
+                40.869366590788
+              ],
+              [
+                -73.860052429531,
+                40.869419493555
+              ],
+              [
+                -73.860050653477,
+                40.869475702128
+              ],
+              [
+                -73.85986722567,
+                40.869472401247
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530029",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 5073.929358473677,
+        "perimeter_ft": 301.46577216686325,
+        "rectangularity": 0.9998527024482122,
+        "compactness": 0.7015817120219963,
+        "pluto": {
+          "bbl": "2045530029.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "29",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "5000",
+          "lotfront": "50.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "2",
+          "bldgarea": "2744",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8693272",
+          "longitude": "-73.8599628",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859811395442,
+                40.869196886881
+              ],
+              [
+                -73.859875892661,
+                40.869198047288
+              ],
+              [
+                -73.85986722567,
+                40.869472401247
+              ],
+              [
+                -73.859802727261,
+                40.869471240131
+              ],
+              [
+                -73.859811395442,
+                40.869196886881
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530031",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 1784.118923126844,
+        "perimeter_ft": 235.66024077159446,
+        "rectangularity": 0.9999438595830733,
+        "compactness": 0.4037021194329231,
+        "pluto": {
+          "bbl": "2045530031.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "31",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1900",
+          "lotfront": "19.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1776",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8693243",
+          "longitude": "-73.8598398",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859802727261,
+                40.869471240131
+              ],
+              [
+                -73.859731590659,
+                40.869469959893
+              ],
+              [
+                -73.859740258209,
+                40.869195605945
+              ],
+              [
+                -73.859811395442,
+                40.869196886881
+              ],
+              [
+                -73.859802727261,
+                40.869471240131
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530032",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 1967.768116653491,
+        "perimeter_ft": 239.3337194016485,
+        "rectangularity": 0.9999406124264846,
+        "compactness": 0.4316939908646376,
+        "pluto": {
+          "bbl": "2045530032.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "32",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1900",
+          "lotfront": "19.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1604",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8693242",
+          "longitude": "-73.8597711",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859731590659,
+                40.869469959893
+              ],
+              [
+                -73.859666336989,
+                40.869468785136
+              ],
+              [
+                -73.859675005732,
+                40.869194431896
+              ],
+              [
+                -73.859740258209,
+                40.869195605945
+              ],
+              [
+                -73.859731590659,
+                40.869469959893
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530033",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 1805.0107875828153,
+        "perimeter_ft": 236.07813414478758,
+        "rectangularity": 0.9999432730211626,
+        "compactness": 0.4069847514304293,
+        "pluto": {
+          "bbl": "2045530033.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "33",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1900",
+          "lotfront": "19.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1604",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8693214",
+          "longitude": "-73.8597025",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859603713934,
+                40.86919314858
+              ],
+              [
+                -73.859675005732,
+                40.869194431896
+              ],
+              [
+                -73.859666336989,
+                40.869468785136
+              ],
+              [
+                -73.859595379952,
+                40.869467508546
+              ],
+              [
+                -73.859603713934,
+                40.86919314858
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530034",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 1967.4221236721069,
+        "perimeter_ft": 239.32682025354697,
+        "rectangularity": 0.9976489963738605,
+        "compactness": 0.43164297117566214,
+        "pluto": {
+          "bbl": "2045530034.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "34",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1800",
+          "lotfront": "18.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1776",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8693213",
+          "longitude": "-73.8596338",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859968183126,
+                40.869119121829
+              ],
+              [
+                -73.859967751716,
+                40.869132785602
+              ],
+              [
+                -73.859965639353,
+                40.869199662699
+              ],
+              [
+                -73.859875892661,
+                40.869198047288
+              ],
+              [
+                -73.859811395442,
+                40.869196886881
+              ],
+              [
+                -73.859740258209,
+                40.869195605945
+              ],
+              [
+                -73.859675005732,
+                40.869194431896
+              ],
+              [
+                -73.859603713934,
+                40.86919314858
+              ],
+              [
+                -73.85960616096,
+                40.869112606194
+              ],
+              [
+                -73.859968183126,
+                40.869119121829
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530035",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2939.4212655400643,
+        "perimeter_ft": 258.9889045474755,
+        "rectangularity": 0.9998618305017049,
+        "compactness": 0.5506927747472222,
+        "pluto": {
+          "bbl": "2045530035.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "35",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2950",
+          "lotfront": "29.5000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3076",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8691459",
+          "longitude": "-73.8597860",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.85960616096,
+                40.869112606194
+              ],
+              [
+                -73.859607929595,
+                40.869054385948
+              ],
+              [
+                -73.859970022713,
+                40.869060902366
+              ],
+              [
+                -73.859968183126,
+                40.869119121829
+              ],
+              [
+                -73.85960616096,
+                40.869112606194
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530036",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2125.2687005331627,
+        "perimeter_ft": 242.7656101290463,
+        "rectangularity": 0.9998965556211957,
+        "compactness": 0.45315771683557776,
+        "pluto": {
+          "bbl": "2045530036.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "36",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2150",
+          "lotfront": "21.5000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3076",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8690772",
+          "longitude": "-73.8597897",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859607929595,
+                40.869054385948
+              ],
+              [
+                -73.859612016049,
+                40.868919820744
+              ],
+              [
+                -73.85997427411,
+                40.868926340161
+              ],
+              [
+                -73.859972189597,
+                40.868992305264
+              ],
+              [
+                -73.859970022713,
+                40.869060902366
+              ],
+              [
+                -73.859607929595,
+                40.869054385948
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530037",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 4913.743086625827,
+        "perimeter_ft": 298.47665849420804,
+        "rectangularity": 0.9997704601439591,
+        "compactness": 0.6931090375743006,
+        "pluto": {
+          "bbl": "2045530037.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "37",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "5100",
+          "lotfront": "51.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2976",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8689812",
+          "longitude": "-73.8597899",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859612016049,
+                40.868919820744
+              ],
+              [
+                -73.85961867268,
+                40.868700722985
+              ],
+              [
+                -73.859981195183,
+                40.868707247622
+              ],
+              [
+                -73.859979062088,
+                40.86877475216
+              ],
+              [
+                -73.859976700826,
+                40.868849511208
+              ],
+              [
+                -73.85997427411,
+                40.868926340161
+              ],
+              [
+                -73.859612016049,
+                40.868919820744
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530039",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 8005.2645729513,
+        "perimeter_ft": 360.2092760417197,
+        "rectangularity": 0.9996320526829111,
+        "compactness": 0.775310684328975,
+        "pluto": {
+          "bbl": "2045530039.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "39",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "7642",
+          "lotfront": "76.5000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "bldgarea": "2021",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8688028",
+          "longitude": "-73.8597976",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859983278738,
+                40.868641289542
+              ],
+              [
+                -73.859981195183,
+                40.868707247622
+              ],
+              [
+                -73.85961867268,
+                40.868700722985
+              ],
+              [
+                -73.859620676071,
+                40.868634763407
+              ],
+              [
+                -73.859983278738,
+                40.868641289542
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530042",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2411.146356353145,
+        "perimeter_ft": 248.68703392235363,
+        "rectangularity": 0.9998893868505981,
+        "compactness": 0.48992223665593027,
+        "pluto": {
+          "bbl": "2045530042.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "42",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2550",
+          "lotfront": "25.5000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "2958",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8686601",
+          "longitude": "-73.8598015",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859620676071,
+                40.868634763407
+              ],
+              [
+                -73.859622801773,
+                40.868564792589
+              ],
+              [
+                -73.859985489211,
+                40.868571320225
+              ],
+              [
+                -73.859983278738,
+                40.868641289542
+              ],
+              [
+                -73.859620676071,
+                40.868634763407
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530043",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2558.3630755124677,
+        "perimeter_ft": 251.65658478575898,
+        "rectangularity": 0.9998823141343106,
+        "compactness": 0.5076395439808896,
+        "pluto": {
+          "bbl": "2045530043.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "43",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2550",
+          "lotfront": "25.5000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "2958",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8685942",
+          "longitude": "-73.8598052",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859989910143,
+                40.868431380886
+              ],
+              [
+                -73.859985489211,
+                40.868571320225
+              ],
+              [
+                -73.859622801773,
+                40.868564792589
+              ],
+              [
+                -73.859627053166,
+                40.868424850246
+              ],
+              [
+                -73.859989910143,
+                40.868431380886
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530044",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 5118.554007370664,
+        "perimeter_ft": 302.7275543530165,
+        "rectangularity": 0.9997650987919001,
+        "compactness": 0.7018644559702769,
+        "pluto": {
+          "bbl": "2045530044.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "44",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "5100",
+          "lotfront": "51.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "bldgarea": "1800",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8684872",
+          "longitude": "-73.8598055",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859992159334,
+                40.868360160207
+              ],
+              [
+                -73.859989910143,
+                40.868431380886
+              ],
+              [
+                -73.859627053166,
+                40.868424850246
+              ],
+              [
+                -73.859629216668,
+                40.868353628064
+              ],
+              [
+                -73.859992159334,
+                40.868360160207
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530046",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2605.9547763074747,
+        "perimeter_ft": 252.7102710547457,
+        "rectangularity": 0.9998813155737699,
+        "compactness": 0.5127798507205443,
+        "pluto": {
+          "bbl": "2045530046.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "46",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2567",
+          "lotfront": "25.8400000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2876",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8683829",
+          "longitude": "-73.8598093",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859629216668,
+                40.868353628064
+              ],
+              [
+                -73.859631353242,
+                40.868283322094
+              ],
+              [
+                -73.859994380675,
+                40.868289855739
+              ],
+              [
+                -73.859992159334,
+                40.868360160207
+              ],
+              [
+                -73.859629216668,
+                40.868353628064
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530047",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 2573.038573488364,
+        "perimeter_ft": 252.08984634982812,
+        "rectangularity": 0.9998827569765576,
+        "compactness": 0.5087980683590719,
+        "pluto": {
+          "bbl": "2045530047.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "47",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2567",
+          "lotfront": "25.1600000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2184",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8683115",
+          "longitude": "-73.8598131",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859631353242,
+                40.868283322094
+              ],
+              [
+                -73.859635578814,
+                40.868144194076
+              ],
+              [
+                -73.859770933452,
+                40.868146630287
+              ],
+              [
+                -73.859856615547,
+                40.868148172688
+              ],
+              [
+                -73.859945974867,
+                40.868149780619
+              ],
+              [
+                -73.85999877579,
+                40.868150730725
+              ],
+              [
+                -73.859994380675,
+                40.868289855739
+              ],
+              [
+                -73.859631353242,
+                40.868283322094
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530048",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 5093.554663728363,
+        "perimeter_ft": 302.32296917762096,
+        "rectangularity": 0.9997643715375953,
+        "compactness": 0.7003071281925727,
+        "pluto": {
+          "bbl": "2045530048.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "48",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "5100",
+          "lotfront": "51.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2496",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8682072",
+          "longitude": "-73.8598169",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.859643836843,
+                40.867872333954
+              ],
+              [
+                -73.859644832319,
+                40.867871671167
+              ],
+              [
+                -73.859779545062,
+                40.867874065132
+              ],
+              [
+                -73.859770933452,
+                40.868146630287
+              ],
+              [
+                -73.859635578814,
+                40.868144194076
+              ],
+              [
+                -73.859643836843,
+                40.867872333954
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530101",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 3724.1222620916315,
+        "perimeter_ft": 273.4930753954858,
+        "rectangularity": 0.9987136576654568,
+        "compactness": 0.6256639391547446,
+        "pluto": {
+          "bbl": "2045530101.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "101",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "3791",
+          "lotfront": "37.4500000",
+          "lotdepth": "100.0500000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3368",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8679985",
+          "longitude": "-73.8597089",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.860050653477,
+                40.869475702128
+              ],
+              [
+                -73.860052429531,
+                40.869419493555
+              ],
+              [
+                -73.860322776588,
+                40.86942435807
+              ],
+              [
+                -73.860321000764,
+                40.869480565945
+              ],
+              [
+                -73.860050653477,
+                40.869475702128
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2045530128",
+        "block_key": "BX_4553",
+        "borough": "BX",
+        "block": "4553",
+        "stratum": "relative_middle",
+        "role": "heldout",
+        "area_sqft": 1532.1068104054793,
+        "perimeter_ft": 190.5546085799062,
+        "rectangularity": 0.999916704645445,
+        "compactness": 0.5302247472132551,
+        "pluto": {
+          "bbl": "2045530128.00000000",
+          "borough": "BX",
+          "block": "4553",
+          "lot": "128",
+          "cd": "211",
+          "bct2020": "2034200",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1500",
+          "lotfront": "20.5800000",
+          "lotdepth": "75.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "2100",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.8694400",
+          "longitude": "-73.8601867",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

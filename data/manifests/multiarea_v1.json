@@ -1,0 +1,295 @@
+{
+  "sources": [
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27MN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_MN_a776bed6e2e342c349d5.json",
+      "retrieved_utc": "2026-10-22T15:15:37.249076+00:00",
+      "sha256": "06be75303cde9d42a635fd31624b68ff7cf990de68322a66f6bf3f812416abeb",
+      "bytes": 89994,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNWUGExTXR5N0ItRDJ0cmVfVDNvVkNvRzVKWW8---gziqnnLlNz7A6N1AWWjaexMIcYBTXbw--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BX%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_BX_19b39afb1396acae6a14.json",
+      "retrieved_utc": "2026-10-22T15:15:43.450542+00:00",
+      "sha256": "937373f3d7f1f0f9276c227a0b2d41ebcfbd0568a62b417d3258c8c94291a680",
+      "bytes": 282412,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNnZ0NKNFhnODVnb1VCN0dvOXFEdl9zRG5tSUU---gziowBWya_p4sWLld-ijFLN4Yz5x6TA--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BK%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_BK_99267c63df0d3acb1c93.json",
+      "retrieved_utc": "2026-10-22T15:15:38.667960+00:00",
+      "sha256": "9c2b987f50890f023737825966e23b301d42ca4fdff09256140ea40236277c0d",
+      "bytes": 799749,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTMtYVdKcEx2M3lubWUyMGs3ckU3MUtNU0k3aDQ---gzioVylK-0azxrEwrq9Bwz7OhaUxrZg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27QN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_QN_aba335c9cca16f7a708c.json",
+      "retrieved_utc": "2026-10-22T15:15:42.604623+00:00",
+      "sha256": "bad2b8d84e43643c29155787324f39a4827ad72645ec286650ee4ab8a0045212",
+      "bytes": 1323375,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNXcncyUF9ER2QzdV9oZjdGQU5BWVlGYlFvcHM---gzio27n35Ljz5hffR6IIM-TUiqWjSTw--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27SI%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_SI_4edda3490cd3248366be.json",
+      "retrieved_utc": "2026-10-22T15:15:47.988602+00:00",
+      "sha256": "120aa0eba8a002cff51607b4b8fa0202fb88f80eba979ea15302ddb12b5bc5ff",
+      "bytes": 414794,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTM2S080SU04enNldzVTYThvZ2pHYThPbTdPbkk---gzirzU9nY_OSO66i_qjMNTAvnwkNUxg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Cborough%2Cblock%2Clot%2Ccd%2Cbct2020%2Cversion%2Czonedist1%2Czonedist2%2Czonedist3%2Czonedist4%2Coverlay1%2Coverlay2%2Cspdist1%2Cspdist2%2Cspdist3%2Csplitzone%2Cltdheight%2Clanduse%2Clotarea%2Clotfront%2Clotdepth%2Cnumfloors%2Cunitsres%2Cbldgarea%2Cresidfar%2Ccondono%2Clandmark%2Chistdist%2Cownertype%2Ceasements%2Clatitude%2Clongitude%2Cirrlotcode%2Clottype&%24where=borough%3D%27MN%27+AND+block+in%28592%2C612%2C437%2C2045%2C519%2C2125%2C2136%2C1844%2C2011%29&%24order=bbl&%24limit=20000",
+      "file": "pluto_MN_5139477a700f87471f8b.json",
+      "retrieved_utc": "2026-10-22T15:15:52.495804+00:00",
+      "sha256": "00ce1ee6553d8aeb55a6f59d4dc9ff75f2c0177f1b129d6edf2d59fe4adcd158",
+      "bytes": 157220,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNDS0EyVnhQbDNjRk83Y19SMmtJYWh5eE1SSDg---gzio6E7v30O_-Oohs6um8tT3LZj38hg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cboro%2Cblock%2Clot%2Cthe_geom%2Ccondo_flag%2Cair_lot_flag%2Csub_lot_flag%2Ceasement_flag%2Ceffective_tax_year&%24where=boro%3D%271%27+AND+block+in%28592%2C612%2C437%2C2045%2C519%2C2125%2C2136%2C1844%2C2011%29&%24order=bbl&%24limit=20000",
+      "file": "tax_MN_9c6de3fd67e0196c2e12.json",
+      "retrieved_utc": "2026-10-22T15:15:56.535278+00:00",
+      "sha256": "3b16a3bfbdf205c86d92f8c91f4e6ebd200f9b968dca79fde4ac3bc24ac4a59b",
+      "bytes": 130113,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2TjlqNi0wSXQzWERsdGdRdjhuWWRrN2FtQnN3---gzipGQQNMGlBbFcU4nELtsvLkaglUv4--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Cborough%2Cblock%2Clot%2Ccd%2Cbct2020%2Cversion%2Czonedist1%2Czonedist2%2Czonedist3%2Czonedist4%2Coverlay1%2Coverlay2%2Cspdist1%2Cspdist2%2Cspdist3%2Csplitzone%2Cltdheight%2Clanduse%2Clotarea%2Clotfront%2Clotdepth%2Cnumfloors%2Cunitsres%2Cbldgarea%2Cresidfar%2Ccondono%2Clandmark%2Chistdist%2Cownertype%2Ceasements%2Clatitude%2Clongitude%2Cirrlotcode%2Clottype&%24where=borough%3D%27BX%27+AND+block+in%283712%2C4785%2C4510%2C4062%2C4394%2C4553%2C5735%2C5807%2C2880%29&%24order=bbl&%24limit=20000",
+      "file": "pluto_BX_8d54565310ae9fddda24.json",
+      "retrieved_utc": "2026-10-22T15:16:02.361678+00:00",
+      "sha256": "fe34d14ef06ddb5ce71553ab8a000c9921c0823cac0127a0bf9dcfe1b538650a",
+      "bytes": 160295,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTMyUTlpTU5BNlBLUzEyN25zU2hiSGY4eGh4OTQ---gzipXw6F7qcyO1HGtobBeUHa2Dkazvw--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cboro%2Cblock%2Clot%2Cthe_geom%2Ccondo_flag%2Cair_lot_flag%2Csub_lot_flag%2Ceasement_flag%2Ceffective_tax_year&%24where=boro%3D%272%27+AND+block+in%283712%2C4785%2C4510%2C4062%2C4394%2C4553%2C5735%2C5807%2C2880%29&%24order=bbl&%24limit=20000",
+      "file": "tax_BX_0e120938d17cfdcf2ea9.json",
+      "retrieved_utc": "2026-10-22T15:16:03.188632+00:00",
+      "sha256": "6b5e7bccd8ad4bddfa4ab6683ccf6303317f6d2453b69660ae30967e61a9ca16",
+      "bytes": 128597,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2bFl0V213ci1BN1Z0NC1XQW94Vl9QUm14MXlz---gzip5__TBpF0ku5BjUVABJ97BP02fv8--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Cborough%2Cblock%2Clot%2Ccd%2Cbct2020%2Cversion%2Czonedist1%2Czonedist2%2Czonedist3%2Czonedist4%2Coverlay1%2Coverlay2%2Cspdist1%2Cspdist2%2Cspdist3%2Csplitzone%2Cltdheight%2Clanduse%2Clotarea%2Clotfront%2Clotdepth%2Cnumfloors%2Cunitsres%2Cbldgarea%2Cresidfar%2Ccondono%2Clandmark%2Chistdist%2Cownertype%2Ceasements%2Clatitude%2Clongitude%2Cirrlotcode%2Clottype&%24where=borough%3D%27BK%27+AND+block+in%288797%2C3811%2C5511%2C816%2C7867%2C8113%2C8260%2C3533%2C6495%29&%24order=bbl&%24limit=20000",
+      "file": "pluto_BK_f433cde7bd22eb5e1826.json",
+      "retrieved_utc": "2026-10-22T15:16:09.487249+00:00",
+      "sha256": "fff893d71e8df2d4e76e9782361ff7e371cced02c73c57b4175677e632cdac7b",
+      "bytes": 168209,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNDTE1naC1WU0doVG5STC15TjhLYzFXUUpyWDQ---gziqVYCDTayi2r4JNsb0JMU_lwppa8g--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cboro%2Cblock%2Clot%2Cthe_geom%2Ccondo_flag%2Cair_lot_flag%2Csub_lot_flag%2Ceasement_flag%2Ceffective_tax_year&%24where=boro%3D%273%27+AND+block+in%288797%2C3811%2C5511%2C816%2C7867%2C8113%2C8260%2C3533%2C6495%29&%24order=bbl&%24limit=20000",
+      "file": "tax_BK_6667727ee8733cd97503.json",
+      "retrieved_utc": "2026-10-22T15:16:08.573014+00:00",
+      "sha256": "204a839ced4c65470fc5da24668598ca78d546aeb03a334f21e38fc668d20e7e",
+      "bytes": 130715,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2X1NyVHp2cWJOdndNaDd0QnZ0MXZVNGF2cHZN---gzipJ8PlPyM00rRU8UufXgz0qI1NpFg--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Cborough%2Cblock%2Clot%2Ccd%2Cbct2020%2Cversion%2Czonedist1%2Czonedist2%2Czonedist3%2Czonedist4%2Coverlay1%2Coverlay2%2Cspdist1%2Cspdist2%2Cspdist3%2Csplitzone%2Cltdheight%2Clanduse%2Clotarea%2Clotfront%2Clotdepth%2Cnumfloors%2Cunitsres%2Cbldgarea%2Cresidfar%2Ccondono%2Clandmark%2Chistdist%2Cownertype%2Ceasements%2Clatitude%2Clongitude%2Cirrlotcode%2Clottype&%24where=borough%3D%27QN%27+AND+block+in%28793%2C3387%2C9520%2C9452%2C12918%2C16133%2C15625%2C5343%2C13769%29&%24order=bbl&%24limit=20000",
+      "file": "pluto_QN_31e6d85d0b0380d40389.json",
+      "retrieved_utc": "2026-10-22T15:16:18.446178+00:00",
+      "sha256": "1f7b21ecc31cb92bb58c8b15e8e8df511af5ce2d32fe0db2462f9cfd5c5fc958",
+      "bytes": 109151,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTMyRV80dks5T3NVSGw3NnRaUkJ5TzFGNkdzZHM---gziq4ffFNUIqcmIr03a3fdZ4ra2ob8g--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cboro%2Cblock%2Clot%2Cthe_geom%2Ccondo_flag%2Cair_lot_flag%2Csub_lot_flag%2Ceasement_flag%2Ceffective_tax_year&%24where=boro%3D%274%27+AND+block+in%28793%2C3387%2C9520%2C9452%2C12918%2C16133%2C15625%2C5343%2C13769%29&%24order=bbl&%24limit=20000",
+      "file": "tax_QN_cb7fc3eae93a7d31405f.json",
+      "retrieved_utc": "2026-10-22T15:16:17.951160+00:00",
+      "sha256": "8a3c467040fc71f45d0eba8fcdad052194cd8230e13ace374963c469f5dcd4fd",
+      "bytes": 89605,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2TVJCSUM3bE9LbnNfWkU3cG9ibzF1WTI5WVVB---gzipKFlpa4-RG3CPZJHYQkuVtj7r-88--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Cborough%2Cblock%2Clot%2Ccd%2Cbct2020%2Cversion%2Czonedist1%2Czonedist2%2Czonedist3%2Czonedist4%2Coverlay1%2Coverlay2%2Cspdist1%2Cspdist2%2Cspdist3%2Csplitzone%2Cltdheight%2Clanduse%2Clotarea%2Clotfront%2Clotdepth%2Cnumfloors%2Cunitsres%2Cbldgarea%2Cresidfar%2Ccondono%2Clandmark%2Chistdist%2Cownertype%2Ceasements%2Clatitude%2Clongitude%2Cirrlotcode%2Clottype&%24where=borough%3D%27SI%27+AND+block+in%283711%2C440%2C5481%2C6821%2C1264%2C1577%2C3076%2C870%2C5329%29&%24order=bbl&%24limit=20000",
+      "file": "pluto_SI_3dbda441efa6236b867f.json",
+      "retrieved_utc": "2026-10-22T15:16:22.826793+00:00",
+      "sha256": "53ae6aca56967651481b310ff3bf2b18ed84ecc364b6c7261b488908ca7da56e",
+      "bytes": 120555,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNnc1psRXBHa0hNSmY2eUpabmVjWE9DQmZ3QjA---gziquKbYDSPSKet7hTZQEC5Hp2Hfx2A--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cboro%2Cblock%2Clot%2Cthe_geom%2Ccondo_flag%2Cair_lot_flag%2Csub_lot_flag%2Ceasement_flag%2Ceffective_tax_year&%24where=boro%3D%275%27+AND+block+in%283711%2C440%2C5481%2C6821%2C1264%2C1577%2C3076%2C870%2C5329%29&%24order=bbl&%24limit=20000",
+      "file": "tax_SI_d049028d976face8698f.json",
+      "retrieved_utc": "2026-10-22T15:16:27.978409+00:00",
+      "sha256": "1b0518ea7f394a48eb48b59d39302749d98e2fa3ac1a8148e7960e16dc19c2bb",
+      "bytes": 102955,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2MnFhbUE4TlFKc2RjSzhHS1gwY3JXZlBiWTNZ---gzipwvu5T8Coiq7xnVdWhi8Ieu1KUWk--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    }
+  ],
+  "metadata": [
+    {
+      "dataset": "64uk-42ks",
+      "name": "Primary Land Use Tax Lot Output (PLUTO)",
+      "rowsUpdatedAt": 1787604531,
+      "metadataUpdatedAt": 1787602847,
+      "provenance": {
+        "url": "https://data.cityofnewyork.us/api/views/64uk-42ks.json",
+        "file": "metadata_64uk-42ks_13f50da1b9a51146ba9a.json",
+        "retrieved_utc": "2026-10-22T15:15:24.312074+00:00",
+        "sha256": "a44ea4c4e898cbdb961ebf3cdedeb5ac7be4afe03a3bb01b1c0a396a97b01976",
+        "bytes": 202683,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
+    },
+    {
+      "dataset": "i38t-6if2",
+      "name": "TAX_LOT_POLYGON",
+      "rowsUpdatedAt": 1790961358,
+      "metadataUpdatedAt": 1783369905,
+      "provenance": {
+        "url": "https://data.cityofnewyork.us/api/views/i38t-6if2.json",
+        "file": "metadata_i38t-6if2_843f8fca9bd41f6c77d9.json",
+        "retrieved_utc": "2026-10-22T15:15:29.571081+00:00",
+        "sha256": "d7fadfe18ba866b2093807b66c511475c7f9542f8659c90e9e0e835d1e55c075",
+        "bytes": 23247,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
+    },
+    {
+      "dataset": "5zhs-2jue",
+      "name": "BUILDING",
+      "rowsUpdatedAt": 1792435009,
+      "metadataUpdatedAt": 1783525924,
+      "provenance": {
+        "url": "https://data.cityofnewyork.us/api/views/5zhs-2jue.json",
+        "file": "metadata_5zhs-2jue_43758ee7e2a11d2190c1.json",
+        "retrieved_utc": "2026-10-22T15:15:33.730164+00:00",
+        "sha256": "a65661c8b52861e181be4336a4b1190dcd884c415d12f41c077eadc490ce75dd",
+        "bytes": 28830,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      }
+    }
+  ],
+  "protocol": {
+    "protocol_version": "1.0",
+    "registered_date": "2026-10-22",
+    "purpose": "Outcome-blind multi-area data/topology cohort; not a citywide housing estimate",
+    "seed": "geopolicy-2026-10-22-v1",
+    "boroughs": {
+      "MN": "1",
+      "BX": "2",
+      "BK": "3",
+      "QN": "4",
+      "SI": "5"
+    },
+    "screening": {
+      "residential_landuse_codes": [
+        1,
+        2,
+        3
+      ],
+      "positive_area_and_frontage_required": true,
+      "primary_zoning_prefix": "R",
+      "minimum_screening_lots_per_block": 12,
+      "maximum_screening_lots_per_block": 100,
+      "ranking": "mean lot area, then mean lot frontage, then numeric block; within each borough",
+      "strata": [
+        "relative_small",
+        "relative_middle",
+        "relative_large"
+      ],
+      "stratum_assignment": "floor(3 * zero_based_rank / eligible_block_count)",
+      "selection": "lowest SHA256(seed:borough:stratum:block) ranks; 3 per nonempty stratum",
+      "blocks_per_stratum": 3,
+      "development_blocks_per_stratum": 2,
+      "excluded_previously_inspected_blocks": {
+        "BK": [
+          1800,
+          1801,
+          3000,
+          3001
+        ]
+      }
+    },
+    "downloads": "All PLUTO and tax polygon rows in each selected block, including nonscreening lots; building footprints by spatial envelope",
+    "graph": {
+      "minimum_shared_border_ft": [
+        1,
+        5,
+        10
+      ],
+      "overlap_area_tolerance_sqft": 0.01,
+      "maximum_assembly_size": 4
+    },
+    "restrictions": [
+      "No selection using policy gains, runtime, solver success or join quality",
+      "No silent replacement of failed or difficult blocks",
+      "Held-out role is for future method/policy outcomes; descriptive data QA is allowed",
+      "Boroughs are within one city and do not establish cross-city validity",
+      "Relative size strata are proxies, not established morphological classes",
+      "Every observation has unverified zoning-lot/legal eligibility until separately audited"
+    ]
+  },
+  "notes": "Request cache is immutable; different endpoints are not an atomic temporal snapshot"
+}

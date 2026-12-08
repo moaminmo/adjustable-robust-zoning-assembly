@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "url": "https://zoningresolution.planning.nyc.gov/article-ii/chapter-3/23-22",
+      "file": "nyc_23_22.html",
+      "sha256": "17d98c406ea5b3b99b7d5b0d66ede65e9f041badca0cf0c809ecc203e26e0264",
+      "bytes": 131765,
+      "retrieved_utc": "2026-10-22T22:15:49.132003+00:00",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://zoningresolution.planning.nyc.gov/article-i/chapter-2/12-10",
+      "file": "nyc_12_10.html",
+      "sha256": "bcafb986fc3be1ef83c8afce9ef8d8e82121b66439d41e98649fab535acdbb21",
+      "bytes": 1317082,
+      "retrieved_utc": "2026-10-22T22:15:59.593358+00:00",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://regles-urbanisme.paris.fr/plu-bioclimatique/jsp/site/Portal.jsp?document_id=198&portlet_id=45",
+      "file": "paris_reglement.html",
+      "sha256": "f6e45db0f5646cd43be06a89ee6534ad871e32e757bad9f0925bcaf1db2a0e9f",
+      "bytes": 148415,
+      "retrieved_utc": "2026-10-22T22:16:05.148200+00:00",
+      "content_type": "text/html;charset=UTF-8"
+    },
+    {
+      "url": "https://regles-urbanisme.paris.fr/plu-bioclimatique/jsp/site/Portal.jsp?document_id=789&portlet_id=45",
+      "file": "paris_versions.html",
+      "sha256": "31dc4b9474a0b495d338695f77230fdfd5361076e2bd8eb9c8acf6b616765e34",
+      "bytes": 178378,
+      "retrieved_utc": "2026-10-22T22:16:08.415950+00:00",
+      "content_type": "text/html;charset=UTF-8"
+    }
+  ],
+  "facts": {
+    "nyc": {
+      "section": "23-22",
+      "source_key": "nyc_23_22",
+      "standard_far_unambiguous_table_entries": {
+        "R6A": "3.00",
+        "R6B": "2.00",
+        "R6D": "2.50",
+        "R7A": "4.00",
+        "R7B": "3.00",
+        "R7D": "4.66",
+        "R7X": "5.00",
+        "R8A": "6.02",
+        "R8B": "4.00",
+        "R8X": "6.02",
+        "R9A": "7.52",
+        "R9D": "9.00",
+        "R9X": "9.00",
+        "R10A": "10.00",
+        "R10X": "10.00"
+      },
+      "scope": "Standard-residence table facts only, not verified applicability or complete zoning rules. Mixed/special districts, bonuses, legal lot definition, streets, yards, height, housing program and preservation requirements unresolved.",
+      "eligibility_gate": "No parcel becomes legally capacity-eligible merely from this lookup."
+    },
+    "paris": {
+      "source_keys": [
+        "paris_reglement",
+        "paris_versions"
+      ],
+      "requirements": [
+        "current written regulation",
+        "height maps",
+        "local 1:2000 prescriptions",
+        "heritage/vegetation protections",
+        "legal application unit and current dates"
+      ],
+      "scope": "The portal describes written and map-based components; a single uniform inward buffer cannot represent them. No invented citywide FAR is substituted."
+    }
+  },
+  "role": "Research evidence and applicability gates. Conditional capacity study parameters remain explicitly experimental."
+}

@@ -1,0 +1,2834 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004836291774,
+                40.727746304548
+              ],
+              [
+                -74.004880921729,
+                40.727466948428
+              ],
+              [
+                -74.004885598112,
+                40.727467386688
+              ],
+              [
+                -74.004959343288,
+                40.727474296983
+              ],
+              [
+                -74.004915732421,
+                40.727753564555
+              ],
+              [
+                -74.004836291774,
+                40.727746304548
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190012",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2258.791135514042,
+        "perimeter_ft": 249.0650084626613,
+        "rectangularity": 0.9934470582585382,
+        "compactness": 0.4575731205180403,
+        "pluto": {
+          "bbl": "1005190012.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "12",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "spdist1": "HSQ",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2094",
+          "lotfront": "20.8300000",
+          "lotdepth": "100.5000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "4166",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7276003",
+          "longitude": "-74.0048996",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004765110353,
+                40.727739799501
+              ],
+              [
+                -74.004809766452,
+                40.727460281093
+              ],
+              [
+                -74.004812927143,
+                40.727460577483
+              ],
+              [
+                -74.004880921729,
+                40.727466948428
+              ],
+              [
+                -74.004836291774,
+                40.727746304548
+              ],
+              [
+                -74.004765110353,
+                40.727739799501
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190013",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2037.8922005008758,
+        "perimeter_ft": 244.85546928219705,
+        "rectangularity": 0.9997086122063708,
+        "compactness": 0.4271411895399457,
+        "pluto": {
+          "bbl": "1005190013.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "13",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2093",
+          "lotfront": "20.8300000",
+          "lotdepth": "100.5000000",
+          "numfloors": "4.0000000",
+          "unitsres": "4",
+          "bldgarea": "4305",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275948",
+          "longitude": "-74.0048238",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004496445088,
+                40.727715244695
+              ],
+              [
+                -74.00454120016,
+                40.727435115777
+              ],
+              [
+                -74.004558089803,
+                40.7274366989
+              ],
+              [
+                -74.004626520297,
+                40.727443110732
+              ],
+              [
+                -74.004720486633,
+                40.727451916136
+              ],
+              [
+                -74.004809766452,
+                40.727460281093
+              ],
+              [
+                -74.004765110353,
+                40.727739799501
+              ],
+              [
+                -74.004496445088,
+                40.727715244695
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190014",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 7702.400734723885,
+        "perimeter_ft": 355.39772773296346,
+        "rectangularity": 0.9989080941853828,
+        "compactness": 0.7663138599244551,
+        "pluto": {
+          "bbl": "1005190014.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "14",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "3",
+          "lotarea": "7500",
+          "lotfront": "75.0000000",
+          "lotdepth": "100.5000000",
+          "numfloors": "10.0000000",
+          "unitsres": "57",
+          "bldgarea": "43346",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275783",
+          "longitude": "-74.0046542",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004464219568,
+                40.727427902494
+              ],
+              [
+                -74.004485756029,
+                40.727429921095
+              ],
+              [
+                -74.00454120016,
+                40.727435115777
+              ],
+              [
+                -74.004496445088,
+                40.727715244695
+              ],
+              [
+                -74.004419436479,
+                40.727708207048
+              ],
+              [
+                -74.004464219568,
+                40.727427902494
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190017",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2210.876960538664,
+        "perimeter_ft": 248.6812416286414,
+        "rectangularity": 0.99968310038922,
+        "compactness": 0.4492503083120867,
+        "pluto": {
+          "bbl": "1005190017.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "17",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2012",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "bldgarea": "3200",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275619",
+          "longitude": "-74.0044811",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004348624596,
+                40.727701734754
+              ],
+              [
+                -74.004393433829,
+                40.727421270021
+              ],
+              [
+                -74.004416976427,
+                40.727423475465
+              ],
+              [
+                -74.004464219568,
+                40.727427902494
+              ],
+              [
+                -74.004419436479,
+                40.727708207048
+              ],
+              [
+                -74.004348624596,
+                40.727701734754
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190018",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2034.1903135798489,
+        "perimeter_ft": 245.3446876135249,
+        "rectangularity": 0.9997133493949492,
+        "compactness": 0.42466662285702217,
+        "pluto": {
+          "bbl": "1005190018.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "18",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2010",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "bldgarea": "4836",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275564",
+          "longitude": "-74.0044053",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004277733294,
+                40.727695255394
+              ],
+              [
+                -74.004322568672,
+                40.727414629075
+              ],
+              [
+                -74.004343289553,
+                40.727416571144
+              ],
+              [
+                -74.004393433829,
+                40.727421270021
+              ],
+              [
+                -74.004348624596,
+                40.727701734754
+              ],
+              [
+                -74.004277733294,
+                40.727695255394
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190019",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2037.6405149836783,
+        "perimeter_ft": 245.5071991976543,
+        "rectangularity": 0.9997117717059985,
+        "compactness": 0.4248239255340603,
+        "pluto": {
+          "bbl": "1005190019.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "19",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2008",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "bldgarea": "3200",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275482",
+          "longitude": "-74.0043367",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004250607172,
+                40.727407886241
+              ],
+              [
+                -74.004268754795,
+                40.727409586704
+              ],
+              [
+                -74.004322568672,
+                40.727414629075
+              ],
+              [
+                -74.004277733294,
+                40.727695255394
+              ],
+              [
+                -74.004205745643,
+                40.727688676252
+              ],
+              [
+                -74.004250607172,
+                40.727407886241
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190020",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2070.3566381406363,
+        "perimeter_ft": 246.23876097863484,
+        "rectangularity": 0.9997062588238554,
+        "compactness": 0.4290838737384003,
+        "pluto": {
+          "bbl": "1005190020.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "20",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2008",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "3600",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275427",
+          "longitude": "-74.0042646",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004133693352,
+                40.727682090744
+              ],
+              [
+                -74.004178581955,
+                40.72740113704
+              ],
+              [
+                -74.00418123464,
+                40.727401385685
+              ],
+              [
+                -74.004250607172,
+                40.727407886241
+              ],
+              [
+                -74.004205745643,
+                40.727688676252
+              ],
+              [
+                -74.004133693352,
+                40.727682090744
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190021",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2073.413374496314,
+        "perimeter_ft": 246.39482622426917,
+        "rectangularity": 0.9997041593168395,
+        "compactness": 0.4291731967099966,
+        "pluto": {
+          "bbl": "1005190021.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "21",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2008",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "4138",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275344",
+          "longitude": "-74.0041924",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004045179032,
+                40.727674000678
+              ],
+              [
+                -74.004090100317,
+                40.727392845344
+              ],
+              [
+                -74.004097442305,
+                40.727393533688
+              ],
+              [
+                -74.004178581955,
+                40.72740113704
+              ],
+              [
+                -74.004133693352,
+                40.727682090744
+              ],
+              [
+                -74.004045179032,
+                40.727674000678
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190022",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2548.7985160838016,
+        "perimeter_ft": 255.72013960868554,
+        "rectangularity": 0.9996400997213138,
+        "compactness": 0.4897963043275773,
+        "pluto": {
+          "bbl": "1005190022.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "22",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2510",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "5447",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275290",
+          "longitude": "-74.0041131",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003958848218,
+                40.727666110023
+              ],
+              [
+                -74.004003801254,
+                40.727384758681
+              ],
+              [
+                -74.00401364999,
+                40.72738568163
+              ],
+              [
+                -74.004090100317,
+                40.727392845344
+              ],
+              [
+                -74.004045179032,
+                40.727674000678
+              ],
+              [
+                -74.003958848218,
+                40.727666110023
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190023",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2487.6850679718937,
+        "perimeter_ft": 254.64704343341077,
+        "rectangularity": 0.9996508228624418,
+        "compactness": 0.482089849053808,
+        "pluto": {
+          "bbl": "1005190023.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "23",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2494",
+          "lotfront": "24.8300000",
+          "lotdepth": "100.4200000",
+          "numfloors": "4.0000000",
+          "unitsres": "5",
+          "bldgarea": "3973",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275207",
+          "longitude": "-74.0040265",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003865637231,
+                40.727657590657
+              ],
+              [
+                -74.003910623892,
+                40.727376027146
+              ],
+              [
+                -74.003929857694,
+                40.727377829511
+              ],
+              [
+                -74.004003801254,
+                40.727384758681
+              ],
+              [
+                -74.003958848218,
+                40.727666110023
+              ],
+              [
+                -74.003865637231,
+                40.727657590657
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190024",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2687.9020047413273,
+        "perimeter_ft": 258.63837708642023,
+        "rectangularity": 0.9996195934370194,
+        "compactness": 0.5049371939676748,
+        "pluto": {
+          "bbl": "1005190024.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "24",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2598",
+          "lotfront": "25.9200000",
+          "lotdepth": "100.2500000",
+          "numfloors": "6.0000000",
+          "unitsres": "24",
+          "bldgarea": "11826",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275125",
+          "longitude": "-74.0039363",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003770745243,
+                40.727648917387
+              ],
+              [
+                -74.003815766462,
+                40.727367138197
+              ],
+              [
+                -74.003846064495,
+                40.727369977331
+              ],
+              [
+                -74.003910623892,
+                40.727376027146
+              ],
+              [
+                -74.003865637231,
+                40.727657590657
+              ],
+              [
+                -74.003770745243,
+                40.727648917387
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190026",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2738.452721248701,
+        "perimeter_ft": 259.733859339654,
+        "rectangularity": 0.9996160856943265,
+        "compactness": 0.5101031131264409,
+        "pluto": {
+          "bbl": "1005190026.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "26",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "zonedist2": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": true,
+          "landuse": "2",
+          "lotarea": "2598",
+          "lotfront": "25.9200000",
+          "lotdepth": "100.2500000",
+          "numfloors": "6.0000000",
+          "unitsres": "24",
+          "bldgarea": "11826",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275015",
+          "longitude": "-74.0038425",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "multiple_zones",
+          "commercial_overlay",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003716936499,
+                40.727357876889
+              ],
+              [
+                -74.003815766462,
+                40.727367138197
+              ],
+              [
+                -74.003770745243,
+                40.727648917387
+              ],
+              [
+                -74.003671878859,
+                40.727639880893
+              ],
+              [
+                -74.003716936499,
+                40.727357876889
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190027",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2855.373788772607,
+        "perimeter_ft": 262.11442135803463,
+        "rectangularity": 0.9996011253994431,
+        "compactness": 0.5222650937478688,
+        "pluto": {
+          "bbl": "1005190027.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "27",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2630",
+          "lotfront": "26.1700000",
+          "lotdepth": "100.2500000",
+          "numfloors": "6.0000000",
+          "unitsres": "24",
+          "bldgarea": "11892",
+          "residfar": "3.44000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7274933",
+          "longitude": "-74.0037450",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003618463086,
+                40.72734864851
+              ],
+              [
+                -74.003654989178,
+                40.727352071407
+              ],
+              [
+                -74.003716936499,
+                40.727357876889
+              ],
+              [
+                -74.003671878859,
+                40.727639880893
+              ],
+              [
+                -74.003573368103,
+                40.727630876625
+              ],
+              [
+                -74.003618463086,
+                40.72734864851
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190028",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2847.356828213469,
+        "perimeter_ft": 262.08044420362484,
+        "rectangularity": 0.9995974330215648,
+        "compactness": 0.5209337888987816,
+        "pluto": {
+          "bbl": "1005190028.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "28",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2598",
+          "lotfront": "25.9200000",
+          "lotdepth": "100.2500000",
+          "numfloors": "6.0000000",
+          "unitsres": "24",
+          "bldgarea": "11826",
+          "residfar": "3.44000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7274851",
+          "longitude": "-74.0036440",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003492052761,
+                40.7276234443
+              ],
+              [
+                -74.003526969353,
+                40.727404919483
+              ],
+              [
+                -74.003537176707,
+                40.727341030714
+              ],
+              [
+                -74.003618463086,
+                40.72734864851
+              ],
+              [
+                -74.003573368103,
+                40.727630876625
+              ],
+              [
+                -74.003492052761,
+                40.7276234443
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190029",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2352.0625757842918,
+        "perimeter_ft": 252.63084835045666,
+        "rectangularity": 0.9996606452505267,
+        "compactness": 0.4631119365198778,
+        "pluto": {
+          "bbl": "1005190029.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "29",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2062",
+          "lotfront": "20.5800000",
+          "lotdepth": "100.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3359",
+          "residfar": "3.44000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7274768",
+          "longitude": "-74.0035538",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003348674455,
+                40.727610339076
+              ],
+              [
+                -74.003435015855,
+                40.727396514262
+              ],
+              [
+                -74.003526969353,
+                40.727404919483
+              ],
+              [
+                -74.003492052761,
+                40.7276234443
+              ],
+              [
+                -74.003348674455,
+                40.727610339076
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190030",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2634.422997930779,
+        "perimeter_ft": 227.39241202698622,
+        "rectangularity": 0.8201013615630042,
+        "compactness": 0.6402409322173288,
+        "pluto": {
+          "bbl": "1005190030.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "30",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2477",
+          "lotfront": "76.2500000",
+          "lotdepth": "39.6700000",
+          "numfloors": "6.0000000",
+          "unitsres": "21",
+          "bldgarea": "11717",
+          "residfar": "3.44000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7275070",
+          "longitude": "-74.0034492",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "commercial_overlay",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002874135814,
+                40.727284424808
+              ],
+              [
+                -74.003004171028,
+                40.727348744887
+              ],
+              [
+                -74.003000933787,
+                40.727371116893
+              ],
+              [
+                -74.003086547364,
+                40.727378942938
+              ],
+              [
+                -74.003004703266,
+                40.727578897613
+              ],
+              [
+                -74.002657467344,
+                40.727547156568
+              ],
+              [
+                -74.002874135814,
+                40.727284424808
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190036",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 7321.2459821434495,
+        "perimeter_ft": 361.3239575209645,
+        "rectangularity": 0.7290374480228684,
+        "compactness": 0.7046952530716994,
+        "pluto": {
+          "bbl": "1005190036.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "36",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": false,
+          "landuse": "3",
+          "lotarea": "6997",
+          "lotfront": "92.0000000",
+          "lotdepth": "110.0000000",
+          "numfloors": "7.0000000",
+          "unitsres": "40",
+          "bldgarea": "33100",
+          "residfar": "3.44000000000",
+          "easements": "0",
+          "latitude": "40.7274439",
+          "longitude": "-74.0028900",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003226976252,
+                40.727035860096
+              ],
+              [
+                -74.003086547364,
+                40.727378942938
+              ],
+              [
+                -74.003000933787,
+                40.727371116893
+              ],
+              [
+                -74.003004171028,
+                40.727348744887
+              ],
+              [
+                -74.002874135814,
+                40.727284424808
+              ],
+              [
+                -74.003091764016,
+                40.727020524789
+              ],
+              [
+                -74.003226976252,
+                40.727035860096
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190044",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 6487.009818619507,
+        "perimeter_ft": 357.39814194154656,
+        "rectangularity": 0.7218080904251158,
+        "compactness": 0.6381897704511641,
+        "pluto": {
+          "bbl": "1005190044.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "44",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": false,
+          "landuse": "3",
+          "lotarea": "5812",
+          "lotfront": "127.0800000",
+          "lotdepth": "60.0000000",
+          "numfloors": "6.0000000",
+          "unitsres": "46",
+          "bldgarea": "33204",
+          "residfar": "3.44000000000",
+          "histdist": "Sullivan-Thompson Historic District",
+          "easements": "0",
+          "latitude": "40.7271914",
+          "longitude": "-74.0030631",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "commercial_overlay",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003435015855,
+                40.727396514262
+              ],
+              [
+                -74.003568955118,
+                40.727064814253
+              ],
+              [
+                -74.003575400219,
+                40.727065418339
+              ],
+              [
+                -74.003531449244,
+                40.727340494059
+              ],
+              [
+                -74.003537176707,
+                40.727341030714
+              ],
+              [
+                -74.003526969353,
+                40.727404919483
+              ],
+              [
+                -74.003435015855,
+                40.727396514262
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190049",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 1646.804397529011,
+        "perimeter_ft": 279.89547008467605,
+        "rectangularity": 0.515517040355177,
+        "compactness": 0.2641557949594308,
+        "pluto": {
+          "bbl": "1005190049.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "49",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": false,
+          "landuse": "9",
+          "lotarea": "1680",
+          "lotfront": "127.2500000",
+          "lotdepth": "26.0000000",
+          "unitsres": "0",
+          "bldgarea": "0",
+          "residfar": "3.44000000000",
+          "ownertype": "C",
+          "easements": "0",
+          "latitude": "40.7272737",
+          "longitude": "-74.0035141",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.00369893965,
+                40.72707699564
+              ],
+              [
+                -74.003654989178,
+                40.727352071407
+              ],
+              [
+                -74.003618463086,
+                40.72734864851
+              ],
+              [
+                -74.003537176707,
+                40.727341030714
+              ],
+              [
+                -74.003531449244,
+                40.727340494059
+              ],
+              [
+                -74.003575400219,
+                40.727065418339
+              ],
+              [
+                -74.00369893965,
+                40.72707699564
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190050",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 3482.9891104837725,
+        "perimeter_ft": 270.912588770303,
+        "rectangularity": 0.999450545076744,
+        "compactness": 0.5963532742327958,
+        "pluto": {
+          "bbl": "1005190050.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "50",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "3325",
+          "lotfront": "33.1700000",
+          "lotdepth": "100.2500000",
+          "numfloors": "3.0000000",
+          "unitsres": "8",
+          "bldgarea": "6905",
+          "residfar": "3.44000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7271996",
+          "longitude": "-74.0036151",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003654989178,
+                40.727352071407
+              ],
+              [
+                -74.00369893965,
+                40.72707699564
+              ],
+              [
+                -74.003890015114,
+                40.727094900789
+              ],
+              [
+                -74.003846064495,
+                40.727369977331
+              ],
+              [
+                -74.003815766462,
+                40.727367138197
+              ],
+              [
+                -74.003716936499,
+                40.727357876889
+              ],
+              [
+                -74.003654989178,
+                40.727352071407
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190051",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 5387.048233256621,
+        "perimeter_ft": 308.6331842708581,
+        "rectangularity": 0.9991519057263125,
+        "compactness": 0.7106822830234588,
+        "pluto": {
+          "bbl": "1005190051.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "51",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-5",
+          "splitzone": false,
+          "landuse": "3",
+          "lotarea": "4912",
+          "lotfront": "49.0000000",
+          "lotdepth": "100.2500000",
+          "numfloors": "5.0000000",
+          "unitsres": "20",
+          "bldgarea": "14700",
+          "residfar": "3.44000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272133",
+          "longitude": "-74.0037739",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003973807049,
+                40.727102752937
+              ],
+              [
+                -74.003929857694,
+                40.727377829511
+              ],
+              [
+                -74.003910623892,
+                40.727376027146
+              ],
+              [
+                -74.003846064495,
+                40.727369977331
+              ],
+              [
+                -74.003890015114,
+                40.727094900789
+              ],
+              [
+                -74.003973807049,
+                40.727102752937
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190053",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2362.3913894932566,
+        "perimeter_ft": 248.7133093438483,
+        "rectangularity": 0.9996227190698839,
+        "compactness": 0.4799142689005756,
+        "pluto": {
+          "bbl": "1005190053.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "53",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "zonedist2": "R6",
+          "overlay1": "C1-5",
+          "splitzone": true,
+          "landuse": "2",
+          "lotarea": "2333",
+          "lotfront": "23.3300000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3864",
+          "residfar": "3.44000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272270",
+          "longitude": "-74.0039110",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "multiple_zones",
+          "commercial_overlay",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.003929857694,
+                40.727377829511
+              ],
+              [
+                -74.003973807049,
+                40.727102752937
+              ],
+              [
+                -74.004057599004,
+                40.727110605025
+              ],
+              [
+                -74.00401364999,
+                40.72738568163
+              ],
+              [
+                -74.004003801254,
+                40.727384758681
+              ],
+              [
+                -74.003929857694,
+                40.727377829511
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190054",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2362.3780237249066,
+        "perimeter_ft": 248.71302459628166,
+        "rectangularity": 0.9996273298497054,
+        "compactness": 0.47991265256285337,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004097442305,
+                40.727393533688
+              ],
+              [
+                -74.004090100317,
+                40.727392845344
+              ],
+              [
+                -74.00401364999,
+                40.72738568163
+              ],
+              [
+                -74.004057599004,
+                40.727110605025
+              ],
+              [
+                -74.004141391902,
+                40.727118457051
+              ],
+              [
+                -74.004097442305,
+                40.727393533688
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190055",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2362.3899060605795,
+        "perimeter_ft": 248.7133090625902,
+        "rectangularity": 0.999622091310934,
+        "compactness": 0.4799139686301311,
+        "pluto": {
+          "bbl": "1005190055.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "55",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2333",
+          "lotfront": "23.3300000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "4378",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272435",
+          "longitude": "-74.0040770",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004141391902,
+                40.727118457051
+              ],
+              [
+                -74.004225183897,
+                40.727126309016
+              ],
+              [
+                -74.00418123464,
+                40.727401385685
+              ],
+              [
+                -74.004178581955,
+                40.72740113704
+              ],
+              [
+                -74.004097442305,
+                40.727393533688
+              ],
+              [
+                -74.004141391902,
+                40.727118457051
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190056",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2362.3786080813397,
+        "perimeter_ft": 248.7130864363055,
+        "rectangularity": 0.9996278501885946,
+        "compactness": 0.4799125326227627,
+        "pluto": {
+          "bbl": "1005190056.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "56",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2333",
+          "lotfront": "23.3300000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3081",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272490",
+          "longitude": "-74.0041599",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.00418123464,
+                40.727401385685
+              ],
+              [
+                -74.004225183897,
+                40.727126309016
+              ],
+              [
+                -74.004312703695,
+                40.727134510705
+              ],
+              [
+                -74.004268754795,
+                40.727409586704
+              ],
+              [
+                -74.004250607172,
+                40.727407886241
+              ],
+              [
+                -74.00418123464,
+                40.727401385685
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190057",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2467.475260558346,
+        "perimeter_ft": 250.79490445361313,
+        "rectangularity": 0.9996105439136361,
+        "compactness": 0.4929754069566238,
+        "pluto": {
+          "bbl": "1005190057.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "57",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2500",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "4950",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272572",
+          "longitude": "-74.0042465",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004268754795,
+                40.727409586704
+              ],
+              [
+                -74.004312703695,
+                40.727134510705
+              ],
+              [
+                -74.00438723815,
+                40.727141494414
+              ],
+              [
+                -74.004343289553,
+                40.727416571144
+              ],
+              [
+                -74.004322568672,
+                40.727414629075
+              ],
+              [
+                -74.004268754795,
+                40.727409586704
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190058",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2101.3712917126404,
+        "perimeter_ft": 243.54221434728956,
+        "rectangularity": 0.9996687438661186,
+        "compactness": 0.44520922840638805,
+        "pluto": {
+          "bbl": "1005190058.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "58",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "1973",
+          "lotfront": "19.6700000",
+          "lotdepth": "100.3300000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3400",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272654",
+          "longitude": "-74.0043295",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004460923801,
+                40.72714839941
+              ],
+              [
+                -74.004416976427,
+                40.727423475465
+              ],
+              [
+                -74.004393433829,
+                40.727421270021
+              ],
+              [
+                -74.004343289553,
+                40.727416571144
+              ],
+              [
+                -74.00438723815,
+                40.727141494414
+              ],
+              [
+                -74.004460923801,
+                40.72714839941
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190059",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2077.4566096174485,
+        "perimeter_ft": 243.0683656748322,
+        "rectangularity": 0.9996687874005084,
+        "compactness": 0.4418602601588852,
+        "pluto": {
+          "bbl": "1005190059.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "59",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2008",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.5000000",
+          "unitsres": "2",
+          "bldgarea": "3952",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272737",
+          "longitude": "-74.0044017",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004416976427,
+                40.727423475465
+              ],
+              [
+                -74.004460923801,
+                40.72714839941
+              ],
+              [
+                -74.004529704047,
+                40.727154844311
+              ],
+              [
+                -74.004485756029,
+                40.727429921095
+              ],
+              [
+                -74.004464219568,
+                40.727427902494
+              ],
+              [
+                -74.004416976427,
+                40.727423475465
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190060",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 1939.1295326671527,
+        "perimeter_ft": 240.3280859065488,
+        "rectangularity": 0.9996873398278006,
+        "compactness": 0.42189815834017136,
+        "pluto": {
+          "bbl": "1005190060.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "60",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2025",
+          "lotfront": "20.1700000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "4452",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272792",
+          "longitude": "-74.0044738",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.00454120016,
+                40.727435115777
+              ],
+              [
+                -74.004485756029,
+                40.727429921095
+              ],
+              [
+                -74.004529704047,
+                40.727154844311
+              ],
+              [
+                -74.004602037527,
+                40.727161622791
+              ],
+              [
+                -74.004558089803,
+                40.7274366989
+              ],
+              [
+                -74.00454120016,
+                40.727435115777
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190061",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2039.3187328790063,
+        "perimeter_ft": 242.31293028067384,
+        "rectangularity": 0.999676582182687,
+        "compactness": 0.4364573320071079,
+        "pluto": {
+          "bbl": "1005190061.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "61",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2025",
+          "lotfront": "20.1700000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "4285",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272874",
+          "longitude": "-74.0045460",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004558089803,
+                40.7274366989
+              ],
+              [
+                -74.004602037527,
+                40.727161622791
+              ],
+              [
+                -74.004670467743,
+                40.727168033895
+              ],
+              [
+                -74.004626520297,
+                40.727443110732
+              ],
+              [
+                -74.004558089803,
+                40.7274366989
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190062",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 1929.2704975035956,
+        "perimeter_ft": 240.1327741039264,
+        "rectangularity": 0.999697967623617,
+        "compactness": 0.4204362086026814,
+        "pluto": {
+          "bbl": "1005190062.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "62",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2000",
+          "lotfront": "19.9200000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "4292",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7272929",
+          "longitude": "-74.0046145",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004626520297,
+                40.727443110732
+              ],
+              [
+                -74.004670467743,
+                40.727168033895
+              ],
+              [
+                -74.004764434621,
+                40.727176839263
+              ],
+              [
+                -74.004720486633,
+                40.727451916136
+              ],
+              [
+                -74.004626520297,
+                40.727443110732
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190063",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2649.228483429205,
+        "perimeter_ft": 254.3957510132115,
+        "rectangularity": 0.9995770962450962,
+        "compactness": 0.5144102020018738,
+        "pluto": {
+          "bbl": "1005190063.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "63",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2485",
+          "lotfront": "24.7500000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "3972",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7273011",
+          "longitude": "-74.0046975",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004809766452,
+                40.727460281093
+              ],
+              [
+                -74.004720486633,
+                40.727451916136
+              ],
+              [
+                -74.004764434621,
+                40.727176839263
+              ],
+              [
+                -74.004856872907,
+                40.727185501278
+              ],
+              [
+                -74.004812927143,
+                40.727460577483
+              ],
+              [
+                -74.004809766452,
+                40.727460281093
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190064",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2606.1636193506565,
+        "perimeter_ft": 253.54242361608388,
+        "rectangularity": 0.9995808910244995,
+        "compactness": 0.5094602062859944,
+        "pluto": {
+          "bbl": "1005190064.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "64",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2510",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.4200000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "4760",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7273093",
+          "longitude": "-74.0047877",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004929544504,
+                40.727192310455
+              ],
+              [
+                -74.004885598112,
+                40.727467386688
+              ],
+              [
+                -74.004880921729,
+                40.727466948428
+              ],
+              [
+                -74.004812927143,
+                40.727460577483
+              ],
+              [
+                -74.004856872907,
+                40.727185501278
+              ],
+              [
+                -74.004929544504,
+                40.727192310455
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190065",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2048.833528502195,
+        "perimeter_ft": 242.50116311001509,
+        "rectangularity": 0.9996717472626621,
+        "compactness": 0.4378132336543729,
+        "pluto": {
+          "bbl": "1005190065.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "65",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2178",
+          "lotfront": "21.6700000",
+          "lotdepth": "100.5000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3774",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7273176",
+          "longitude": "-74.0048707",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004959343288,
+                40.727474296983
+              ],
+              [
+                -74.004885598112,
+                40.727467386688
+              ],
+              [
+                -74.004929544504,
+                40.727192310455
+              ],
+              [
+                -74.005004278594,
+                40.727199312728
+              ],
+              [
+                -74.004960334352,
+                40.727474389691
+              ],
+              [
+                -74.004959343288,
+                40.727474296983
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190066",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 2107.02421483558,
+        "perimeter_ft": 243.65411336748883,
+        "rectangularity": 0.9996559954273325,
+        "compactness": 0.445996957122439,
+        "pluto": {
+          "bbl": "1005190066.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "66",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "spdist1": "HSQ",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2144",
+          "lotfront": "21.3300000",
+          "lotdepth": "100.5000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3560",
+          "residfar": "2.43000000000",
+          "histdist": "Charlton-King-Vandam Historic District",
+          "easements": "0",
+          "latitude": "40.7273231",
+          "longitude": "-74.0049465",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.004915732421,
+                40.727753564555
+              ],
+              [
+                -74.004959343288,
+                40.727474296983
+              ],
+              [
+                -74.004960334352,
+                40.727474389691
+              ],
+              [
+                -74.005004278594,
+                40.727199312728
+              ],
+              [
+                -74.005356646531,
+                40.727232329512
+              ],
+              [
+                -74.005268230644,
+                40.727785779167
+              ],
+              [
+                -74.004915732421,
+                40.727753564555
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1005190070",
+        "block_key": "MN_519",
+        "borough": "MN",
+        "block": "519",
+        "stratum": "relative_middle",
+        "role": "development",
+        "area_sqft": 20016.451492161446,
+        "perimeter_ft": 603.6229005017444,
+        "rectangularity": 0.9971817454155631,
+        "compactness": 0.6903439715649284,
+        "pluto": {
+          "bbl": "1005190070.00000000",
+          "borough": "MN",
+          "block": "519",
+          "lot": "70",
+          "cd": "102",
+          "bct2020": "1003700",
+          "version": "26v2",
+          "zonedist1": "M1-6",
+          "spdist1": "HSQ",
+          "splitzone": false,
+          "landuse": "5",
+          "lotarea": "19575",
+          "lotfront": "201.1700000",
+          "lotdepth": "98.1700000",
+          "numfloors": "17.0000000",
+          "unitsres": "1",
+          "bldgarea": "329116",
+          "residfar": "0.00000000000",
+          "easements": "0",
+          "latitude": "40.7274823",
+          "longitude": "-74.0051377",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "special_district"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

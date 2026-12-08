@@ -1,0 +1,4513 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988998323486,
+                40.623568686642
+              ],
+              [
+                -73.989224230199,
+                40.623349246985
+              ],
+              [
+                -73.989295706964,
+                40.623392395985
+              ],
+              [
+                -73.989069801263,
+                40.623611835781
+              ],
+              [
+                -73.988998323486,
+                40.623568686642
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110001",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2572.1687281039394,
+        "perimeter_ft": 253.8470639960517,
+        "rectangularity": 0.9987883983872424,
+        "compactness": 0.5016086631552314,
+        "pluto": {
+          "bbl": "3055110001.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "1",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "5",
+          "bldgarea": "6500",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6234714",
+          "longitude": "-73.9891462",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988915136723,
+                40.623664276442
+              ],
+              [
+                -73.988863327437,
+                40.623632999962
+              ],
+              [
+                -73.988803136294,
+                40.623596664147
+              ],
+              [
+                -73.988750902947,
+                40.623565132507
+              ],
+              [
+                -73.988692238002,
+                40.623529716573
+              ],
+              [
+                -73.988784811888,
+                40.623439793449
+              ],
+              [
+                -73.988861042817,
+                40.62348581217
+              ],
+              [
+                -73.988926477884,
+                40.623525314677
+              ],
+              [
+                -73.988998323486,
+                40.623568686642
+              ],
+              [
+                -73.989069801263,
+                40.623611835781
+              ],
+              [
+                -73.9889772266,
+                40.623701759133
+              ],
+              [
+                -73.988915136723,
+                40.623664276442
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110006",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 4202.61281765172,
+        "perimeter_ft": 285.1426381679196,
+        "rectangularity": 0.9979945853709953,
+        "compactness": 0.6495385297388409,
+        "pluto": {
+          "bbl": "3055110006.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "6",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "11",
+          "lotarea": "4023",
+          "lotfront": "40.1700000",
+          "lotdepth": "100.1700000",
+          "unitsres": "0",
+          "bldgarea": "0",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6235619",
+          "longitude": "-73.9888796",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988777479261,
+                40.623797993188
+              ],
+              [
+                -73.988915136723,
+                40.623664276442
+              ],
+              [
+                -73.9889772266,
+                40.623701759133
+              ],
+              [
+                -73.988839506466,
+                40.623835535673
+              ],
+              [
+                -73.988777479261,
+                40.623797993188
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110008",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1361.8188632647398,
+        "perimeter_ft": 167.8396583786873,
+        "rectangularity": 0.998046898120774,
+        "compactness": 0.607491262335429,
+        "pluto": {
+          "bbl": "3055110008.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "8",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1200",
+          "lotfront": "20.0000000",
+          "lotdepth": "60.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1760",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6237403",
+          "longitude": "-73.9888760",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988725721588,
+                40.623766665357
+              ],
+              [
+                -73.988863327437,
+                40.623632999962
+              ],
+              [
+                -73.988915136723,
+                40.623664276442
+              ],
+              [
+                -73.988777479261,
+                40.623797993188
+              ],
+              [
+                -73.988725721588,
+                40.623766665357
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110009",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1135.8780949643406,
+        "perimeter_ft": 160.50668759118355,
+        "rectangularity": 0.9983650295052696,
+        "compactness": 0.5540581199102113,
+        "pluto": {
+          "bbl": "3055110009.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "9",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1200",
+          "lotfront": "20.0000000",
+          "lotdepth": "60.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1760",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6237047",
+          "longitude": "-73.9888220",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988803136294,
+                40.623596664147
+              ],
+              [
+                -73.988863327437,
+                40.623632999962
+              ],
+              [
+                -73.988725721588,
+                40.623766665357
+              ],
+              [
+                -73.988665591275,
+                40.623730270452
+              ],
+              [
+                -73.988803136294,
+                40.623596664147
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110010",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1319.0825870210456,
+        "perimeter_ft": 166.3923860950603,
+        "rectangularity": 0.9981110774016001,
+        "compactness": 0.5987078494495434,
+        "pluto": {
+          "bbl": "3055110010.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "10",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1200",
+          "lotfront": "20.0000000",
+          "lotdepth": "60.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1760",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6236717",
+          "longitude": "-73.9887643",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988613411384,
+                40.623698687461
+              ],
+              [
+                -73.988750902947,
+                40.623565132507
+              ],
+              [
+                -73.988803136294,
+                40.623596664147
+              ],
+              [
+                -73.988665591275,
+                40.623730270452
+              ],
+              [
+                -73.988613411384,
+                40.623698687461
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110011",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1144.2073047327294,
+        "perimeter_ft": 160.70419006502806,
+        "rectangularity": 0.9983564047751233,
+        "compactness": 0.5567499405913627,
+        "pluto": {
+          "bbl": "3055110011.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "11",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1200",
+          "lotfront": "20.0000000",
+          "lotdepth": "60.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1760",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6236388",
+          "longitude": "-73.9887103",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.98849619123,
+                40.623627738088
+              ],
+              [
+                -73.988726140581,
+                40.623404374018
+              ],
+              [
+                -73.988784811888,
+                40.623439793449
+              ],
+              [
+                -73.988692238002,
+                40.623529716573
+              ],
+              [
+                -73.988554803581,
+                40.623663214546
+              ],
+              [
+                -73.98849619123,
+                40.623627738088
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110012",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2149.4011756895766,
+        "perimeter_ft": 248.43845404629138,
+        "rectangularity": 0.9988951871727835,
+        "compactness": 0.43761249111159567,
+        "pluto": {
+          "bbl": "3055110012.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "12",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3600",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6235235",
+          "longitude": "-73.9886419",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988726140581,
+                40.623404374018
+              ],
+              [
+                -73.98849619123,
+                40.623627738088
+              ],
+              [
+                -73.988441981038,
+                40.623594925852
+              ],
+              [
+                -73.98867187604,
+                40.623371615286
+              ],
+              [
+                -73.988726140581,
+                40.623404374018
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110013",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1987.470858704272,
+        "perimeter_ft": 245.26597217576827,
+        "rectangularity": 0.9989765211156836,
+        "compactness": 0.4151796280416453,
+        "pluto": {
+          "bbl": "3055110013.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "13",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.1700000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3600",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6234905",
+          "longitude": "-73.9885843",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988369529971,
+                40.623551073557
+              ],
+              [
+                -73.988599352199,
+                40.623327833394
+              ],
+              [
+                -73.98867187604,
+                40.623371615286
+              ],
+              [
+                -73.988441981038,
+                40.623594925852
+              ],
+              [
+                -73.988369529971,
+                40.623551073557
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110014",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2655.486276934138,
+        "perimeter_ft": 258.142364224442,
+        "rectangularity": 0.9986350393758154,
+        "compactness": 0.5007666048213104,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988515793742,
+                40.623277389778
+              ],
+              [
+                -73.988599352199,
+                40.623327833394
+              ],
+              [
+                -73.988369529971,
+                40.623551073557
+              ],
+              [
+                -73.988286055342,
+                40.623500548274
+              ],
+              [
+                -73.988515793742,
+                40.623277389778
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110015",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 3058.495011022861,
+        "perimeter_ft": 265.88849274948734,
+        "rectangularity": 0.9984282794124886,
+        "compactness": 0.5436489532567507,
+        "pluto": {
+          "bbl": "3055110015.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "15",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3005",
+          "lotfront": "30.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "4200",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6234054",
+          "longitude": "-73.9884438",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988213168329,
+                40.623456431633
+              ],
+              [
+                -73.988442833033,
+                40.623233345649
+              ],
+              [
+                -73.988515793742,
+                40.623277389778
+              ],
+              [
+                -73.988286055342,
+                40.623500548274
+              ],
+              [
+                -73.988213168329,
+                40.623456431633
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110017",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2669.6359131132617,
+        "perimeter_ft": 258.30996021495577,
+        "rectangularity": 0.9986272667193854,
+        "compactness": 0.5027818538692812,
+        "pluto": {
+          "bbl": "3055110017.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "17",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "bldgarea": "2700",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6233560",
+          "longitude": "-73.9883645",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988159164043,
+                40.623423743656
+              ],
+              [
+                -73.988388774396,
+                40.623200709771
+              ],
+              [
+                -73.988442833033,
+                40.623233345649
+              ],
+              [
+                -73.988213168329,
+                40.623456431633
+              ],
+              [
+                -73.988159164043,
+                40.623423743656
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110018",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1977.4958034075353,
+        "perimeter_ft": 244.86415324358092,
+        "rectangularity": 0.9989755423044738,
+        "compactness": 0.41445273660784393,
+        "pluto": {
+          "bbl": "3055110018.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "18",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1312",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6233176",
+          "longitude": "-73.9882997",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988102998424,
+                40.623389747767
+              ],
+              [
+                -73.988332552585,
+                40.623166768795
+              ],
+              [
+                -73.988388774396,
+                40.623200709771
+              ],
+              [
+                -73.988159164043,
+                40.623423743656
+              ],
+              [
+                -73.988102998424,
+                40.623389747767
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110019",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2056.125777907907,
+        "perimeter_ft": 246.34672483640497,
+        "rectangularity": 0.998940246275407,
+        "compactness": 0.4257610776696087,
+        "pluto": {
+          "bbl": "3055110019.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "19",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1312",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6232846",
+          "longitude": "-73.9882457",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988041641486,
+                40.623352609688
+              ],
+              [
+                -73.988271133928,
+                40.623129691261
+              ],
+              [
+                -73.988276081867,
+                40.623132678802
+              ],
+              [
+                -73.988332552585,
+                40.623166768795
+              ],
+              [
+                -73.988102998424,
+                40.623389747767
+              ],
+              [
+                -73.988041641486,
+                40.623352609688
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110020",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2245.587895572955,
+        "perimeter_ft": 249.97434557067692,
+        "rectangularity": 0.9988416838316575,
+        "compactness": 0.4515949144092599,
+        "pluto": {
+          "bbl": "3055110020.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "20",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "2755",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6232490",
+          "longitude": "-73.9881880",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988041641486,
+                40.623352609688
+              ],
+              [
+                -73.987975242625,
+                40.623312420071
+              ],
+              [
+                -73.988204668741,
+                40.623089566414
+              ],
+              [
+                -73.988221584479,
+                40.623099778597
+              ],
+              [
+                -73.988271133928,
+                40.623129691261
+              ],
+              [
+                -73.988041641486,
+                40.623352609688
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110021",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2429.4356563079104,
+        "perimeter_ft": 253.49149736598793,
+        "rectangularity": 0.9987479259520906,
+        "compactness": 0.47510376466284543,
+        "pluto": {
+          "bbl": "3055110021.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "21",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2560",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6232105",
+          "longitude": "-73.9881232",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988136626863,
+                40.623048489955
+              ],
+              [
+                -73.988148622314,
+                40.623055731469
+              ],
+              [
+                -73.988204668741,
+                40.623089566414
+              ],
+              [
+                -73.987975242625,
+                40.623312420071
+              ],
+              [
+                -73.987907269837,
+                40.623271276731
+              ],
+              [
+                -73.988136626863,
+                40.623048489955
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110022",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2486.322877905711,
+        "perimeter_ft": 254.54722966102284,
+        "rectangularity": 0.9987159145562468,
+        "compactness": 0.48220381339998614,
+        "pluto": {
+          "bbl": "3055110022.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "22",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2560",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6231721",
+          "longitude": "-73.9880548",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988136626863,
+                40.623048489955
+              ],
+              [
+                -73.987907269837,
+                40.623271276731
+              ],
+              [
+                -73.987833868799,
+                40.623226849216
+              ],
+              [
+                -73.988063153052,
+                40.623004133547
+              ],
+              [
+                -73.988080484608,
+                40.623014596646
+              ],
+              [
+                -73.988136626863,
+                40.623048489955
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110023",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2684.0067327665274,
+        "perimeter_ft": 258.3315761185145,
+        "rectangularity": 0.9986157090145422,
+        "compactness": 0.5054037705445114,
+        "pluto": {
+          "bbl": "3055110023.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "23",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3987",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6231282",
+          "longitude": "-73.9879863",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987765191711,
+                40.623185279901
+              ],
+              [
+                -73.987994406874,
+                40.622962631115
+              ],
+              [
+                -73.988009014565,
+                40.622971450403
+              ],
+              [
+                -73.988063153052,
+                40.623004133547
+              ],
+              [
+                -73.987833868799,
+                40.623226849216
+              ],
+              [
+                -73.987765191711,
+                40.623185279901
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110024",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2510.5233724119576,
+        "perimeter_ft": 254.91888741333665,
+        "rectangularity": 0.9987007834452434,
+        "compactness": 0.48547861494855665,
+        "pluto": {
+          "bbl": "3055110024.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "24",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2614",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6230842",
+          "longitude": "-73.9879143",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987708607867,
+                40.623151030112
+              ],
+              [
+                -73.987937764993,
+                40.622928436942
+              ],
+              [
+                -73.987994406874,
+                40.622962631115
+              ],
+              [
+                -73.987765191711,
+                40.623185279901
+              ],
+              [
+                -73.987708607867,
+                40.623151030112
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110025",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2067.8959107258324,
+        "perimeter_ft": 246.28750244534928,
+        "rectangularity": 0.9989267328236207,
+        "compactness": 0.4284042682273601,
+        "pluto": {
+          "bbl": "3055110025.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "25",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1440",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6230485",
+          "longitude": "-73.9878531",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987883008832,
+                40.622895380557
+              ],
+              [
+                -73.987937764993,
+                40.622928436942
+              ],
+              [
+                -73.987708607867,
+                40.623151030112
+              ],
+              [
+                -73.987653906056,
+                40.623117919519
+              ],
+              [
+                -73.987883008832,
+                40.622895380557
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110027",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1998.5994928404198,
+        "perimeter_ft": 244.9018433050413,
+        "rectangularity": 0.9989595304065524,
+        "compactness": 0.41874682676238023,
+        "pluto": {
+          "bbl": "3055110027.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "27",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "1890",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6230129",
+          "longitude": "-73.9877954",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987596972856,
+                40.623083459539
+              ],
+              [
+                -73.987826018518,
+                40.622860975491
+              ],
+              [
+                -73.987883008832,
+                40.622895380557
+              ],
+              [
+                -73.987653906056,
+                40.623117919519
+              ],
+              [
+                -73.987596972856,
+                40.623083459539
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110028",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2079.613228650493,
+        "perimeter_ft": 246.43358831049906,
+        "rectangularity": 0.9989222203612567,
+        "compactness": 0.4303210923680446,
+        "pluto": {
+          "bbl": "3055110028.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "28",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "2638",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6229799",
+          "longitude": "-73.9877414",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987538728513,
+                40.62304820397
+              ],
+              [
+                -73.987767715217,
+                40.62282577765
+              ],
+              [
+                -73.987826018518,
+                40.622860975491
+              ],
+              [
+                -73.987596972856,
+                40.623083459539
+              ],
+              [
+                -73.987538728513,
+                40.62304820397
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110029",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2127.00224923196,
+        "perimeter_ft": 247.31180445839027,
+        "rectangularity": 0.9988969474797876,
+        "compactness": 0.43700672549855424,
+        "pluto": {
+          "bbl": "3055110029.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "29",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "1290",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6229442",
+          "longitude": "-73.9876838",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987481570443,
+                40.623013606186
+              ],
+              [
+                -73.987710500034,
+                40.622791236186
+              ],
+              [
+                -73.987767715217,
+                40.62282577765
+              ],
+              [
+                -73.987538728513,
+                40.62304820397
+              ],
+              [
+                -73.987481570443,
+                40.623013606186
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110030",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2086.790891855787,
+        "perimeter_ft": 246.48883445034275,
+        "rectangularity": 0.9989151169060458,
+        "compactness": 0.43161277850175295,
+        "pluto": {
+          "bbl": "3055110030.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "30",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "1590",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6229113",
+          "longitude": "-73.9876261",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987367774536,
+                40.622944726087
+              ],
+              [
+                -73.987596589898,
+                40.622722468024
+              ],
+              [
+                -73.987654585044,
+                40.622757480415
+              ],
+              [
+                -73.987710500034,
+                40.622791236186
+              ],
+              [
+                -73.987481570443,
+                40.623013606186
+              ],
+              [
+                -73.987367774536,
+                40.622944726087
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110031",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 4153.019339004953,
+        "perimeter_ft": 286.57103422799156,
+        "rectangularity": 0.9978494658862398,
+        "compactness": 0.6354907527753303,
+        "pluto": {
+          "bbl": "3055110031.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "31",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "4007",
+          "lotfront": "40.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2376",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6228591",
+          "longitude": "-73.9875397",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987312655362,
+                40.62291136373
+              ],
+              [
+                -73.987541415452,
+                40.62268915847
+              ],
+              [
+                -73.987596589898,
+                40.622722468024
+              ],
+              [
+                -73.987367774536,
+                40.622944726087
+              ],
+              [
+                -73.987312655362,
+                40.62291136373
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110033",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2010.8424108757965,
+        "perimeter_ft": 244.88923415732077,
+        "rectangularity": 0.998952824194316,
+        "compactness": 0.4213553516866334,
+        "pluto": {
+          "bbl": "3055110033.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "33",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2272",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6228070",
+          "longitude": "-73.9874533",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987255385033,
+                40.622876698365
+              ],
+              [
+                -73.98748408801,
+                40.622654549425
+              ],
+              [
+                -73.987514729581,
+                40.622673048348
+              ],
+              [
+                -73.987541415452,
+                40.62268915847
+              ],
+              [
+                -73.987312655362,
+                40.62291136373
+              ],
+              [
+                -73.987255385033,
+                40.622876698365
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110034",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2088.8091607092415,
+        "perimeter_ft": 246.3640863718745,
+        "rectangularity": 0.9989130236078256,
+        "compactness": 0.43246785227461887,
+        "pluto": {
+          "bbl": "3055110034.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "34",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2272",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6227740",
+          "longitude": "-73.9873992",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.98748408801,
+                40.622654549425
+              ],
+              [
+                -73.987255385033,
+                40.622876698365
+              ],
+              [
+                -73.987199259984,
+                40.622842725927
+              ],
+              [
+                -73.987427905846,
+                40.6226206319
+              ],
+              [
+                -73.987441073103,
+                40.622628581202
+              ],
+              [
+                -73.98748408801,
+                40.622654549425
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110035",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2046.5504156523343,
+        "perimeter_ft": 245.5010585617781,
+        "rectangularity": 0.9989340169079634,
+        "compactness": 0.4267028794989685,
+        "pluto": {
+          "bbl": "3055110035.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "35",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2272",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6227383",
+          "longitude": "-73.9873416",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987142496916,
+                40.622808366924
+              ],
+              [
+                -73.98718955829,
+                40.622762654577
+              ],
+              [
+                -73.987233718795,
+                40.622719760284
+              ],
+              [
+                -73.987275226557,
+                40.622679440953
+              ],
+              [
+                -73.987322591203,
+                40.622633432761
+              ],
+              [
+                -73.987371085663,
+                40.622586329216
+              ],
+              [
+                -73.987427905846,
+                40.6226206319
+              ],
+              [
+                -73.987199259984,
+                40.622842725927
+              ],
+              [
+                -73.987142496916,
+                40.622808366924
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110036",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2069.2955269696176,
+        "perimeter_ft": 245.90190415910664,
+        "rectangularity": 0.998915097077841,
+        "compactness": 0.43003974880782253,
+        "pluto": {
+          "bbl": "3055110036.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "36",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2272",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6227054",
+          "longitude": "-73.9872840",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.986845807561,
+                40.622628780956
+              ],
+              [
+                -73.986891654551,
+                40.622582805793
+              ],
+              [
+                -73.98718955829,
+                40.622762654577
+              ],
+              [
+                -73.987142496916,
+                40.622808366924
+              ],
+              [
+                -73.986845807561,
+                40.622628780956
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110038",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2222.7894306380963,
+        "perimeter_ft": 252.90082580028252,
+        "rectangularity": 0.9943226827496573,
+        "compactness": 0.43672463664062694,
+        "pluto": {
+          "bbl": "3055110038.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "38",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2125",
+          "lotfront": "20.0000000",
+          "lotdepth": "106.2500000",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "bldgarea": "5400",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6226861",
+          "longitude": "-73.9870174",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.986891654551,
+                40.622582805793
+              ],
+              [
+                -73.986934950226,
+                40.622539388731
+              ],
+              [
+                -73.987233718795,
+                40.622719760284
+              ],
+              [
+                -73.98718955829,
+                40.622762654577
+              ],
+              [
+                -73.986891654551,
+                40.622582805793
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110039",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2098.6904747682784,
+        "perimeter_ft": 251.05558817169003,
+        "rectangularity": 0.9976387095396229,
+        "compactness": 0.4184258144434316,
+        "pluto": {
+          "bbl": "3055110039.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "39",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2133",
+          "lotfront": "20.0000000",
+          "lotdepth": "106.6700000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2200",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6226422",
+          "longitude": "-73.9870642",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.986934950226,
+                40.622539388731
+              ],
+              [
+                -73.986975646633,
+                40.622498578954
+              ],
+              [
+                -73.987275226557,
+                40.622679440953
+              ],
+              [
+                -73.987233718795,
+                40.622719760284
+              ],
+              [
+                -73.986934950226,
+                40.622539388731
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110040",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1978.2185504930071,
+        "perimeter_ft": 249.26411421246942,
+        "rectangularity": 0.9977848082707008,
+        "compactness": 0.4000963746596208,
+        "pluto": {
+          "bbl": "3055110040.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "40",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2142",
+          "lotfront": "20.0000000",
+          "lotdepth": "107.0800000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2200",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6225983",
+          "longitude": "-73.9871039",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.986975646633,
+                40.622498578954
+              ],
+              [
+                -73.987022083754,
+                40.622452010755
+              ],
+              [
+                -73.987322591203,
+                40.622633432761
+              ],
+              [
+                -73.987275226557,
+                40.622679440953
+              ],
+              [
+                -73.986975646633,
+                40.622498578954
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110041",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2263.894924398059,
+        "perimeter_ft": 255.149052394532,
+        "rectangularity": 0.9974838858069391,
+        "compactness": 0.4369967532948556,
+        "pluto": {
+          "bbl": "3055110041.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "41",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2150",
+          "lotfront": "20.0000000",
+          "lotdepth": "107.5000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "4400",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6225572",
+          "longitude": "-73.9871507",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987022083754,
+                40.622452010755
+              ],
+              [
+                -73.987069627639,
+                40.622404333853
+              ],
+              [
+                -73.987371085663,
+                40.622586329216
+              ],
+              [
+                -73.987322591203,
+                40.622633432761
+              ],
+              [
+                -73.987022083754,
+                40.622452010755
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110042",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2325.0789137875845,
+        "perimeter_ft": 256.8292932941581,
+        "rectangularity": 0.9974337785828846,
+        "compactness": 0.44295381665618033,
+        "pluto": {
+          "bbl": "3055110042.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "42",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2150",
+          "lotfront": "20.0000000",
+          "lotdepth": "107.5000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "3240",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6225105",
+          "longitude": "-73.9871976",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987069627639,
+                40.622404333853
+              ],
+              [
+                -73.987109280696,
+                40.622364570182
+              ],
+              [
+                -73.987411530711,
+                40.622547043342
+              ],
+              [
+                -73.987371085663,
+                40.622586329216
+              ],
+              [
+                -73.987069627639,
+                40.622404333853
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110043",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1944.7887311823893,
+        "perimeter_ft": 250.20545979054327,
+        "rectangularity": 0.9978648995665056,
+        "compactness": 0.390381050860125,
+        "pluto": {
+          "bbl": "3055110043.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "43",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2168",
+          "lotfront": "20.0000000",
+          "lotdepth": "108.4200000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2200",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6224666",
+          "longitude": "-73.9872408",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987109280696,
+                40.622364570182
+              ],
+              [
+                -73.987150425155,
+                40.622323309984
+              ],
+              [
+                -73.987453496665,
+                40.622506279911
+              ],
+              [
+                -73.987411530711,
+                40.622547043342
+              ],
+              [
+                -73.987109280696,
+                40.622364570182
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110044",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2023.3417202729688,
+        "perimeter_ft": 252.14585264344402,
+        "rectangularity": 0.9977851202345664,
+        "compactness": 0.39992213498082885,
+        "pluto": {
+          "bbl": "3055110044.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "44",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2177",
+          "lotfront": "20.0000000",
+          "lotdepth": "108.8300000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3120",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6224254",
+          "longitude": "-73.9872804",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987150425155,
+                40.622323309984
+              ],
+              [
+                -73.987195242378,
+                40.622278367503
+              ],
+              [
+                -73.987499209142,
+                40.622461876356
+              ],
+              [
+                -73.987453496665,
+                40.622506279911
+              ],
+              [
+                -73.987150425155,
+                40.622323309984
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110045",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2210.2184181411603,
+        "perimeter_ft": 256.12420823341756,
+        "rectangularity": 0.9975919600811803,
+        "compactness": 0.42339312326332434,
+        "pluto": {
+          "bbl": "3055110045.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "45",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2194",
+          "lotfront": "20.0800000",
+          "lotdepth": "109.2500000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3160",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6223815",
+          "longitude": "-73.9873237",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987195242378,
+                40.622278367503
+              ],
+              [
+                -73.98729111174,
+                40.622182227337
+              ],
+              [
+                -73.987596993478,
+                40.622366892734
+              ],
+              [
+                -73.987499209142,
+                40.622461876356
+              ],
+              [
+                -73.987195242378,
+                40.622278367503
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110046",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 4749.836853890666,
+        "perimeter_ft": 303.96622578089074,
+        "rectangularity": 0.9949047391611991,
+        "compactness": 0.6460079977877794,
+        "pluto": {
+          "bbl": "3055110046.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "46",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "4416",
+          "lotfront": "40.0800000",
+          "lotdepth": "110.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "9228",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6223129",
+          "longitude": "-73.9873957",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987427905846,
+                40.6226206319
+              ],
+              [
+                -73.987371085663,
+                40.622586329216
+              ],
+              [
+                -73.987411530711,
+                40.622547043342
+              ],
+              [
+                -73.987453496665,
+                40.622506279911
+              ],
+              [
+                -73.987499209142,
+                40.622461876356
+              ],
+              [
+                -73.987596993478,
+                40.622366892734
+              ],
+              [
+                -73.987666980832,
+                40.622409144583
+              ],
+              [
+                -73.987441073103,
+                40.622628581202
+              ],
+              [
+                -73.987427905846,
+                40.6226206319
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110049",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2518.6198992216423,
+        "perimeter_ft": 252.79304861010414,
+        "rectangularity": 0.9988142466376561,
+        "compactness": 0.4952702478202658,
+        "pluto": {
+          "bbl": "3055110049.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "49",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2554",
+          "lotfront": "25.5000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "4",
+          "bldgarea": "3200",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6224886",
+          "longitude": "-73.9875182",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.98774063814,
+                40.622453612288
+              ],
+              [
+                -73.987514729581,
+                40.622673048348
+              ],
+              [
+                -73.98748408801,
+                40.622654549425
+              ],
+              [
+                -73.987441073103,
+                40.622628581202
+              ],
+              [
+                -73.987666980832,
+                40.622409144583
+              ],
+              [
+                -73.98774063814,
+                40.622453612288
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110050",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2650.6823400306516,
+        "perimeter_ft": 255.39236630592484,
+        "rectangularity": 0.9987477340021793,
+        "compactness": 0.5106833805475725,
+        "pluto": {
+          "bbl": "3055110050.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "50",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "overlay1": "C1-2",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2554",
+          "lotfront": "25.5000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "4",
+          "bldgarea": "3200",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6225325",
+          "longitude": "-73.9875902",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.98774063814,
+                40.622453612288
+              ],
+              [
+                -73.987822497433,
+                40.622503031804
+              ],
+              [
+                -73.987596589898,
+                40.622722468024
+              ],
+              [
+                -73.987541415452,
+                40.62268915847
+              ],
+              [
+                -73.987514729581,
+                40.622673048348
+              ],
+              [
+                -73.98774063814,
+                40.622453612288
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110051",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2945.87500645155,
+        "perimeter_ft": 261.2026776333088,
+        "rectangularity": 0.9986123293535556,
+        "compactness": 0.5425864332017548,
+        "pluto": {
+          "bbl": "3055110051.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "51",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2905",
+          "lotfront": "29.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "4",
+          "bldgarea": "3200",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6225792",
+          "longitude": "-73.9876694",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987654585044,
+                40.622757480415
+              ],
+              [
+                -73.987596589898,
+                40.622722468024
+              ],
+              [
+                -73.987822497433,
+                40.622503031804
+              ],
+              [
+                -73.987880492506,
+                40.62253804338
+              ],
+              [
+                -73.987654585044,
+                40.622757480415
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110053",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2087.0550730993236,
+        "perimeter_ft": 244.29801165872823,
+        "rectangularity": 0.9990155361327308,
+        "compactness": 0.43944437407311,
+        "pluto": {
+          "bbl": "3055110053.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "53",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "bldgarea": "2576",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6226203",
+          "longitude": "-73.9877379",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987880492506,
+                40.62253804338
+              ],
+              [
+                -73.987936407427,
+                40.622571799745
+              ],
+              [
+                -73.987710500034,
+                40.622791236186
+              ],
+              [
+                -73.987654585044,
+                40.622757480415
+              ],
+              [
+                -73.987880492506,
+                40.62253804338
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110054",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2012.1938443305512,
+        "perimeter_ft": 242.8244726916252,
+        "rectangularity": 0.9990506739476525,
+        "compactness": 0.42883949061780524,
+        "pluto": {
+          "bbl": "3055110054.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "54",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "bldgarea": "2576",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6226560",
+          "longitude": "-73.9877955",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987936407427,
+                40.622571799745
+              ],
+              [
+                -73.987993623462,
+                40.622606340395
+              ],
+              [
+                -73.987767715217,
+                40.62282577765
+              ],
+              [
+                -73.987710500034,
+                40.622791236186
+              ],
+              [
+                -73.987936407427,
+                40.622571799745
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110055",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2058.9959738160087,
+        "perimeter_ft": 243.74583300752616,
+        "rectangularity": 0.9990321512433064,
+        "compactness": 0.4355028100820016,
+        "pluto": {
+          "bbl": "3055110055.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "55",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2000",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "bldgarea": "2576",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6226890",
+          "longitude": "-73.9878531",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987826018518,
+                40.622860975491
+              ],
+              [
+                -73.987767715217,
+                40.62282577765
+              ],
+              [
+                -73.987993623462,
+                40.622606340395
+              ],
+              [
+                -73.988051925768,
+                40.622641538122
+              ],
+              [
+                -73.987826018518,
+                40.622860975491
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110056",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2098.130675140988,
+        "perimeter_ft": 244.51630620439653,
+        "rectangularity": 0.9990087210241314,
+        "compactness": 0.44098797216734303,
+        "pluto": {
+          "bbl": "3055110056.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "56",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "bldgarea": "2576",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6227247",
+          "longitude": "-73.9879108",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987883008832,
+                40.622895380557
+              ],
+              [
+                -73.987826018518,
+                40.622860975491
+              ],
+              [
+                -73.988051925768,
+                40.622641538122
+              ],
+              [
+                -73.988108916011,
+                40.622675943076
+              ],
+              [
+                -73.987883008832,
+                40.622895380557
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110057",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2050.8858456014286,
+        "perimeter_ft": 243.58623235488653,
+        "rectangularity": 0.9990363155963542,
+        "compactness": 0.4343560506343537,
+        "pluto": {
+          "bbl": "3055110057.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "57",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "bldgarea": "2576",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6227576",
+          "longitude": "-73.9879684",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.987937764993,
+                40.622928436942
+              ],
+              [
+                -73.987883008832,
+                40.622895380557
+              ],
+              [
+                -73.988108916011,
+                40.622675943076
+              ],
+              [
+                -73.988163673025,
+                40.622709000057
+              ],
+              [
+                -73.987937764993,
+                40.622928436942
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110058",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1970.5053598252289,
+        "perimeter_ft": 242.00402169308592,
+        "rectangularity": 0.9990648722991564,
+        "compactness": 0.42280714514769335,
+        "pluto": {
+          "bbl": "3055110058.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "58",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "bldgarea": "2576",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6227933",
+          "longitude": "-73.9880224",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988163673025,
+                40.622709000057
+              ],
+              [
+                -73.988234922509,
+                40.622752013379
+              ],
+              [
+                -73.988009014565,
+                40.622971450403
+              ],
+              [
+                -73.987994406874,
+                40.622962631115
+              ],
+              [
+                -73.987937764993,
+                40.622928436942
+              ],
+              [
+                -73.988163673025,
+                40.622709000057
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110059",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2564.024430885303,
+        "perimeter_ft": 253.6866149996784,
+        "rectangularity": 0.9987948193349148,
+        "compactness": 0.5006531071054278,
+        "pluto": {
+          "bbl": "3055110059.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "59",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2560",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6228317",
+          "longitude": "-73.9880873",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988009014565,
+                40.622971450403
+              ],
+              [
+                -73.988234922509,
+                40.622752013379
+              ],
+              [
+                -73.98830639154,
+                40.62279515878
+              ],
+              [
+                -73.988080484608,
+                40.623014596646
+              ],
+              [
+                -73.988063153052,
+                40.623004133547
+              ],
+              [
+                -73.988009014565,
+                40.622971450403
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110060",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2571.9342531190796,
+        "perimeter_ft": 253.84230458023194,
+        "rectangularity": 0.9987855380589068,
+        "compactness": 0.5015817455562985,
+        "pluto": {
+          "bbl": "3055110060.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "60",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2560",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6228729",
+          "longitude": "-73.9881593",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988080484608,
+                40.623014596646
+              ],
+              [
+                -73.98830639154,
+                40.62279515878
+              ],
+              [
+                -73.988374529162,
+                40.62283629347
+              ],
+              [
+                -73.988148622314,
+                40.623055731469
+              ],
+              [
+                -73.988136626863,
+                40.623048489955
+              ],
+              [
+                -73.988080484608,
+                40.623014596646
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110061",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2452.0408741664737,
+        "perimeter_ft": 251.4823905695278,
+        "rectangularity": 0.9988470622876988,
+        "compactness": 0.48721697300565253,
+        "pluto": {
+          "bbl": "3055110061.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "61",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2560",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6229168",
+          "longitude": "-73.9882277",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988447491236,
+                40.622880340456
+              ],
+              [
+                -73.988221584479,
+                40.623099778597
+              ],
+              [
+                -73.988204668741,
+                40.623089566414
+              ],
+              [
+                -73.988148622314,
+                40.623055731469
+              ],
+              [
+                -73.988374529162,
+                40.62283629347
+              ],
+              [
+                -73.988447491236,
+                40.622880340456
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110062",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2625.6490078142137,
+        "perimeter_ft": 254.89964402522486,
+        "rectangularity": 0.9987653947952945,
+        "compactness": 0.5078179827918805,
+        "pluto": {
+          "bbl": "3055110062.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "62",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2560",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6229580",
+          "longitude": "-73.9882998",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988276081867,
+                40.623132678802
+              ],
+              [
+                -73.988271133928,
+                40.623129691261
+              ],
+              [
+                -73.988221584479,
+                40.623099778597
+              ],
+              [
+                -73.988447491236,
+                40.622880340456
+              ],
+              [
+                -73.988501989478,
+                40.622913240554
+              ],
+              [
+                -73.988276081867,
+                40.623132678802
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110064",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1961.182867907788,
+        "perimeter_ft": 241.82070989721677,
+        "rectangularity": 0.9990722105714419,
+        "compactness": 0.4214450635690278,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988332552585,
+                40.623166768795
+              ],
+              [
+                -73.988276081867,
+                40.623132678802
+              ],
+              [
+                -73.988501989478,
+                40.622913240554
+              ],
+              [
+                -73.988558459204,
+                40.62294733114
+              ],
+              [
+                -73.988332552585,
+                40.623166768795
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110065",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2032.1478168562066,
+        "perimeter_ft": 243.21736476704828,
+        "rectangularity": 0.9990451632161208,
+        "compactness": 0.43169398927195984,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988388774396,
+                40.623200709771
+              ],
+              [
+                -73.988332552585,
+                40.623166768795
+              ],
+              [
+                -73.988558459204,
+                40.62294733114
+              ],
+              [
+                -73.988614681868,
+                40.622981272006
+              ],
+              [
+                -73.988388774396,
+                40.623200709771
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110066",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2023.228848182734,
+        "perimeter_ft": 243.04164661998016,
+        "rectangularity": 0.9990445497639627,
+        "compactness": 0.43042102262760834,
+        "pluto": {
+          "bbl": "3055110066.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "66",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1424",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6230651",
+          "longitude": "-73.9884727",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988388774396,
+                40.623200709771
+              ],
+              [
+                -73.988614681868,
+                40.622981272006
+              ],
+              [
+                -73.988668740437,
+                40.623013906373
+              ],
+              [
+                -73.988442833033,
+                40.623233345649
+              ],
+              [
+                -73.988388774396,
+                40.623200709771
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110067",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1945.3809348166346,
+        "perimeter_ft": 241.50977569516104,
+        "rectangularity": 0.9990766882945858,
+        "compactness": 0.41912647059998487,
+        "pluto": {
+          "bbl": "3055110067.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "67",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2003",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2430",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6230980",
+          "longitude": "-73.9885303",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988442833033,
+                40.623233345649
+              ],
+              [
+                -73.988668740437,
+                40.623013906373
+              ],
+              [
+                -73.988741700133,
+                40.623057951765
+              ],
+              [
+                -73.988515793742,
+                40.623277389778
+              ],
+              [
+                -73.988442833033,
+                40.623233345649
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110068",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2625.552424961769,
+        "perimeter_ft": 254.89784480301623,
+        "rectangularity": 0.9987659000283973,
+        "compactness": 0.5078064717565323,
+        "pluto": {
+          "bbl": "3055110068.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "68",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2680",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6231365",
+          "longitude": "-73.9885915",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988741700133,
+                40.623057951765
+              ],
+              [
+                -73.988825259408,
+                40.623108395219
+              ],
+              [
+                -73.988599352199,
+                40.623327833394
+              ],
+              [
+                -73.988515793742,
+                40.623277389778
+              ],
+              [
+                -73.988741700133,
+                40.623057951765
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110069",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 3006.9622384248705,
+        "perimeter_ft": 262.4050652441217,
+        "rectangularity": 0.9985846726905583,
+        "compactness": 0.5487738523601586,
+        "pluto": {
+          "bbl": "3055110069.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "69",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3005",
+          "lotfront": "30.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2680",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6231831",
+          "longitude": "-73.9886708",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.98867187604,
+                40.623371615286
+              ],
+              [
+                -73.988599352199,
+                40.623327833394
+              ],
+              [
+                -73.988825259408,
+                40.623108395219
+              ],
+              [
+                -73.988897782237,
+                40.623152176266
+              ],
+              [
+                -73.98867187604,
+                40.623371615286
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110070",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2609.8364105850546,
+        "perimeter_ft": 254.58834847895804,
+        "rectangularity": 0.9987671288274697,
+        "compactness": 0.5059948565258042,
+        "pluto": {
+          "bbl": "3055110070.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "70",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2600",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6232298",
+          "longitude": "-73.9887500",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988784811888,
+                40.623439793449
+              ],
+              [
+                -73.988726140581,
+                40.623404374018
+              ],
+              [
+                -73.98867187604,
+                40.623371615286
+              ],
+              [
+                -73.988897782237,
+                40.623152176266
+              ],
+              [
+                -73.989010718867,
+                40.623220354209
+              ],
+              [
+                -73.988784811888,
+                40.623439793449
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110072",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 4064.137677877351,
+        "perimeter_ft": 283.2143585431461,
+        "rectangularity": 0.9980888811834797,
+        "compactness": 0.6367188987041228,
+        "pluto": {
+          "bbl": "3055110072.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "72",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "4007",
+          "lotfront": "40.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.7500000",
+          "unitsres": "2",
+          "bldgarea": "3006",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6232874",
+          "longitude": "-73.9888401",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988784811888,
+                40.623439793449
+              ],
+              [
+                -73.989010718867,
+                40.623220354209
+              ],
+              [
+                -73.989086948779,
+                40.623266374186
+              ],
+              [
+                -73.988861042817,
+                40.62348581217
+              ],
+              [
+                -73.988784811888,
+                40.623439793449
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110074",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2743.2336035386734,
+        "perimeter_ft": 257.21393629888075,
+        "rectangularity": 0.998708649528218,
+        "compactness": 0.5210551163197373,
+        "pluto": {
+          "bbl": "3055110074.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "74",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "4",
+          "bldgarea": "3213",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6233423",
+          "longitude": "-73.9889373",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988861042817,
+                40.62348581217
+              ],
+              [
+                -73.989086948779,
+                40.623266374186
+              ],
+              [
+                -73.989152383763,
+                40.62330587516
+              ],
+              [
+                -73.988926477884,
+                40.623525314677
+              ],
+              [
+                -73.988861042817,
+                40.62348581217
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110075",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2354.734050224328,
+        "perimeter_ft": 249.56674160202266,
+        "rectangularity": 0.9988876482535424,
+        "compactness": 0.47509264851637467,
+        "pluto": {
+          "bbl": "3055110075.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "75",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "3024",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6233863",
+          "longitude": "-73.9890057",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988998323486,
+                40.623568686642
+              ],
+              [
+                -73.988926477884,
+                40.623525314677
+              ],
+              [
+                -73.989152383763,
+                40.62330587516
+              ],
+              [
+                -73.989224230199,
+                40.623349246985
+              ],
+              [
+                -73.988998323486,
+                40.623568686642
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110076",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2585.44452977461,
+        "perimeter_ft": 254.10837952687888,
+        "rectangularity": 0.998781852093896,
+        "compactness": 0.503161166381852,
+        "pluto": {
+          "bbl": "3055110076.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "76",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2504",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "3024",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6234275",
+          "longitude": "-73.9890742",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.988554803581,
+                40.623663214546
+              ],
+              [
+                -73.988692238002,
+                40.623529716573
+              ],
+              [
+                -73.988750902947,
+                40.623565132507
+              ],
+              [
+                -73.988613411384,
+                40.623698687461
+              ],
+              [
+                -73.988554803581,
+                40.623663214546
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3055110111",
+        "block_key": "BK_5511",
+        "borough": "BK",
+        "block": "5511",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1284.6159945735492,
+        "perimeter_ft": 165.21114703928362,
+        "rectangularity": 0.9981495801242065,
+        "compactness": 0.5914315606804992,
+        "pluto": {
+          "bbl": "3055110111.00000000",
+          "borough": "BK",
+          "block": "5511",
+          "lot": "111",
+          "cd": "312",
+          "bct2020": "3024400",
+          "version": "26v2",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1200",
+          "lotfront": "20.0000000",
+          "lotdepth": "60.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1920",
+          "residfar": "1.50000000000",
+          "easements": "0",
+          "latitude": "40.6236058",
+          "longitude": "-73.9886527",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

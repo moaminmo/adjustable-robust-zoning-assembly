@@ -1,0 +1,6734 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917257753468,
+                40.649068704832
+              ],
+              [
+                -73.917373932976,
+                40.648993941188
+              ],
+              [
+                -73.917617244506,
+                40.649212079582
+              ],
+              [
+                -73.917500880224,
+                40.649286969818
+              ],
+              [
+                -73.917257753468,
+                40.649068704832
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480001",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "1",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8821 AVENUE B",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "JENKINS, DEBBIE",
+          "lotarea": "4000",
+          "bldgarea": "3300",
+          "comarea": "0",
+          "resarea": "3300",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "2.5000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "40.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "24.0000000",
+          "bldgdepth": "54.0000000",
+          "ext": "G",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "26520.00000",
+          "assesstot": "61020.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.83000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480001.00000000",
+          "tract2010": "934",
+          "xcoord": "1007160",
+          "ycoord": "175783",
+          "latitude": "40.6491307",
+          "longitude": "-73.9174392",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917617244506,
+                40.649212079582
+              ],
+              [
+                -73.917373932976,
+                40.648993941188
+              ],
+              [
+                -73.917456514047,
+                40.648940798208
+              ],
+              [
+                -73.917699825653,
+                40.64915893643
+              ],
+              [
+                -73.917617244506,
+                40.649212079582
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480003",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "3",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8817 AVENUE B",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "WILLIAMS, CHERYLANN",
+          "lotarea": "3000",
+          "bldgarea": "2947",
+          "comarea": "0",
+          "resarea": "1759",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.6700000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "30.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "62.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "18120.00000",
+          "assesstot": "49320.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1955",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.98000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480003.00000000",
+          "tract2010": "934",
+          "xcoord": "1007133",
+          "ycoord": "175760",
+          "latitude": "40.6490677",
+          "longitude": "-73.9175365",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917456514047,
+                40.648940798208
+              ],
+              [
+                -73.917538536403,
+                40.648888014533
+              ],
+              [
+                -73.917781848084,
+                40.649106152582
+              ],
+              [
+                -73.917699825653,
+                40.64915893643
+              ],
+              [
+                -73.917456514047,
+                40.648940798208
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480004",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "4",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8813 AVENUE B",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "8813 AVENUE INC.",
+          "lotarea": "3000",
+          "bldgarea": "2947",
+          "comarea": "0",
+          "resarea": "1759",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.6700000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "30.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "62.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "16080.00000",
+          "assesstot": "50220.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1955",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.98000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480004.00000000",
+          "tract2010": "934",
+          "xcoord": "1007110",
+          "ycoord": "175740",
+          "latitude": "40.6490128",
+          "longitude": "-73.9176195",
+          "zonemap": "17b",
+          "zmcode": true,
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917538536403,
+                40.648888014533
+              ],
+              [
+                -73.917700724014,
+                40.648783643019
+              ],
+              [
+                -73.917944034922,
+                40.64900178143
+              ],
+              [
+                -73.917781848084,
+                40.649106152582
+              ],
+              [
+                -73.917538536403,
+                40.648888014533
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480006",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "6",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8807 AVENUE B",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "RAHMAN, SUMAN",
+          "lotarea": "6000",
+          "bldgarea": "3896",
+          "comarea": "0",
+          "resarea": "3896",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "60.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "40.0000000",
+          "bldgdepth": "37.3300000",
+          "ext": "G",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "32040.00000",
+          "assesstot": "94020.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.65000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480006.00000000",
+          "tract2010": "934",
+          "xcoord": "1007076",
+          "ycoord": "175712",
+          "latitude": "40.6489361",
+          "longitude": "-73.9177421",
+          "zonemap": "17b",
+          "zmcode": true,
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917700724014,
+                40.648783643019
+              ],
+              [
+                -73.917759298485,
+                40.648745948999
+              ],
+              [
+                -73.918002610371,
+                40.648964086585
+              ],
+              [
+                -73.917944034922,
+                40.64900178143
+              ],
+              [
+                -73.917700724014,
+                40.648783643019
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480009",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "9",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8803 AVENUE B",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "WILLIAMS, JAMAL",
+          "lotarea": "2000",
+          "bldgarea": "2950",
+          "comarea": "0",
+          "resarea": "2080",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "52.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "16560.00000",
+          "assesstot": "45000.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.48000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480009.00000000",
+          "tract2010": "934",
+          "xcoord": "1007046",
+          "ycoord": "175686",
+          "latitude": "40.6488648",
+          "longitude": "-73.9178503",
+          "zonemap": "23a",
+          "zmcode": true,
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918002610371,
+                40.648964086585
+              ],
+              [
+                -73.917759298485,
+                40.648745948999
+              ],
+              [
+                -73.917818618897,
+                40.648707774157
+              ],
+              [
+                -73.918061930837,
+                40.648925911618
+              ],
+              [
+                -73.918002610371,
+                40.648964086585
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480010",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "10",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8801 AVENUE B",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "NEWTON, HELENA",
+          "lotarea": "2000",
+          "bldgarea": "3420",
+          "comarea": "0",
+          "resarea": "2200",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "1",
+          "assessland": "17700.00000",
+          "assesstot": "45360.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.71000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480010.00000000",
+          "tract2010": "934",
+          "xcoord": "1007029",
+          "ycoord": "175672",
+          "latitude": "40.6488264",
+          "longitude": "-73.9179116",
+          "zonemap": "23a",
+          "zmcode": true,
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917826180153,
+                40.649145897482
+              ],
+              [
+                -73.917781848084,
+                40.649106152582
+              ],
+              [
+                -73.917944034922,
+                40.64900178143
+              ],
+              [
+                -73.918002610371,
+                40.648964086585
+              ],
+              [
+                -73.918061930837,
+                40.648925911618
+              ],
+              [
+                -73.918106262953,
+                40.64896565641
+              ],
+              [
+                -73.917826180153,
+                40.649145897482
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480011",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "11",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "V0",
+          "landuse": "11",
+          "easements": "0",
+          "ownername": "DENNIS, JOYCE M",
+          "lotarea": "2000",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "12660.00000",
+          "assesstot": "12660.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480011.00000000",
+          "tract2010": "934",
+          "xcoord": "1007020",
+          "ycoord": "175745",
+          "latitude": "40.6490268",
+          "longitude": "-73.9179438",
+          "zonemap": "17b",
+          "zmcode": true,
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918161093227,
+                40.649014813827
+              ],
+              [
+                -73.917881010369,
+                40.649195055031
+              ],
+              [
+                -73.917849158536,
+                40.649166499169
+              ],
+              [
+                -73.917826180153,
+                40.649145897482
+              ],
+              [
+                -73.918106262953,
+                40.64896565641
+              ],
+              [
+                -73.918161093227,
+                40.649014813827
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480012",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "12",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "167 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "DENNIS, JOYCE M",
+          "lotarea": "2567",
+          "bldgarea": "1704",
+          "comarea": "0",
+          "resarea": "974",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "25.6700000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "14100.00000",
+          "assesstot": "37980.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.66000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480012.00000000",
+          "tract2010": "934",
+          "xcoord": "1007006",
+          "ycoord": "175761",
+          "latitude": "40.6490707",
+          "longitude": "-73.9179942",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917900467608,
+                40.649212499931
+              ],
+              [
+                -73.917881010369,
+                40.649195055031
+              ],
+              [
+                -73.918161093227,
+                40.649014813827
+              ],
+              [
+                -73.918212673331,
+                40.649061055656
+              ],
+              [
+                -73.917932590418,
+                40.649241297688
+              ],
+              [
+                -73.917900467608,
+                40.649212499931
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480013",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "13",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "165 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "MACKEY  REGINALD",
+          "lotarea": "2200",
+          "bldgarea": "1704",
+          "comarea": "0",
+          "resarea": "974",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "36180.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.77000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480013.00000000",
+          "tract2010": "934",
+          "xcoord": "1006991",
+          "ycoord": "175778",
+          "latitude": "40.6491174",
+          "longitude": "-73.9180482",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918212673331,
+                40.649061055656
+              ],
+              [
+                -73.918264306955,
+                40.649107346687
+              ],
+              [
+                -73.917984223986,
+                40.649287588844
+              ],
+              [
+                -73.917951799791,
+                40.64925852036
+              ],
+              [
+                -73.917932590418,
+                40.649241297688
+              ],
+              [
+                -73.918212673331,
+                40.649061055656
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480015",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "15",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "161 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "PITTS, BRENDA",
+          "lotarea": "2200",
+          "bldgarea": "1948",
+          "comarea": "0",
+          "resarea": "974",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "14280.00000",
+          "assesstot": "40200.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.89000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480015.00000000",
+          "tract2010": "934",
+          "xcoord": "1006977",
+          "ycoord": "175795",
+          "latitude": "40.6491641",
+          "longitude": "-73.9180986",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918054754654,
+                40.649350821342
+              ],
+              [
+                -73.918002289763,
+                40.649303784801
+              ],
+              [
+                -73.917984223986,
+                40.649287588844
+              ],
+              [
+                -73.918264306955,
+                40.649107346687
+              ],
+              [
+                -73.918336501071,
+                40.649172071954
+              ],
+              [
+                -73.918056419871,
+                40.649352314286
+              ],
+              [
+                -73.918054754654,
+                40.649350821342
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480016",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "16",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "159 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "CHASE, SANDRA",
+          "lotarea": "3033",
+          "bldgarea": "1704",
+          "comarea": "0",
+          "resarea": "974",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "30.3300000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "15960.00000",
+          "assesstot": "39900.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.56000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480016.00000000",
+          "tract2010": "934",
+          "xcoord": "1006960",
+          "ycoord": "175815",
+          "latitude": "40.6492191",
+          "longitude": "-73.9181598",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918056419871,
+                40.649352314286
+              ],
+              [
+                -73.918336501071,
+                40.649172071954
+              ],
+              [
+                -73.918380752419,
+                40.649211742802
+              ],
+              [
+                -73.91810067025,
+                40.649391985241
+              ],
+              [
+                -73.918056419871,
+                40.649352314286
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480017",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "17",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "155 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "BURGESS, OWEN R",
+          "lotarea": "2000",
+          "bldgarea": "2367",
+          "comarea": "0",
+          "resarea": "1680",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "45.6700000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "17580.00000",
+          "assesstot": "55080.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1950",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.18000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480017.00000000",
+          "tract2010": "934",
+          "xcoord": "1006944",
+          "ycoord": "175834",
+          "latitude": "40.6492713",
+          "longitude": "-73.9182174",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918105484362,
+                40.649396302329
+              ],
+              [
+                -73.91810067025,
+                40.649391985241
+              ],
+              [
+                -73.918380752419,
+                40.649211742802
+              ],
+              [
+                -73.918427417332,
+                40.64925357885
+              ],
+              [
+                -73.918147334189,
+                40.649433822104
+              ],
+              [
+                -73.918105484362,
+                40.649396302329
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480018",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "18",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "153 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "ENRICK NURSE AS TEE, THE ENRICK NURSE LI VING TRUST",
+          "lotarea": "2000",
+          "bldgarea": "2343",
+          "comarea": "0",
+          "resarea": "1656",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "45.6700000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "17580.00000",
+          "assesstot": "54600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1950",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.17000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480018.00000000",
+          "tract2010": "934",
+          "xcoord": "1006931",
+          "ycoord": "175849",
+          "latitude": "40.6493125",
+          "longitude": "-73.9182642",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918259262645,
+                40.64953416707
+              ],
+              [
+                -73.91820793096,
+                40.64948814678
+              ],
+              [
+                -73.918156829729,
+                40.64944233462
+              ],
+              [
+                -73.918147334189,
+                40.649433822104
+              ],
+              [
+                -73.918427417332,
+                40.64925357885
+              ],
+              [
+                -73.918545963503,
+                40.649359858022
+              ],
+              [
+                -73.918265880236,
+                40.649540100157
+              ],
+              [
+                -73.918259262645,
+                40.64953416707
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480019",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "19",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "149 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "A9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "FIELDS, OCERINE",
+          "lotarea": "5000",
+          "bldgarea": "1286",
+          "comarea": "0",
+          "resarea": "1286",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "1.5000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "50.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "39.0000000",
+          "ext": "G",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "22800.00000",
+          "assesstot": "46320.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.26000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480019.00000000",
+          "tract2010": "934",
+          "xcoord": "1006908",
+          "ycoord": "175876",
+          "latitude": "40.6493866",
+          "longitude": "-73.9183470",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918310594401,
+                40.649580186634
+              ],
+              [
+                -73.918265880236,
+                40.649540100157
+              ],
+              [
+                -73.918545963503,
+                40.649359858022
+              ],
+              [
+                -73.918627087016,
+                40.649432585754
+              ],
+              [
+                -73.918347003663,
+                40.649612828085
+              ],
+              [
+                -73.918310594401,
+                40.649580186634
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480022",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "22",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "145 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "BRATHWAITE, RICHARD",
+          "lotarea": "3500",
+          "bldgarea": "1624",
+          "comarea": "0",
+          "resarea": "928",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "35.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "43.5000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "17580.00000",
+          "assesstot": "41280.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.46000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480022.00000000",
+          "tract2010": "934",
+          "xcoord": "1006880",
+          "ycoord": "175909",
+          "latitude": "40.6494773",
+          "longitude": "-73.9184478",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918382983521,
+                40.649645084862
+              ],
+              [
+                -73.918347003663,
+                40.649612828085
+              ],
+              [
+                -73.918627087016,
+                40.649432585754
+              ],
+              [
+                -73.91867707349,
+                40.649477399133
+              ],
+              [
+                -73.918396990084,
+                40.649657641585
+              ],
+              [
+                -73.918382983521,
+                40.649645084862
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480023",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "23",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "141 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "141 EAST 88TH STREET TRUST",
+          "lotarea": "2200",
+          "bldgarea": "1690",
+          "comarea": "0",
+          "resarea": "966",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "37140.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.77000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480023.00000000",
+          "tract2010": "934",
+          "xcoord": "1006862",
+          "ycoord": "175930",
+          "latitude": "40.6495350",
+          "longitude": "-73.9185126",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918449837052,
+                40.64970501971
+              ],
+              [
+                -73.918396990084,
+                40.649657641585
+              ],
+              [
+                -73.91867707349,
+                40.649477399133
+              ],
+              [
+                -73.91873101347,
+                40.649525756715
+              ],
+              [
+                -73.918450930929,
+                40.649705999297
+              ],
+              [
+                -73.918449837052,
+                40.64970501971
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480024",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "24",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "139 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "VERNA DE GANNES",
+          "lotarea": "2200",
+          "bldgarea": "1690",
+          "comarea": "0",
+          "resarea": "966",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "37140.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.77000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480024.00000000",
+          "tract2010": "934",
+          "xcoord": "1006848",
+          "ycoord": "175947",
+          "latitude": "40.6495817",
+          "longitude": "-73.9185630",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918498790556,
+                40.649748907022
+              ],
+              [
+                -73.918450930929,
+                40.649705999297
+              ],
+              [
+                -73.91873101347,
+                40.649525756715
+              ],
+              [
+                -73.918780024163,
+                40.649569695244
+              ],
+              [
+                -73.918499940647,
+                40.649749938647
+              ],
+              [
+                -73.918498790556,
+                40.649748907022
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480026",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "26",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "137 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "PIERRE-LOUIS, KARL",
+          "lotarea": "2200",
+          "bldgarea": "1690",
+          "comarea": "0",
+          "resarea": "966",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "37140.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.77000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480026.00000000",
+          "tract2010": "934",
+          "xcoord": "1006833",
+          "ycoord": "175964",
+          "latitude": "40.6496284",
+          "longitude": "-73.9186170",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918499940647,
+                40.649749938647
+              ],
+              [
+                -73.918780024163,
+                40.649569695244
+              ],
+              [
+                -73.91883135999,
+                40.649615719497
+              ],
+              [
+                -73.918551278265,
+                40.649795963025
+              ],
+              [
+                -73.918499940647,
+                40.649749938647
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480027",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "27",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "135 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "JOELL ARCHER",
+          "lotarea": "2200",
+          "bldgarea": "1690",
+          "comarea": "0",
+          "resarea": "966",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "37140.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.77000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480027.00000000",
+          "tract2010": "934",
+          "xcoord": "1006819",
+          "ycoord": "175980",
+          "latitude": "40.6496723",
+          "longitude": "-73.9186674",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918567836661,
+                40.649810808006
+              ],
+              [
+                -73.918551278265,
+                40.649795963025
+              ],
+              [
+                -73.91883135999,
+                40.649615719497
+              ],
+              [
+                -73.918881820418,
+                40.649660956124
+              ],
+              [
+                -73.918601736794,
+                40.64984119907
+              ],
+              [
+                -73.918599171199,
+                40.649838898838
+              ],
+              [
+                -73.918567836661,
+                40.649810808006
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480028",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "28",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "131 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "DESHONG, STEVEN GARTH SR",
+          "lotarea": "2200",
+          "bldgarea": "1690",
+          "comarea": "0",
+          "resarea": "966",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "37140.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.77000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480028.00000000",
+          "tract2010": "934",
+          "xcoord": "1006805",
+          "ycoord": "175997",
+          "latitude": "40.6497190",
+          "longitude": "-73.9187178",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918656017066,
+                40.649889861883
+              ],
+              [
+                -73.918612755772,
+                40.649851077905
+              ],
+              [
+                -73.918601736794,
+                40.64984119907
+              ],
+              [
+                -73.918881820418,
+                40.649660956124
+              ],
+              [
+                -73.918942889825,
+                40.649715705857
+              ],
+              [
+                -73.918662807059,
+                40.649895948952
+              ],
+              [
+                -73.918656017066,
+                40.649889861883
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480029",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "29",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "129 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "JAMES, AMADO",
+          "lotarea": "2500",
+          "bldgarea": "1690",
+          "comarea": "0",
+          "resarea": "966",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "45.5000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13980.00000",
+          "assesstot": "39960.00000",
+          "exempttot": "6200.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.68000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480029.00000000",
+          "tract2010": "934",
+          "xcoord": "1006790",
+          "ycoord": "176015",
+          "latitude": "40.6497685",
+          "longitude": "-73.9187718",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918709472627,
+                40.649937784882
+              ],
+              [
+                -73.918700349253,
+                40.649929606441
+              ],
+              [
+                -73.918662807059,
+                40.649895948952
+              ],
+              [
+                -73.918942889825,
+                40.649715705857
+              ],
+              [
+                -73.918989556365,
+                40.649757541675
+              ],
+              [
+                -73.918709472627,
+                40.649937784882
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480030",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "30",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "125 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "CALIXTE, GUIRLANDE",
+          "lotarea": "2000",
+          "bldgarea": "1456",
+          "comarea": "0",
+          "resarea": "832",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "16.0000000",
+          "bldgdepth": "58.0000000",
+          "ext": "G",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "10980.00000",
+          "assesstot": "37080.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.73000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480030.00000000",
+          "tract2010": "934",
+          "xcoord": "1006775",
+          "ycoord": "176033",
+          "latitude": "40.6498179",
+          "longitude": "-73.9188258",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918709472627,
+                40.649937784882
+              ],
+              [
+                -73.918989556365,
+                40.649757541675
+              ],
+              [
+                -73.919082064826,
+                40.649840475579
+              ],
+              [
+                -73.91880198099,
+                40.65002071901
+              ],
+              [
+                -73.918758023753,
+                40.649981311332
+              ],
+              [
+                -73.918709472627,
+                40.649937784882
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480031",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "31",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "123 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "CLARKE, RUDOLPH JOSEPH",
+          "lotarea": "4000",
+          "bldgarea": "3960",
+          "comarea": "0",
+          "resarea": "3960",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "40.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "30.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "27180.00000",
+          "assesstot": "43140.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1999",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.99000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480031.00000000",
+          "tract2010": "934",
+          "xcoord": "1006755",
+          "ycoord": "176055",
+          "latitude": "40.6498783",
+          "longitude": "-73.9188978",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "appbbl": "3047480032.00000000",
+          "appdate": "2001-03-23T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918856769332,
+                40.650069836708
+              ],
+              [
+                -73.918814022031,
+                40.650031514821
+              ],
+              [
+                -73.91880198099,
+                40.65002071901
+              ],
+              [
+                -73.919082064826,
+                40.649840475579
+              ],
+              [
+                -73.919152064459,
+                40.649903229214
+              ],
+              [
+                -73.918871980548,
+                40.650083473516
+              ],
+              [
+                -73.918856769332,
+                40.650069836708
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480032",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "32",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "117 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B2",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "CRUMP, ORPHIA",
+          "lotarea": "3000",
+          "bldgarea": "2640",
+          "comarea": "0",
+          "resarea": "2640",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "30.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "18360.00000",
+          "assesstot": "73740.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "2006",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.88000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480032.00000000",
+          "tract2010": "934",
+          "xcoord": "1006733",
+          "ycoord": "176082",
+          "latitude": "40.6499525",
+          "longitude": "-73.9189770",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "appbbl": "3047480032.00000000",
+          "appdate": "2006-12-19T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918902121001,
+                40.650110494669
+              ],
+              [
+                -73.918871980548,
+                40.650083473516
+              ],
+              [
+                -73.919152064459,
+                40.649903229214
+              ],
+              [
+                -73.919222063301,
+                40.649965982804
+              ],
+              [
+                -73.91915898113,
+                40.65000657851
+              ],
+              [
+                -73.919097288421,
+                40.650046279963
+              ],
+              [
+                -73.919034100844,
+                40.650086943684
+              ],
+              [
+                -73.918973398669,
+                40.650126007749
+              ],
+              [
+                -73.918941979315,
+                40.650146227276
+              ],
+              [
+                -73.918915286377,
+                40.650122297478
+              ],
+              [
+                -73.918902121001,
+                40.650110494669
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480033",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "33",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "113 EAST 88 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B2",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "MAURICE COTTON, TRUSTEE",
+          "lotarea": "3000",
+          "bldgarea": "2640",
+          "comarea": "0",
+          "resarea": "2640",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "30.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "18360.00000",
+          "assesstot": "73740.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2006",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.88000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480033.00000000",
+          "tract2010": "934",
+          "xcoord": "1006713",
+          "ycoord": "176105",
+          "latitude": "40.6500157",
+          "longitude": "-73.9190489",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "appbbl": "3047480032.00000000",
+          "appdate": "2006-12-19T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.919457962128,
+                40.650177464156
+              ],
+              [
+                -73.919394697402,
+                40.650217920031
+              ],
+              [
+                -73.91915898113,
+                40.65000657851
+              ],
+              [
+                -73.919222063301,
+                40.649965982804
+              ],
+              [
+                -73.919457962128,
+                40.650177464156
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480036",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "36",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8802 AVENUE A",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "HENRY, NIGEL",
+          "lotarea": "2125",
+          "bldgarea": "2625",
+          "comarea": "0",
+          "resarea": "1722",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "21.2500000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "21.0000000",
+          "bldgdepth": "37.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "1",
+          "assessland": "17160.00000",
+          "assesstot": "57720.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.24000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480036.00000000",
+          "tract2010": "934",
+          "xcoord": "1006641",
+          "ycoord": "176129",
+          "latitude": "40.6500817",
+          "longitude": "-73.9193083",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.919394697402,
+                40.650217920031
+              ],
+              [
+                -73.919332840598,
+                40.650257475341
+              ],
+              [
+                -73.919097288421,
+                40.650046279963
+              ],
+              [
+                -73.91915898113,
+                40.65000657851
+              ],
+              [
+                -73.919394697402,
+                40.650217920031
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480037",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "37",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8804 AVENUE A",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "CRYSTAL Y. LINDSEY, TRUSTEE",
+          "lotarea": "2250",
+          "bldgarea": "1666",
+          "comarea": "0",
+          "resarea": "952",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.5000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.5000000",
+          "bldgdepth": "44.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "36960.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.74000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480037.00000000",
+          "tract2010": "934",
+          "xcoord": "1006658",
+          "ycoord": "176144",
+          "latitude": "40.6501229",
+          "longitude": "-73.9192470",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.919034100844,
+                40.650086943684
+              ],
+              [
+                -73.919097288421,
+                40.650046279963
+              ],
+              [
+                -73.919332840598,
+                40.650257475341
+              ],
+              [
+                -73.919269485239,
+                40.650297989405
+              ],
+              [
+                -73.919034100844,
+                40.650086943684
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480038",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "38",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8808 AVENUE A",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "ELMIRA NIXON",
+          "lotarea": "2250",
+          "bldgarea": "1666",
+          "comarea": "0",
+          "resarea": "952",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.5000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.5000000",
+          "bldgdepth": "44.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "36720.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.74000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480038.00000000",
+          "tract2010": "934",
+          "xcoord": "1006676",
+          "ycoord": "176158",
+          "latitude": "40.6501612",
+          "longitude": "-73.9191821",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.919269485239,
+                40.650297989405
+              ],
+              [
+                -73.919208622659,
+                40.650336908731
+              ],
+              [
+                -73.918973398669,
+                40.650126007749
+              ],
+              [
+                -73.919034100844,
+                40.650086943684
+              ],
+              [
+                -73.919269485239,
+                40.650297989405
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480039",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "39",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8810 AVENUE A",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "VELMA BRANCH",
+          "lotarea": "2250",
+          "bldgarea": "1666",
+          "comarea": "0",
+          "resarea": "952",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.5000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.5000000",
+          "bldgdepth": "44.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "36720.00000",
+          "exempttot": "22490.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.74000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480039.00000000",
+          "tract2010": "934",
+          "xcoord": "1006693",
+          "ycoord": "176173",
+          "latitude": "40.6502024",
+          "longitude": "-73.9191208",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918915933029,
+                40.650170175409
+              ],
+              [
+                -73.918946645167,
+                40.650150410717
+              ],
+              [
+                -73.918941979315,
+                40.650146227276
+              ],
+              [
+                -73.918973398669,
+                40.650126007749
+              ],
+              [
+                -73.919208622659,
+                40.650336908731
+              ],
+              [
+                -73.919146326153,
+                40.650376745399
+              ],
+              [
+                -73.918915933029,
+                40.650170175409
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480040",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "40",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8812 AVENUE A",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "MCINTOSH, JERMAINE",
+          "lotarea": "2250",
+          "bldgarea": "1666",
+          "comarea": "0",
+          "resarea": "952",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.5000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.5000000",
+          "bldgdepth": "44.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13500.00000",
+          "assesstot": "36720.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.74000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480040.00000000",
+          "tract2010": "934",
+          "xcoord": "1006709",
+          "ycoord": "176188",
+          "latitude": "40.6502435",
+          "longitude": "-73.9190631",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918854333276,
+                40.650209817071
+              ],
+              [
+                -73.918915933029,
+                40.650170175409
+              ],
+              [
+                -73.919146326153,
+                40.650376745399
+              ],
+              [
+                -73.919084562306,
+                40.650416240914
+              ],
+              [
+                -73.918854333276,
+                40.650209817071
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480041",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "41",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8816 AVENUE A",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "VIOLA P HOYTE",
+          "lotarea": "2205",
+          "bldgarea": "1666",
+          "comarea": "0",
+          "resarea": "952",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.5000000",
+          "lotdepth": "98.0000000",
+          "bldgfront": "22.5000000",
+          "bldgdepth": "44.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13440.00000",
+          "assesstot": "36720.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.76000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480041.00000000",
+          "tract2010": "934",
+          "xcoord": "1006726",
+          "ycoord": "176203",
+          "latitude": "40.6502846",
+          "longitude": "-73.9190018",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.91902144116,
+                40.650456603933
+              ],
+              [
+                -73.918791378988,
+                40.650250329749
+              ],
+              [
+                -73.918854333276,
+                40.650209817071
+              ],
+              [
+                -73.919084562306,
+                40.650416240914
+              ],
+              [
+                -73.91902144116,
+                40.650456603933
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480042",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "42",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8818 AVENUE A",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "SMITH, MELISSA",
+          "lotarea": "2205",
+          "bldgarea": "1666",
+          "comarea": "0",
+          "resarea": "952",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.5000000",
+          "lotdepth": "98.0000000",
+          "bldgfront": "22.5000000",
+          "bldgdepth": "44.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13440.00000",
+          "assesstot": "36720.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.76000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480042.00000000",
+          "tract2010": "934",
+          "xcoord": "1006744",
+          "ycoord": "176217",
+          "latitude": "40.6503230",
+          "longitude": "-73.9189369",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918728895499,
+                40.650290539878
+              ],
+              [
+                -73.918791378988,
+                40.650250329749
+              ],
+              [
+                -73.91902144116,
+                40.650456603933
+              ],
+              [
+                -73.918958792658,
+                40.650496665807
+              ],
+              [
+                -73.918728895499,
+                40.650290539878
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480043",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "43",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8822 AVENUE A",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "VERONICA KING, TRUSTEE",
+          "lotarea": "2205",
+          "bldgarea": "1666",
+          "comarea": "0",
+          "resarea": "952",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.5000000",
+          "lotdepth": "98.0000000",
+          "bldgfront": "22.5000000",
+          "bldgdepth": "44.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13440.00000",
+          "assesstot": "36960.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.76000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480043.00000000",
+          "tract2010": "934",
+          "xcoord": "1006761",
+          "ycoord": "176232",
+          "latitude": "40.6503641",
+          "longitude": "-73.9188755",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918664769396,
+                40.650331814051
+              ],
+              [
+                -73.918728895499,
+                40.650290539878
+              ],
+              [
+                -73.918958792658,
+                40.650496665807
+              ],
+              [
+                -73.918894329825,
+                40.650537887872
+              ],
+              [
+                -73.918664769396,
+                40.650331814051
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480045",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "45",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "8824 AVENUE A",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "MARTIN, ANTHONY",
+          "lotarea": "2083",
+          "bldgarea": "2625",
+          "comarea": "0",
+          "resarea": "1722",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "21.2500000",
+          "lotdepth": "98.0000000",
+          "bldgfront": "21.0000000",
+          "bldgdepth": "37.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "1",
+          "assessland": "17100.00000",
+          "assesstot": "60000.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.26000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480045.00000000",
+          "tract2010": "934",
+          "xcoord": "1006779",
+          "ycoord": "176247",
+          "latitude": "40.6504053",
+          "longitude": "-73.9188106",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918551278265,
+                40.649795963025
+              ],
+              [
+                -73.918567836661,
+                40.649810808006
+              ],
+              [
+                -73.918286255824,
+                40.649992020204
+              ],
+              [
+                -73.918217263343,
+                40.649930085364
+              ],
+              [
+                -73.918498790556,
+                40.649748907022
+              ],
+              [
+                -73.918499940647,
+                40.649749938647
+              ],
+              [
+                -73.918551278265,
+                40.649795963025
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480054",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "54",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "134 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "A2",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "THE ALLEYNE FAMILY IRREVOCABLE TRUST",
+          "lotarea": "2900",
+          "bldgarea": "1780",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "29.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "15180.00000",
+          "assesstot": "42000.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.61000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480054.00000000",
+          "tract2010": "934",
+          "xcoord": "1006895",
+          "ycoord": "176049",
+          "latitude": "40.6498615",
+          "longitude": "-73.9183933",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918168347747,
+                40.649886173366
+              ],
+              [
+                -73.918449837052,
+                40.64970501971
+              ],
+              [
+                -73.918450930929,
+                40.649705999297
+              ],
+              [
+                -73.918498790556,
+                40.649748907022
+              ],
+              [
+                -73.918217263343,
+                40.649930085364
+              ],
+              [
+                -73.918168347747,
+                40.649886173366
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480055",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "55",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "136 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "A2",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "GRIFFIN JAMES E",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "38820.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480055.00000000",
+          "tract2010": "934",
+          "xcoord": "1006911",
+          "ycoord": "176029",
+          "latitude": "40.6498066",
+          "longitude": "-73.9183357",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918101547836,
+                40.649826204666
+              ],
+              [
+                -73.918382983521,
+                40.649645084862
+              ],
+              [
+                -73.918396990084,
+                40.649657641585
+              ],
+              [
+                -73.918449837052,
+                40.64970501971
+              ],
+              [
+                -73.918168347747,
+                40.649886173366
+              ],
+              [
+                -73.918101547836,
+                40.649826204666
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480056",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "56",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "138 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "A2",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "WALKER LEVON",
+          "lotarea": "2900",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "29.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "15180.00000",
+          "assesstot": "41220.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.60000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480056.00000000",
+          "tract2010": "934",
+          "xcoord": "1006928",
+          "ycoord": "176011",
+          "latitude": "40.6497571",
+          "longitude": "-73.9182745",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918029213269,
+                40.649761269763
+              ],
+              [
+                -73.918310594401,
+                40.649580186634
+              ],
+              [
+                -73.918347003663,
+                40.649612828085
+              ],
+              [
+                -73.918382983521,
+                40.649645084862
+              ],
+              [
+                -73.918101547836,
+                40.649826204666
+              ],
+              [
+                -73.918029213269,
+                40.649761269763
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480058",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "58",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "144 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "OSTANE JOAN",
+          "lotarea": "3033",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "30.3300000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "15960.00000",
+          "assesstot": "40620.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.57000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480058.00000000",
+          "tract2010": "934",
+          "xcoord": "1006947",
+          "ycoord": "175988",
+          "latitude": "40.6496939",
+          "longitude": "-73.9182061",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917977922192,
+                40.649715224104
+              ],
+              [
+                -73.918259262645,
+                40.64953416707
+              ],
+              [
+                -73.918265880236,
+                40.649540100157
+              ],
+              [
+                -73.918310594401,
+                40.649580186634
+              ],
+              [
+                -73.918029213269,
+                40.649761269763
+              ],
+              [
+                -73.917977922192,
+                40.649715224104
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480059",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "59",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "146 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "MICHAEL LINDSEY",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "36840.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480059.00000000",
+          "tract2010": "934",
+          "xcoord": "1006964",
+          "ycoord": "175968",
+          "latitude": "40.6496390",
+          "longitude": "-73.9181449",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918259262645,
+                40.64953416707
+              ],
+              [
+                -73.917977922192,
+                40.649715224104
+              ],
+              [
+                -73.917926630263,
+                40.649669178422
+              ],
+              [
+                -73.91820793096,
+                40.64948814678
+              ],
+              [
+                -73.918259262645,
+                40.64953416707
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480060",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "60",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "148 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "NEDWELL, CHERYL",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "36840.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480060.00000000",
+          "tract2010": "934",
+          "xcoord": "1006978",
+          "ycoord": "175951",
+          "latitude": "40.6495923",
+          "longitude": "-73.9180945",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918156829729,
+                40.64944233462
+              ],
+              [
+                -73.91820793096,
+                40.64948814678
+              ],
+              [
+                -73.917926630263,
+                40.649669178422
+              ],
+              [
+                -73.917875569711,
+                40.649623340168
+              ],
+              [
+                -73.918156829729,
+                40.64944233462
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480062",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "62",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "152 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "HINDS GLORIA P",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "36840.00000",
+          "exempttot": "22550.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480062.00000000",
+          "tract2010": "934",
+          "xcoord": "1006993",
+          "ycoord": "175934",
+          "latitude": "40.6495456",
+          "longitude": "-73.9180405",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.9178242641,
+                40.649577282484
+              ],
+              [
+                -73.918105484362,
+                40.649396302329
+              ],
+              [
+                -73.918147334189,
+                40.649433822104
+              ],
+              [
+                -73.918156829729,
+                40.64944233462
+              ],
+              [
+                -73.917875569711,
+                40.649623340168
+              ],
+              [
+                -73.9178242641,
+                40.649577282484
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480063",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "63",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "154 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "NORMAN, KEVIN",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "36840.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480063.00000000",
+          "tract2010": "934",
+          "xcoord": "1007007",
+          "ycoord": "175917",
+          "latitude": "40.6494989",
+          "longitude": "-73.9179901",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917773573223,
+                40.649531776809
+              ],
+              [
+                -73.918054754654,
+                40.649350821342
+              ],
+              [
+                -73.918056419871,
+                40.649352314286
+              ],
+              [
+                -73.91810067025,
+                40.649391985241
+              ],
+              [
+                -73.918105484362,
+                40.649396302329
+              ],
+              [
+                -73.9178242641,
+                40.649577282484
+              ],
+              [
+                -73.917773573223,
+                40.649531776809
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480064",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "64",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "156 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "OUTLAW, DAVID",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "46.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "36840.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480064.00000000",
+          "tract2010": "934",
+          "xcoord": "1007021",
+          "ycoord": "175901",
+          "latitude": "40.6494550",
+          "longitude": "-73.9179397",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917721149014,
+                40.649484712766
+              ],
+              [
+                -73.918002289763,
+                40.649303784801
+              ],
+              [
+                -73.918054754654,
+                40.649350821342
+              ],
+              [
+                -73.917773573223,
+                40.649531776809
+              ],
+              [
+                -73.917721149014,
+                40.649484712766
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480065",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "65",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "160 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "BABB, CYNTHIA P",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "36840.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480065.00000000",
+          "tract2010": "934",
+          "xcoord": "1007035",
+          "ycoord": "175884",
+          "latitude": "40.6494083",
+          "longitude": "-73.9178893",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918002289763,
+                40.649303784801
+              ],
+              [
+                -73.917721149014,
+                40.649484712766
+              ],
+              [
+                -73.91767069972,
+                40.649439422936
+              ],
+              [
+                -73.917951799791,
+                40.64925852036
+              ],
+              [
+                -73.917984223986,
+                40.649287588844
+              ],
+              [
+                -73.918002289763,
+                40.649303784801
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480066",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "66",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "162 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "FRASER, MAURICE",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "36840.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480066.00000000",
+          "tract2010": "934",
+          "xcoord": "1007050",
+          "ycoord": "175867",
+          "latitude": "40.6493616",
+          "longitude": "-73.9178353",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917619408215,
+                40.649393377115
+              ],
+              [
+                -73.917900467608,
+                40.649212499931
+              ],
+              [
+                -73.917932590418,
+                40.649241297688
+              ],
+              [
+                -73.917951799791,
+                40.64925852036
+              ],
+              [
+                -73.91767069972,
+                40.649439422936
+              ],
+              [
+                -73.917619408215,
+                40.649393377115
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480067",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "67",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "164 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "REMIZARD JEAN FRANCOIS",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "36840.00000",
+          "exempttot": "19820.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480067.00000000",
+          "tract2010": "934",
+          "xcoord": "1007064",
+          "ycoord": "175851",
+          "latitude": "40.6493176",
+          "longitude": "-73.9177849",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917568137978,
+                40.649347349556
+              ],
+              [
+                -73.917849158536,
+                40.649166499169
+              ],
+              [
+                -73.917881010369,
+                40.649195055031
+              ],
+              [
+                -73.917900467608,
+                40.649212499931
+              ],
+              [
+                -73.917619408215,
+                40.649393377115
+              ],
+              [
+                -73.917568137978,
+                40.649347349556
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480068",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "68",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "168 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "WILLIAMS, ADAMSKI W",
+          "lotarea": "2200",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "22.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.0000000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13620.00000",
+          "assesstot": "36840.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.79000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480068.00000000",
+          "tract2010": "934",
+          "xcoord": "1007078",
+          "ycoord": "175834",
+          "latitude": "40.6492709",
+          "longitude": "-73.9177345",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.917699825653,
+                40.64915893643
+              ],
+              [
+                -73.917781848084,
+                40.649106152582
+              ],
+              [
+                -73.917826180153,
+                40.649145897482
+              ],
+              [
+                -73.917849158536,
+                40.649166499169
+              ],
+              [
+                -73.917568137978,
+                40.649347349556
+              ],
+              [
+                -73.917500880224,
+                40.649286969818
+              ],
+              [
+                -73.917617244506,
+                40.649212079582
+              ],
+              [
+                -73.917699825653,
+                40.64915893643
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480069",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "69",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "170 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "A9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "GAIL LEWIS",
+          "lotarea": "3167",
+          "bldgarea": "1743",
+          "comarea": "0",
+          "resarea": "996",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "31.6700000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "22.3300000",
+          "bldgdepth": "46.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "16740.00000",
+          "assesstot": "39300.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.55000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480069.00000000",
+          "tract2010": "934",
+          "xcoord": "1007094",
+          "ycoord": "175814",
+          "latitude": "40.6492160",
+          "longitude": "-73.9176769",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918620280363,
+                40.650291875434
+              ],
+              [
+                -73.918856294927,
+                40.650139986568
+              ],
+              [
+                -73.918902121001,
+                40.650110494669
+              ],
+              [
+                -73.918915286377,
+                40.650122297478
+              ],
+              [
+                -73.918941979315,
+                40.650146227276
+              ],
+              [
+                -73.918946645167,
+                40.650150410717
+              ],
+              [
+                -73.918915933029,
+                40.650170175409
+              ],
+              [
+                -73.918854333276,
+                40.650209817071
+              ],
+              [
+                -73.918791378988,
+                40.650250329749
+              ],
+              [
+                -73.918728895499,
+                40.650290539878
+              ],
+              [
+                -73.918664769396,
+                40.650331814051
+              ],
+              [
+                -73.918620280363,
+                40.650291875434
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480146",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "146",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "114 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "THERESA J GAY",
+          "lotarea": "1900",
+          "bldgarea": "1724",
+          "comarea": "0",
+          "resarea": "1254",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "19.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "33.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13140.00000",
+          "assesstot": "42900.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.91000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480146.00000000",
+          "tract2010": "934",
+          "xcoord": "1006786",
+          "ycoord": "176176",
+          "latitude": "40.6502104",
+          "longitude": "-73.9187856",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918574962905,
+                40.650251194199
+              ],
+              [
+                -73.918810544175,
+                40.650099585307
+              ],
+              [
+                -73.918856769332,
+                40.650069836708
+              ],
+              [
+                -73.918871980548,
+                40.650083473516
+              ],
+              [
+                -73.918902121001,
+                40.650110494669
+              ],
+              [
+                -73.918856294927,
+                40.650139986568
+              ],
+              [
+                -73.918620280363,
+                40.650291875434
+              ],
+              [
+                -73.918574962905,
+                40.650251194199
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480147",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "147",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "116 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "1516 EAST 45TH STREET LLC",
+          "lotarea": "1900",
+          "bldgarea": "1270",
+          "comarea": "0",
+          "resarea": "924",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "19.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "33.0000000",
+          "ext": "G",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "11760.00000",
+          "assesstot": "39420.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.67000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480147.00000000",
+          "tract2010": "934",
+          "xcoord": "1006799",
+          "ycoord": "176162",
+          "latitude": "40.6501719",
+          "longitude": "-73.9187388",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918532249811,
+                40.650212851151
+              ],
+              [
+                -73.918767422028,
+                40.650061504679
+              ],
+              [
+                -73.918814022031,
+                40.650031514821
+              ],
+              [
+                -73.918856769332,
+                40.650069836708
+              ],
+              [
+                -73.918810544175,
+                40.650099585307
+              ],
+              [
+                -73.918574962905,
+                40.650251194199
+              ],
+              [
+                -73.918532249811,
+                40.650212851151
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480148",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "148",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "118 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "VOLTAIRE, JOSEPH S",
+          "lotarea": "1900",
+          "bldgarea": "1724",
+          "comarea": "0",
+          "resarea": "1254",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "19.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "33.0000000",
+          "ext": "EG",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "12720.00000",
+          "assesstot": "44940.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.91000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480148.00000000",
+          "tract2010": "934",
+          "xcoord": "1006811",
+          "ycoord": "176147",
+          "latitude": "40.6501307",
+          "longitude": "-73.9186956",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918476294065,
+                40.65016261945
+              ],
+              [
+                -73.918758023753,
+                40.649981311332
+              ],
+              [
+                -73.91880198099,
+                40.65002071901
+              ],
+              [
+                -73.918814022031,
+                40.650031514821
+              ],
+              [
+                -73.918767422028,
+                40.650061504679
+              ],
+              [
+                -73.918532249811,
+                40.650212851151
+              ],
+              [
+                -73.918489964366,
+                40.650174891343
+              ],
+              [
+                -73.918476294065,
+                40.65016261945
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480149",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "149",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "120 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "RICARDO CORRIEA",
+          "lotarea": "2400",
+          "bldgarea": "1724",
+          "comarea": "0",
+          "resarea": "1254",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "24.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "33.0000000",
+          "ext": "EG",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13920.00000",
+          "assesstot": "45840.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.72000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480149.00000000",
+          "tract2010": "934",
+          "xcoord": "1006825",
+          "ycoord": "176131",
+          "latitude": "40.6500868",
+          "longitude": "-73.9186452",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918418666712,
+                40.650110885643
+              ],
+              [
+                -73.918651908703,
+                40.649960780874
+              ],
+              [
+                -73.918700349253,
+                40.649929606441
+              ],
+              [
+                -73.918709472627,
+                40.649937784882
+              ],
+              [
+                -73.918758023753,
+                40.649981311332
+              ],
+              [
+                -73.918476294065,
+                40.65016261945
+              ],
+              [
+                -73.918468275644,
+                40.650155420586
+              ],
+              [
+                -73.918418666712,
+                40.650110885643
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480150",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "150",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "124 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "SANDY, AS TRUSTEE, CLARENCE",
+          "lotarea": "2400",
+          "bldgarea": "1724",
+          "comarea": "0",
+          "resarea": "1254",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "24.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "33.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13920.00000",
+          "assesstot": "45840.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.72000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480150.00000000",
+          "tract2010": "934",
+          "xcoord": "1006841",
+          "ycoord": "176113",
+          "latitude": "40.6500373",
+          "longitude": "-73.9185876",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918374367811,
+                40.650071119218
+              ],
+              [
+                -73.918607737406,
+                40.649920932768
+              ],
+              [
+                -73.918656017066,
+                40.649889861883
+              ],
+              [
+                -73.918662807059,
+                40.649895948952
+              ],
+              [
+                -73.918700349253,
+                40.649929606441
+              ],
+              [
+                -73.918651908703,
+                40.649960780874
+              ],
+              [
+                -73.918418666712,
+                40.650110885643
+              ],
+              [
+                -73.918374367811,
+                40.650071119218
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480151",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "151",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "126 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "RILEY DAWN M",
+          "lotarea": "1900",
+          "bldgarea": "1724",
+          "comarea": "0",
+          "resarea": "1254",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "19.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "33.0000000",
+          "ext": "EG",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13140.00000",
+          "assesstot": "42600.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.91000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480151.00000000",
+          "tract2010": "934",
+          "xcoord": "1006855",
+          "ycoord": "176096",
+          "latitude": "40.6499906",
+          "longitude": "-73.9185372",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918331139803,
+                40.650032312673
+              ],
+              [
+                -73.918564633541,
+                40.649882047173
+              ],
+              [
+                -73.918612755772,
+                40.649851077905
+              ],
+              [
+                -73.918656017066,
+                40.649889861883
+              ],
+              [
+                -73.918607737406,
+                40.649920932768
+              ],
+              [
+                -73.918374367811,
+                40.650071119218
+              ],
+              [
+                -73.918331139803,
+                40.650032312673
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480152",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "152",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "128 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "BROWN, EARLANDO",
+          "lotarea": "1900",
+          "bldgarea": "1724",
+          "comarea": "0",
+          "resarea": "1254",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "19.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "33.0000000",
+          "ext": "EG",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "12720.00000",
+          "assesstot": "44940.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.91000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480152.00000000",
+          "tract2010": "934",
+          "xcoord": "1006867",
+          "ycoord": "176082",
+          "latitude": "40.6499522",
+          "longitude": "-73.9184940",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.918286255824,
+                40.649992020204
+              ],
+              [
+                -73.918567836661,
+                40.649810808006
+              ],
+              [
+                -73.918599171199,
+                40.649838898838
+              ],
+              [
+                -73.918601736794,
+                40.64984119907
+              ],
+              [
+                -73.918612755772,
+                40.649851077905
+              ],
+              [
+                -73.918564633541,
+                40.649882047173
+              ],
+              [
+                -73.918331139803,
+                40.650032312673
+              ],
+              [
+                -73.918286255824,
+                40.649992020204
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "3047480153",
+        "pluto": {
+          "borough": "BK",
+          "block": "4748",
+          "lot": "153",
+          "cd": "317",
+          "ct2010": "934",
+          "cb2010": "1006",
+          "schooldist": "18",
+          "council": "42",
+          "zipcode": "11236",
+          "firecomp": "E310",
+          "policeprct": "67",
+          "healtharea": "7510",
+          "sanitboro": "3",
+          "sanitsub": "3E",
+          "address": "130 EAST 89 STREET",
+          "zonedist1": "R5",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "HARRIS SHARON F",
+          "lotarea": "1900",
+          "bldgarea": "1724",
+          "comarea": "0",
+          "resarea": "1254",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "19.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "33.0000000",
+          "ext": "EG",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "13140.00000",
+          "assesstot": "42900.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1940",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.91000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "3",
+          "bbl": "3047480153.00000000",
+          "tract2010": "934",
+          "xcoord": "1006879",
+          "ycoord": "176067",
+          "latitude": "40.6499110",
+          "longitude": "-73.9184509",
+          "zonemap": "17b",
+          "sanborn": "317 001",
+          "taxmap": "31504",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "17",
+          "healthcenterdistrict": "33",
+          "bct2020": "3093400",
+          "bctcb2020": "30934001002",
+          "transitzone": "Beyond the Greater Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

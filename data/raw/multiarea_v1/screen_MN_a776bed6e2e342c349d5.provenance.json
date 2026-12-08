@@ -1,0 +1,12 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27MN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+  "file": "screen_MN_a776bed6e2e342c349d5.json",
+  "retrieved_utc": "2026-10-22T15:15:37.249076+00:00",
+  "sha256": "06be75303cde9d42a635fd31624b68ff7cf990de68322a66f6bf3f812416abeb",
+  "bytes": 89994,
+  "headers": {
+    "Content-Type": "application/json;charset=utf-8",
+    "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNWUGExTXR5N0ItRDJ0cmVfVDNvVkNvRzVKWW8---gziqnnLlNz7A6N1AWWjaexMIcYBTXbw--gzip--gzip\"",
+    "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+  }
+}

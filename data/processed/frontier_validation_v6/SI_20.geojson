@@ -1,0 +1,4708 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.07994547329,
+                40.642351568479
+              ],
+              [
+                -74.079993683998,
+                40.642328870477
+              ],
+              [
+                -74.080035874449,
+                40.642309007685
+              ],
+              [
+                -74.080083407474,
+                40.642286628425
+              ],
+              [
+                -74.0801317951,
+                40.642263848031
+              ],
+              [
+                -74.080184297272,
+                40.642239129606
+              ],
+              [
+                -74.079961571148,
+                40.641891349346
+              ],
+              [
+                -74.080471737121,
+                40.641810626097
+              ],
+              [
+                -74.080475868364,
+                40.641826357995
+              ],
+              [
+                -74.08048533769,
+                40.641860340703
+              ],
+              [
+                -74.080502270134,
+                40.641915382692
+              ],
+              [
+                -74.080520126049,
+                40.641967425758
+              ],
+              [
+                -74.080539057115,
+                40.642017565249
+              ],
+              [
+                -74.080563410519,
+                40.642076227784
+              ],
+              [
+                -74.080579048538,
+                40.642111123843
+              ],
+              [
+                -74.080596162726,
+                40.642147738287
+              ],
+              [
+                -74.080003869759,
+                40.642426592913
+              ],
+              [
+                -74.07994547329,
+                40.642351568479
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200001",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "1",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "117 DANIEL LOW TERRACE",
+          "zonedist1": "R2",
+          "zonedist2": "R4",
+          "spdist1": "HS",
+          "splitzone": true,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "RICHARD S WEISS",
+          "lotarea": "16735",
+          "bldgarea": "4434",
+          "comarea": "0",
+          "resarea": "4434",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "124.0000000",
+          "lotdepth": "146.0000000",
+          "bldgfront": "57.0000000",
+          "bldgdepth": "32.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": true,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "27420.00000",
+          "assesstot": "55800.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1885",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.26000000000",
+          "residfar": "0.75000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "1.00000000000",
+          "affresfar": "1.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200001.00000000",
+          "tract2010": "9",
+          "xcoord": "961972",
+          "ycoord": "173207",
+          "latitude": "40.6420618",
+          "longitude": "-74.0802748",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079697600371,
+                40.642570783841
+              ],
+              [
+                -74.080003869759,
+                40.642426592913
+              ],
+              [
+                -74.080596162726,
+                40.642147738287
+              ],
+              [
+                -74.080606195053,
+                40.642168903971
+              ],
+              [
+                -74.080629548726,
+                40.642211613875
+              ],
+              [
+                -74.080657776457,
+                40.642254908487
+              ],
+              [
+                -74.08069268327,
+                40.642300124411
+              ],
+              [
+                -74.08073244322,
+                40.642343862725
+              ],
+              [
+                -74.080752292181,
+                40.642363336512
+              ],
+              [
+                -74.080779285097,
+                40.642387754853
+              ],
+              [
+                -74.080794105655,
+                40.642400269452
+              ],
+              [
+                -74.080807282906,
+                40.642410913304
+              ],
+              [
+                -74.080833106874,
+                40.642430568382
+              ],
+              [
+                -74.080859021421,
+                40.642448836329
+              ],
+              [
+                -74.080904869649,
+                40.642478009668
+              ],
+              [
+                -74.080942271424,
+                40.642499184872
+              ],
+              [
+                -74.080968271538,
+                40.64251266196
+              ],
+              [
+                -74.080989602081,
+                40.642523013363
+              ],
+              [
+                -74.081005814099,
+                40.642530476196
+              ],
+              [
+                -74.081012051452,
+                40.642534026586
+              ],
+              [
+                -74.081017110372,
+                40.642537201178
+              ],
+              [
+                -74.081026697506,
+                40.642544067194
+              ],
+              [
+                -74.081036785945,
+                40.642552790001
+              ],
+              [
+                -74.081044321854,
+                40.642560675623
+              ],
+              [
+                -74.081051431114,
+                40.642569689323
+              ],
+              [
+                -74.08105379313,
+                40.642573158825
+              ],
+              [
+                -74.081058589635,
+                40.642581285284
+              ],
+              [
+                -74.080530820257,
+                40.642829763745
+              ],
+              [
+                -74.08006935571,
+                40.643048390776
+              ],
+              [
+                -74.079697600371,
+                40.642570783841
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200008",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "8",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "100 DANIEL LOW TERRACE",
+          "zonedist1": "R4",
+          "zonedist2": "R2",
+          "spdist1": "HS",
+          "splitzone": true,
+          "bldgclass": "D1",
+          "landuse": "3",
+          "easements": "0",
+          "ownertype": "X",
+          "ownername": "BELMONT DANIEL HOUSING DEVELOPMENT FUND CORP",
+          "lotarea": "61800",
+          "bldgarea": "63825",
+          "comarea": "0",
+          "resarea": "63825",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "6.0000000",
+          "unitsres": "105",
+          "unitstotal": "105",
+          "lotfront": "205.0000000",
+          "lotdepth": "323.0000000",
+          "bldgfront": "148.0000000",
+          "bldgdepth": "70.0000000",
+          "ext": "G",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "1112400.00000",
+          "assesstot": "3307950.00000",
+          "exempttot": "3307950.00000",
+          "yearbuilt": "1966",
+          "yearalter1": "2022",
+          "yearalter2": "0",
+          "builtfar": "1.03000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200008.00000000",
+          "tract2010": "9",
+          "xcoord": "961952",
+          "ycoord": "173399",
+          "latitude": "40.6425887",
+          "longitude": "-74.0803475",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080604900916,
+                40.642924916682
+              ],
+              [
+                -74.080571787586,
+                40.642882393497
+              ],
+              [
+                -74.080530820257,
+                40.642829763745
+              ],
+              [
+                -74.081058589635,
+                40.642581285284
+              ],
+              [
+                -74.081063054037,
+                40.642590913572
+              ],
+              [
+                -74.081067043122,
+                40.642603371829
+              ],
+              [
+                -74.081068341286,
+                40.642609663985
+              ],
+              [
+                -74.081070452449,
+                40.64261925107
+              ],
+              [
+                -74.081074701671,
+                40.642638541861
+              ],
+              [
+                -74.081088027237,
+                40.6426990425
+              ],
+              [
+                -74.080605805409,
+                40.642926076852
+              ],
+              [
+                -74.080604900916,
+                40.642924916682
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200019",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "19",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "79 DANIEL LOW TERRACE",
+          "zonedist1": "R2",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "JOSEPH A ANDERSON",
+          "lotarea": "6233",
+          "bldgarea": "2284",
+          "comarea": "0",
+          "resarea": "2284",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "40.0000000",
+          "lotdepth": "171.0000000",
+          "bldgfront": "27.0000000",
+          "bldgdepth": "45.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "12540.00000",
+          "assesstot": "43020.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.37000000000",
+          "residfar": "0.75000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "1.00000000000",
+          "affresfar": "1.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200019.00000000",
+          "tract2010": "9",
+          "xcoord": "961821",
+          "ycoord": "173457",
+          "latitude": "40.6427476",
+          "longitude": "-74.0808197",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080644048148,
+                40.642975095382
+              ],
+              [
+                -74.080605805409,
+                40.642926076852
+              ],
+              [
+                -74.081088027237,
+                40.6426990425
+              ],
+              [
+                -74.081110731588,
+                40.642802126478
+              ],
+              [
+                -74.080670602993,
+                40.643009342938
+              ],
+              [
+                -74.080644048148,
+                40.642975095382
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200021",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "21",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "75 DANIEL LOW TERRACE",
+          "zonedist1": "R2",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "MARZENA ELLIS",
+          "lotarea": "6080",
+          "bldgarea": "2284",
+          "comarea": "0",
+          "resarea": "2284",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "41.0000000",
+          "lotdepth": "160.0000000",
+          "bldgfront": "27.0000000",
+          "bldgdepth": "45.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "12660.00000",
+          "assesstot": "45180.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.38000000000",
+          "residfar": "0.75000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "1.00000000000",
+          "affresfar": "1.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200021.00000000",
+          "tract2010": "9",
+          "xcoord": "961807",
+          "ycoord": "173494",
+          "latitude": "40.6428491",
+          "longitude": "-74.0808703",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080720082439,
+                40.643072909273
+              ],
+              [
+                -74.080679828124,
+                40.643021194647
+              ],
+              [
+                -74.080670602993,
+                40.643009342938
+              ],
+              [
+                -74.081110731588,
+                40.642802126478
+              ],
+              [
+                -74.08113468174,
+                40.642910854786
+              ],
+              [
+                -74.080738960507,
+                40.643097163272
+              ],
+              [
+                -74.080720082439,
+                40.643072909273
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200023",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "23",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "71 DANIEL LOW TERRACE",
+          "zonedist1": "R2",
+          "zonedist2": "R4",
+          "spdist1": "HS",
+          "splitzone": true,
+          "bldgclass": "A1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "CHARMAINE SIMMS",
+          "lotarea": "5162",
+          "bldgarea": "2284",
+          "comarea": "0",
+          "resarea": "2284",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "1.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "41.0000000",
+          "lotdepth": "143.0000000",
+          "bldgfront": "27.0000000",
+          "bldgdepth": "45.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "10860.00000",
+          "assesstot": "46560.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.44000000000",
+          "residfar": "0.75000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "1.00000000000",
+          "affresfar": "1.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200023.00000000",
+          "tract2010": "9",
+          "xcoord": "961795",
+          "ycoord": "173529",
+          "latitude": "40.6429451",
+          "longitude": "-74.0809136",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080799374476,
+                40.643174775906
+              ],
+              [
+                -74.080760494805,
+                40.643124827546
+              ],
+              [
+                -74.080738960507,
+                40.643097163272
+              ],
+              [
+                -74.08113468174,
+                40.642910854786
+              ],
+              [
+                -74.081149578745,
+                40.642978490577
+              ],
+              [
+                -74.081156553131,
+                40.643022941188
+              ],
+              [
+                -74.080808675414,
+                40.643186725222
+              ],
+              [
+                -74.080799374476,
+                40.643174775906
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200025",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "25",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "67 DANIEL LOW TERRACE",
+          "zonedist1": "R2",
+          "zonedist2": "R4",
+          "spdist1": "HS",
+          "splitzone": true,
+          "bldgclass": "A1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "AUREY, WILLIAM",
+          "lotarea": "4566",
+          "bldgarea": "2283",
+          "comarea": "0",
+          "resarea": "2283",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "41.0000000",
+          "lotdepth": "127.0000000",
+          "bldgfront": "27.0000000",
+          "bldgdepth": "45.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "10200.00000",
+          "assesstot": "45300.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.50000000000",
+          "residfar": "0.75000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "1.00000000000",
+          "affresfar": "1.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200025.00000000",
+          "tract2010": "9",
+          "xcoord": "961782",
+          "ycoord": "173565",
+          "latitude": "40.6430439",
+          "longitude": "-74.0809606",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080860619179,
+                40.643253457379
+              ],
+              [
+                -74.080827515665,
+                40.643210929344
+              ],
+              [
+                -74.080808675414,
+                40.643186725222
+              ],
+              [
+                -74.081156553131,
+                40.643022941188
+              ],
+              [
+                -74.08115991481,
+                40.643039806298
+              ],
+              [
+                -74.081167437908,
+                40.643071986577
+              ],
+              [
+                -74.081174746563,
+                40.643098498606
+              ],
+              [
+                -74.081186036118,
+                40.643133724387
+              ],
+              [
+                -74.080879688596,
+                40.643277955046
+              ],
+              [
+                -74.080860619179,
+                40.643253457379
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200027",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "27",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "63 DANIEL LOW TERRACE",
+          "zonedist1": "R2",
+          "zonedist2": "R4",
+          "spdist1": "HS",
+          "splitzone": true,
+          "bldgclass": "A1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "RAJU, ANIECE K",
+          "lotarea": "4280",
+          "bldgarea": "2230",
+          "comarea": "0",
+          "resarea": "2230",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "40.0000000",
+          "lotdepth": "112.0000000",
+          "bldgfront": "27.0000000",
+          "bldgdepth": "45.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "9960.00000",
+          "assesstot": "43860.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.52000000000",
+          "residfar": "0.75000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "1.00000000000",
+          "affresfar": "1.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200027.00000000",
+          "tract2010": "9",
+          "xcoord": "961769",
+          "ycoord": "173602",
+          "latitude": "40.6431454",
+          "longitude": "-74.0810076",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080879688596,
+                40.643277955046
+              ],
+              [
+                -74.081186036118,
+                40.643133724387
+              ],
+              [
+                -74.081193566602,
+                40.643154519372
+              ],
+              [
+                -74.081199739639,
+                40.643170352388
+              ],
+              [
+                -74.081205012349,
+                40.643183151229
+              ],
+              [
+                -74.081209552659,
+                40.64319370557
+              ],
+              [
+                -74.081213607824,
+                40.643202802926
+              ],
+              [
+                -74.081217797676,
+                40.643211905105
+              ],
+              [
+                -74.081222991521,
+                40.643222808209
+              ],
+              [
+                -74.081233688519,
+                40.643244084387
+              ],
+              [
+                -74.081242320647,
+                40.643260490445
+              ],
+              [
+                -74.080966993262,
+                40.643390115594
+              ],
+              [
+                -74.080879688596,
+                40.643277955046
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200029",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "29",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "59 DANIEL LOW TERRACE",
+          "zonedist1": "R2",
+          "zonedist2": "R4",
+          "spdist1": "HS",
+          "splitzone": true,
+          "bldgclass": "A1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "MCDORE, ROGER WILLS",
+          "lotarea": "5013",
+          "bldgarea": "2284",
+          "comarea": "0",
+          "resarea": "2284",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "51.1800000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "27.0000000",
+          "bldgdepth": "45.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "9120.00000",
+          "assesstot": "40320.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.46000000000",
+          "residfar": "0.75000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "1.00000000000",
+          "affresfar": "1.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200029.00000000",
+          "tract2010": "9",
+          "xcoord": "961752",
+          "ycoord": "173642",
+          "latitude": "40.6432552",
+          "longitude": "-74.0810690",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080966993262,
+                40.643390115594
+              ],
+              [
+                -74.081242320647,
+                40.643260490445
+              ],
+              [
+                -74.081268094026,
+                40.64330791339
+              ],
+              [
+                -74.081302346207,
+                40.643365470499
+              ],
+              [
+                -74.081331671407,
+                40.643408542122
+              ],
+              [
+                -74.081075293215,
+                40.643529247138
+              ],
+              [
+                -74.080966993262,
+                40.643390115594
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200035",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "35",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "55 DANIEL LOW TERRACE",
+          "zonedist1": "R2",
+          "zonedist2": "R4",
+          "spdist1": "HS",
+          "splitzone": true,
+          "bldgclass": "A1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "LUIS F ROJAS",
+          "lotarea": "5340",
+          "bldgarea": "2284",
+          "comarea": "0",
+          "resarea": "2284",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "60.0000000",
+          "lotdepth": "89.0000000",
+          "bldgfront": "27.0000000",
+          "bldgdepth": "45.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "10560.00000",
+          "assesstot": "43980.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.43000000000",
+          "residfar": "0.75000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "1.00000000000",
+          "affresfar": "1.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200035.00000000",
+          "tract2010": "9",
+          "xcoord": "961729",
+          "ycoord": "173690",
+          "latitude": "40.6433869",
+          "longitude": "-74.0811520",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080790429927,
+                40.643286503177
+              ],
+              [
+                -74.080860619179,
+                40.643253457379
+              ],
+              [
+                -74.080879688596,
+                40.643277955046
+              ],
+              [
+                -74.080966993262,
+                40.643390115594
+              ],
+              [
+                -74.081075293215,
+                40.643529247138
+              ],
+              [
+                -74.081005103778,
+                40.643562292363
+              ],
+              [
+                -74.080790429927,
+                40.643286503177
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200037",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "37",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "6 VINE STREET",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "MILTON FAY",
+          "lotarea": "3050",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "25.0000000",
+          "lotdepth": "122.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "8880.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.33000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200037.00000000",
+          "tract2010": "9",
+          "xcoord": "961790",
+          "ycoord": "173694",
+          "latitude": "40.6433980",
+          "longitude": "-74.0809322",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080883756901,
+                40.643553608514
+              ],
+              [
+                -74.080849513117,
+                40.643509614123
+              ],
+              [
+                -74.080816408561,
+                40.643467086789
+              ],
+              [
+                -74.080775989477,
+                40.64341516011
+              ],
+              [
+                -74.080741390134,
+                40.643370709906
+              ],
+              [
+                -74.080706574643,
+                40.64332598229
+              ],
+              [
+                -74.080790429927,
+                40.643286503177
+              ],
+              [
+                -74.081005103778,
+                40.643562292363
+              ],
+              [
+                -74.080921248275,
+                40.643601772334
+              ],
+              [
+                -74.080883756901,
+                40.643553608514
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200039",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "39",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "8 VINE STREET",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "THE LAWRENCE E. BAILEY IRREVOCABLE TRUST",
+          "lotarea": "3075",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "25.0000000",
+          "lotdepth": "123.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "8160.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.33000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200039.00000000",
+          "tract2010": "9",
+          "xcoord": "961811",
+          "ycoord": "173707",
+          "latitude": "40.6434338",
+          "longitude": "-74.0808566",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080883756901,
+                40.643553608514
+              ],
+              [
+                -74.080921248275,
+                40.643601772334
+              ],
+              [
+                -74.080613044913,
+                40.643746874181
+              ],
+              [
+                -74.080574800695,
+                40.643697742516
+              ],
+              [
+                -74.080883756901,
+                40.643553608514
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200041",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "41",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "48 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "REAVEN E. MAZYCK",
+          "lotarea": "2300",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "23.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "7260.00000",
+          "assesstot": "31080.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.44000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200041.00000000",
+          "tract2010": "9",
+          "xcoord": "961841",
+          "ycoord": "173782",
+          "latitude": "40.6436397",
+          "longitude": "-74.0807487",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080541310027,
+                40.643654717887
+              ],
+              [
+                -74.080849513117,
+                40.643509614123
+              ],
+              [
+                -74.080883756901,
+                40.643553608514
+              ],
+              [
+                -74.080574800695,
+                40.643697742516
+              ],
+              [
+                -74.080541310027,
+                40.643654717887
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200042",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "42",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "50 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "HAN-JOO MOON",
+          "lotarea": "2000",
+          "bldgarea": "1240",
+          "comarea": "0",
+          "resarea": "1240",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "52.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "7500.00000",
+          "assesstot": "32760.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.62000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200042.00000000",
+          "tract2010": "9",
+          "xcoord": "961851",
+          "ycoord": "173765",
+          "latitude": "40.6435931",
+          "longitude": "-74.0807126",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080508206514,
+                40.643612187654
+              ],
+              [
+                -74.080816408561,
+                40.643467086789
+              ],
+              [
+                -74.080849513117,
+                40.643509614123
+              ],
+              [
+                -74.080541310027,
+                40.643654717887
+              ],
+              [
+                -74.080508206514,
+                40.643612187654
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200043",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "43",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "54 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "VALERIE HASKELL",
+          "lotarea": "2000",
+          "bldgarea": "1240",
+          "comarea": "0",
+          "resarea": "1240",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "52.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "7320.00000",
+          "assesstot": "32760.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.62000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200043.00000000",
+          "tract2010": "9",
+          "xcoord": "961860",
+          "ycoord": "173750",
+          "latitude": "40.6435519",
+          "longitude": "-74.0806802",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080467787584,
+                40.643560262272
+              ],
+              [
+                -74.080775989477,
+                40.64341516011
+              ],
+              [
+                -74.080816408561,
+                40.643467086789
+              ],
+              [
+                -74.080508206514,
+                40.643612187654
+              ],
+              [
+                -74.080467787584,
+                40.643560262272
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200044",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "44",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "56 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "HINES, STEWART D JR.",
+          "lotarea": "2000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "6600.00000",
+          "assesstot": "31800.00000",
+          "exempttot": "13880.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.50000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200044.00000000",
+          "tract2010": "9",
+          "xcoord": "961870",
+          "ycoord": "173733",
+          "latitude": "40.6435053",
+          "longitude": "-74.0806441",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080433187447,
+                40.643515811274
+              ],
+              [
+                -74.080741390134,
+                40.643370709906
+              ],
+              [
+                -74.080775989477,
+                40.64341516011
+              ],
+              [
+                -74.080467787584,
+                40.643560262272
+              ],
+              [
+                -74.080433187447,
+                40.643515811274
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200045",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "45",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "60 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "WATSON, BRIAN WARREN",
+          "lotarea": "2000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "6720.00000",
+          "assesstot": "31800.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.50000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200045.00000000",
+          "tract2010": "9",
+          "xcoord": "961881",
+          "ycoord": "173715",
+          "latitude": "40.6434559",
+          "longitude": "-74.0806044",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080706574643,
+                40.64332598229
+              ],
+              [
+                -74.080741390134,
+                40.643370709906
+              ],
+              [
+                -74.080433187447,
+                40.643515811274
+              ],
+              [
+                -74.080398372088,
+                40.643471084269
+              ],
+              [
+                -74.080706574643,
+                40.64332598229
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200046",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "46",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "62 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "CHATHURIKA, DHARMADASA",
+          "lotarea": "2000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "5760.00000",
+          "assesstot": "32340.00000",
+          "exempttot": "16170.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.50000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200046.00000000",
+          "tract2010": "9",
+          "xcoord": "961890",
+          "ycoord": "173699",
+          "latitude": "40.6434120",
+          "longitude": "-74.0805719",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080706574643,
+                40.64332598229
+              ],
+              [
+                -74.080398372088,
+                40.643471084269
+              ],
+              [
+                -74.08036526876,
+                40.643428555398
+              ],
+              [
+                -74.080827515665,
+                40.643210929344
+              ],
+              [
+                -74.080860619179,
+                40.643253457379
+              ],
+              [
+                -74.080790429927,
+                40.643286503177
+              ],
+              [
+                -74.080706574643,
+                40.64332598229
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200047",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "47",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "66 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "RUAN, SHOU Z",
+          "lotarea": "3000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "8340.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.34000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200047.00000000",
+          "tract2010": "9",
+          "xcoord": "961878",
+          "ycoord": "173670",
+          "latitude": "40.6433324",
+          "longitude": "-74.0806150",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080337127732,
+                40.643392403253
+              ],
+              [
+                -74.080799374476,
+                40.643174775906
+              ],
+              [
+                -74.080808675414,
+                40.643186725222
+              ],
+              [
+                -74.080827515665,
+                40.643210929344
+              ],
+              [
+                -74.08036526876,
+                40.643428555398
+              ],
+              [
+                -74.080337127732,
+                40.643392403253
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200048",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "48",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "68 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "LANDSMAN, ROBERT",
+          "lotarea": "2550",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "17.0000000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "7920.00000",
+          "assesstot": "28860.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.40000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200048.00000000",
+          "tract2010": "9",
+          "xcoord": "961887",
+          "ycoord": "173655",
+          "latitude": "40.6432912",
+          "longitude": "-74.0805826",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.0802982492,
+                40.643342453333
+              ],
+              [
+                -74.080760494805,
+                40.643124827546
+              ],
+              [
+                -74.080799374476,
+                40.643174775906
+              ],
+              [
+                -74.080337127732,
+                40.643392403253
+              ],
+              [
+                -74.0802982492,
+                40.643342453333
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200049",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "49",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "70 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "RAFIQUL, ISLAM",
+          "lotarea": "3000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "8340.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.34000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200049.00000000",
+          "tract2010": "9",
+          "xcoord": "961896",
+          "ycoord": "173640",
+          "latitude": "40.6432501",
+          "longitude": "-74.0805501",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080257836141,
+                40.643290535602
+              ],
+              [
+                -74.080720082439,
+                40.643072909273
+              ],
+              [
+                -74.080738960507,
+                40.643097163272
+              ],
+              [
+                -74.080760494805,
+                40.643124827546
+              ],
+              [
+                -74.0802982492,
+                40.643342453333
+              ],
+              [
+                -74.080257836141,
+                40.643290535602
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200050",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "50",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "74 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "WU, YUAN Y",
+          "lotarea": "3000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "8340.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.34000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200050.00000000",
+          "tract2010": "9",
+          "xcoord": "961907",
+          "ycoord": "173621",
+          "latitude": "40.6431979",
+          "longitude": "-74.0805104",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080217582976,
+                40.643238821517
+              ],
+              [
+                -74.080679828124,
+                40.643021194647
+              ],
+              [
+                -74.080720082439,
+                40.643072909273
+              ],
+              [
+                -74.080257836141,
+                40.643290535602
+              ],
+              [
+                -74.080217582976,
+                40.643238821517
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200051",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "51",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "76 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "RWITANAGA, JEAN PAUL",
+          "lotarea": "3000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "8340.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.34000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200051.00000000",
+          "tract2010": "9",
+          "xcoord": "961918",
+          "ycoord": "173602",
+          "latitude": "40.6431458",
+          "longitude": "-74.0804707",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080181726679,
+                40.643192756593
+              ],
+              [
+                -74.080644048148,
+                40.642975095382
+              ],
+              [
+                -74.080670602993,
+                40.643009342938
+              ],
+              [
+                -74.080679828124,
+                40.643021194647
+              ],
+              [
+                -74.080217582976,
+                40.643238821517
+              ],
+              [
+                -74.080181726679,
+                40.643192756593
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200052",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "52",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "80 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "ZHONG, JIN XIAO",
+          "lotarea": "3000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "7620.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.34000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200052.00000000",
+          "tract2010": "9",
+          "xcoord": "961929",
+          "ycoord": "173584",
+          "latitude": "40.6430964",
+          "longitude": "-74.0804310",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080604900916,
+                40.642924916682
+              ],
+              [
+                -74.080605805409,
+                40.642926076852
+              ],
+              [
+                -74.080644048148,
+                40.642975095382
+              ],
+              [
+                -74.080181726679,
+                40.643192756593
+              ],
+              [
+                -74.080142645126,
+                40.643142547477
+              ],
+              [
+                -74.080604900916,
+                40.642924916682
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200053",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "53",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "82 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "PATRICIA THOMPSON",
+          "lotarea": "3000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "8340.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.34000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200053.00000000",
+          "tract2010": "9",
+          "xcoord": "961939",
+          "ycoord": "173567",
+          "latitude": "40.6430498",
+          "longitude": "-74.0803949",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080142645126,
+                40.643142547477
+              ],
+              [
+                -74.080109541201,
+                40.643100018533
+              ],
+              [
+                -74.080571787586,
+                40.642882393497
+              ],
+              [
+                -74.080604900916,
+                40.642924916682
+              ],
+              [
+                -74.080142645126,
+                40.643142547477
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200054",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "54",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "86 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "KANESWARAN, KALAIYARASI",
+          "lotarea": "3000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "8340.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.34000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200054.00000000",
+          "tract2010": "9",
+          "xcoord": "961949",
+          "ycoord": "173550",
+          "latitude": "40.6430032",
+          "longitude": "-74.0803588",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.08006935571,
+                40.643048390776
+              ],
+              [
+                -74.080530820257,
+                40.642829763745
+              ],
+              [
+                -74.080571787586,
+                40.642882393497
+              ],
+              [
+                -74.080109541201,
+                40.643100018533
+              ],
+              [
+                -74.08006935571,
+                40.643048390776
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200055",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "55",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "88 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "HOSSAIN, ZAKIR",
+          "lotarea": "3000",
+          "bldgarea": "1008",
+          "comarea": "0",
+          "resarea": "1008",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.0000000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "12.0000000",
+          "bldgdepth": "42.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "8340.00000",
+          "assesstot": "27600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2000",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.34000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200055.00000000",
+          "tract2010": "9",
+          "xcoord": "961959",
+          "ycoord": "173533",
+          "latitude": "40.6429565",
+          "longitude": "-74.0803227",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200019.00000000",
+          "appdate": "2000-08-10T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.080003869759,
+                40.642426592913
+              ],
+              [
+                -74.079697600371,
+                40.642570783841
+              ],
+              [
+                -74.07963920412,
+                40.642495759252
+              ],
+              [
+                -74.07994547329,
+                40.642351568479
+              ],
+              [
+                -74.080003869759,
+                40.642426592913
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200064",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "64",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "V0",
+          "landuse": "11",
+          "easements": "0",
+          "ownername": "JOHN V LUISI",
+          "lotarea": "3300",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "33.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "15720.00000",
+          "assesstot": "15720.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200064.00000000",
+          "tract2010": "9",
+          "xcoord": "962098",
+          "ycoord": "173349",
+          "latitude": "40.6424518",
+          "longitude": "-74.0798212",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079543971431,
+                40.642373407496
+              ],
+              [
+                -74.079800179238,
+                40.642252785396
+              ],
+              [
+                -74.079850239324,
+                40.642229217677
+              ],
+              [
+                -74.07994547329,
+                40.642351568479
+              ],
+              [
+                -74.07963920412,
+                40.642495759252
+              ],
+              [
+                -74.079543971431,
+                40.642373407496
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200066",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "66",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "110 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "B3",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "JOHN V LUISI",
+          "lotarea": "5000",
+          "bldgarea": "2900",
+          "comarea": "0",
+          "resarea": "2900",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "2.5000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "50.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "25.0000000",
+          "bldgdepth": "25.0000000",
+          "ext": "EG",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "14040.00000",
+          "assesstot": "53040.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.58000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200066.00000000",
+          "tract2010": "9",
+          "xcoord": "962119",
+          "ycoord": "173313",
+          "latitude": "40.6423531",
+          "longitude": "-74.0797454",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079502597797,
+                40.642320252765
+              ],
+              [
+                -74.079758806397,
+                40.642199630053
+              ],
+              [
+                -74.079800179238,
+                40.642252785396
+              ],
+              [
+                -74.079543971431,
+                40.642373407496
+              ],
+              [
+                -74.079502597797,
+                40.642320252765
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200069",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "69",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "112 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "GILDARDO PEREZ",
+          "lotarea": "2110",
+          "bldgarea": "1400",
+          "comarea": "0",
+          "resarea": "1400",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "25.0000000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "14.0000000",
+          "bldgdepth": "50.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "7440.00000",
+          "assesstot": "34320.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "2001",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.66000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200069.00000000",
+          "tract2010": "9",
+          "xcoord": "962145",
+          "ycoord": "173285",
+          "latitude": "40.6422763",
+          "longitude": "-74.0796517",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200079.00000000",
+          "appdate": "2003-03-18T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079682149271,
+                40.642151405161
+              ],
+              [
+                -74.079728702991,
+                40.642160955142
+              ],
+              [
+                -74.079758806397,
+                40.642199630053
+              ],
+              [
+                -74.079502597797,
+                40.642320252765
+              ],
+              [
+                -74.079454569617,
+                40.64225854907
+              ],
+              [
+                -74.079682149271,
+                40.642151405161
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200070",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "70",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "114 BELMONT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "GERALDINE BROGDON",
+          "lotarea": "2065",
+          "bldgarea": "1400",
+          "comarea": "0",
+          "resarea": "1400",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "25.0000000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "14.0000000",
+          "bldgdepth": "50.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "7500.00000",
+          "assesstot": "33840.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2001",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.68000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200070.00000000",
+          "tract2010": "9",
+          "xcoord": "962158",
+          "ycoord": "173265",
+          "latitude": "40.6422214",
+          "longitude": "-74.0796048",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200079.00000000",
+          "appdate": "2003-03-18T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079454569617,
+                40.64225854907
+              ],
+              [
+                -74.079255691429,
+                40.642003035537
+              ],
+              [
+                -74.079532566946,
+                40.641959228523
+              ],
+              [
+                -74.079682149271,
+                40.642151405161
+              ],
+              [
+                -74.079454569617,
+                40.64225854907
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200074",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "74",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "27 FORT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "27 FORT PLACE, LLC",
+          "lotarea": "7956",
+          "bldgarea": "2920",
+          "comarea": "0",
+          "resarea": "2920",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "78.0000000",
+          "lotdepth": "102.0000000",
+          "bldgfront": "23.0000000",
+          "bldgdepth": "51.0000000",
+          "ext": "EG",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "17280.00000",
+          "assesstot": "57660.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1901",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.37000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200074.00000000",
+          "tract2010": "9",
+          "xcoord": "962194",
+          "ycoord": "173215",
+          "latitude": "40.6420843",
+          "longitude": "-74.0794749",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079758806397,
+                40.642199630053
+              ],
+              [
+                -74.079728702991,
+                40.642160955142
+              ],
+              [
+                -74.079682149271,
+                40.642151405161
+              ],
+              [
+                -74.079532566946,
+                40.641959228523
+              ],
+              [
+                -74.07962830094,
+                40.641944080961
+              ],
+              [
+                -74.079850239324,
+                40.642229217677
+              ],
+              [
+                -74.079800179238,
+                40.642252785396
+              ],
+              [
+                -74.079758806397,
+                40.642199630053
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200079",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "79",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "35 FORT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "AD-DAVIES, JUNE-IVIC A.R-D",
+          "lotarea": "2645",
+          "bldgarea": "2330",
+          "comarea": "0",
+          "resarea": "1780",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "25.8800000",
+          "lotdepth": "121.1000000",
+          "bldgfront": "15.8600000",
+          "bldgdepth": "51.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8040.00000",
+          "assesstot": "45240.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "2005",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.88000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200079.00000000",
+          "tract2010": "9",
+          "xcoord": "962135",
+          "ycoord": "173212",
+          "latitude": "40.6420759",
+          "longitude": "-74.0796875",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200079.00000000",
+          "appdate": "2003-03-18T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079993683998,
+                40.642328870477
+              ],
+              [
+                -74.07994547329,
+                40.642351568479
+              ],
+              [
+                -74.079850239324,
+                40.642229217677
+              ],
+              [
+                -74.07962830094,
+                40.641944080961
+              ],
+              [
+                -74.079629680663,
+                40.641943862179
+              ],
+              [
+                -74.079686955768,
+                40.641934800279
+              ],
+              [
+                -74.079993683998,
+                40.642328870477
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200080",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "80",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "37 FORT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "SMITH, GREGORY N",
+          "lotarea": "2512",
+          "bldgarea": "2330",
+          "comarea": "0",
+          "resarea": "1780",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "15.0000000",
+          "lotdepth": "165.0000000",
+          "bldgfront": "15.8600000",
+          "bldgdepth": "51.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "7320.00000",
+          "assesstot": "44340.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2003",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.93000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200080.00000000",
+          "tract2010": "9",
+          "xcoord": "962100",
+          "ycoord": "173232",
+          "latitude": "40.6421307",
+          "longitude": "-74.0798136",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200079.00000000",
+          "appdate": "2003-03-18T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079686955768,
+                40.641934800279
+              ],
+              [
+                -74.079738284031,
+                40.641926679126
+              ],
+              [
+                -74.080035874449,
+                40.642309007685
+              ],
+              [
+                -74.079993683998,
+                40.642328870477
+              ],
+              [
+                -74.079686955768,
+                40.641934800279
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200081",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "81",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "39 FORT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "CHAN, JESSI YI",
+          "lotarea": "2437",
+          "bldgarea": "2330",
+          "comarea": "0",
+          "resarea": "1780",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "15.0000000",
+          "lotdepth": "165.0000000",
+          "bldgfront": "15.8600000",
+          "bldgdepth": "51.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "7200.00000",
+          "assesstot": "39060.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2003",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.96000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200081.00000000",
+          "tract2010": "9",
+          "xcoord": "962086",
+          "ycoord": "173226",
+          "latitude": "40.6421142",
+          "longitude": "-74.0798641",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200079.00000000",
+          "appdate": "2003-03-18T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079738284031,
+                40.641926679126
+              ],
+              [
+                -74.079769689316,
+                40.64192171058
+              ],
+              [
+                -74.079796114315,
+                40.641917528953
+              ],
+              [
+                -74.080083407474,
+                40.642286628425
+              ],
+              [
+                -74.080035874449,
+                40.642309007685
+              ],
+              [
+                -74.079738284031,
+                40.641926679126
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200082",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "82",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "41 FORT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "PUN, WILLIAM",
+          "lotarea": "2355",
+          "bldgarea": "2330",
+          "comarea": "0",
+          "resarea": "1780",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "15.0000000",
+          "lotdepth": "160.0000000",
+          "bldgfront": "15.8600000",
+          "bldgdepth": "51.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "7500.00000",
+          "assesstot": "44460.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2003",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.99000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200082.00000000",
+          "tract2010": "9",
+          "xcoord": "962072",
+          "ycoord": "173221",
+          "latitude": "40.6421004",
+          "longitude": "-74.0799145",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200079.00000000",
+          "appdate": "2003-03-18T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079796114315,
+                40.641917528953
+              ],
+              [
+                -74.079854982141,
+                40.641908214309
+              ],
+              [
+                -74.0801317951,
+                40.642263848031
+              ],
+              [
+                -74.080083407474,
+                40.642286628425
+              ],
+              [
+                -74.079796114315,
+                40.641917528953
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200083",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "83",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "43 FORT PLACE",
+          "zonedist1": "R4",
+          "spdist1": "HS",
+          "splitzone": false,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "YEARWOOD, EILLEN",
+          "lotarea": "2265",
+          "bldgarea": "2330",
+          "comarea": "0",
+          "resarea": "1780",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "15.0000000",
+          "lotdepth": "154.0000000",
+          "bldgfront": "15.8600000",
+          "bldgdepth": "51.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "7440.00000",
+          "assesstot": "40620.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "2003",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.03000000000",
+          "residfar": "1.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "1.50000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200083.00000000",
+          "tract2010": "9",
+          "xcoord": "962057",
+          "ycoord": "173215",
+          "latitude": "40.6420839",
+          "longitude": "-74.0799685",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200079.00000000",
+          "appdate": "2003-03-18T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.079854982141,
+                40.641908214309
+              ],
+              [
+                -74.079961571148,
+                40.641891349346
+              ],
+              [
+                -74.080184297272,
+                40.642239129606
+              ],
+              [
+                -74.0801317951,
+                40.642263848031
+              ],
+              [
+                -74.079854982141,
+                40.641908214309
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5000200085",
+        "pluto": {
+          "borough": "SI",
+          "block": "20",
+          "lot": "85",
+          "cd": "501",
+          "ct2010": "9",
+          "cb2010": "1001",
+          "schooldist": "31",
+          "council": "49",
+          "zipcode": "10301",
+          "firecomp": "E155",
+          "policeprct": "120",
+          "healtharea": "400",
+          "sanitboro": "5",
+          "sanitsub": "2C",
+          "address": "45 FORT PLACE",
+          "zonedist1": "R2",
+          "zonedist2": "R4",
+          "spdist1": "HS",
+          "splitzone": true,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "SIU NAM WONG PUN AS TRUSTEE",
+          "lotarea": "1948",
+          "bldgarea": "2330",
+          "comarea": "0",
+          "resarea": "1780",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "30.0000000",
+          "lotdepth": "148.0000000",
+          "bldgfront": "15.8600000",
+          "bldgdepth": "51.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8340.00000",
+          "assesstot": "35640.00000",
+          "exempttot": "17820.00000",
+          "yearbuilt": "2003",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.20000000000",
+          "residfar": "0.75000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "1.00000000000",
+          "affresfar": "1.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "5",
+          "bbl": "5000200085.00000000",
+          "tract2010": "9",
+          "xcoord": "962042",
+          "ycoord": "173203",
+          "latitude": "40.6420510",
+          "longitude": "-74.0800225",
+          "zonemap": "21c",
+          "sanborn": "501 005",
+          "taxmap": "50101",
+          "appbbl": "5000200079.00000000",
+          "appdate": "2003-03-18T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "1",
+          "healthcenterdistrict": "51",
+          "bct2020": "5000900",
+          "bctcb2020": "50009001002",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_large",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

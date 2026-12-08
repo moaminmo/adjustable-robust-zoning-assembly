@@ -1,0 +1,1722 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901168077042,
+                40.891388252265
+              ],
+              [
+                -73.901264786596,
+                40.891219283447
+              ],
+              [
+                -73.901605709689,
+                40.891200536526
+              ],
+              [
+                -73.901518735822,
+                40.891355909428
+              ],
+              [
+                -73.901448022892,
+                40.891482234268
+              ],
+              [
+                -73.901168077042,
+                40.891388252265
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070601",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 7528.518695817614,
+        "perimeter_ft": 357.7725031768455,
+        "rectangularity": 0.7977828141717039,
+        "compactness": 0.7391038732040538,
+        "pluto": {
+          "bbl": "2058070601.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "601",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "8",
+          "lotarea": "7550",
+          "lotfront": "93.5000000",
+          "lotdepth": "69.1700000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2178",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "ownertype": "X",
+          "easements": "0",
+          "latitude": "40.8913139",
+          "longitude": "-73.9013835",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901518735822,
+                40.891355909428
+              ],
+              [
+                -73.901605709689,
+                40.891200536526
+              ],
+              [
+                -73.902024305874,
+                40.891177517857
+              ],
+              [
+                -73.902026426744,
+                40.891177778932
+              ],
+              [
+                -73.902028797483,
+                40.891178125237
+              ],
+              [
+                -73.902032637926,
+                40.891178904211
+              ],
+              [
+                -73.902035719973,
+                40.891179735941
+              ],
+              [
+                -73.902039398605,
+                40.891180991869
+              ],
+              [
+                -73.9020426789,
+                40.891182381664
+              ],
+              [
+                -73.902046363968,
+                40.891184297376
+              ],
+              [
+                -73.902049422172,
+                40.891186229419
+              ],
+              [
+                -73.902051631756,
+                40.891187864931
+              ],
+              [
+                -73.90205358114,
+                40.891189513572
+              ],
+              [
+                -73.902055891636,
+                40.891191785761
+              ],
+              [
+                -73.902058790041,
+                40.89119534428
+              ],
+              [
+                -73.902060885919,
+                40.891198742618
+              ],
+              [
+                -73.902062708398,
+                40.891202943841
+              ],
+              [
+                -73.902063681688,
+                40.891206605419
+              ],
+              [
+                -73.902064099936,
+                40.891209925746
+              ],
+              [
+                -73.902064114162,
+                40.891212839605
+              ],
+              [
+                -73.902063771655,
+                40.891215928118
+              ],
+              [
+                -73.902063203089,
+                40.891218481731
+              ],
+              [
+                -73.902062536123,
+                40.891220578544
+              ],
+              [
+                -73.902061497288,
+                40.891223069223
+              ],
+              [
+                -73.901909505031,
+                40.891487094715
+              ],
+              [
+                -73.901518735822,
+                40.891355909428
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070605",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 10933.725630489835,
+        "perimeter_ft": 423.07086941040575,
+        "rectangularity": 0.7896199894062297,
+        "compactness": 0.7676297356614109,
+        "pluto": {
+          "bbl": "2058070605.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "605",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "14658",
+          "lotfront": "127.0000000",
+          "lotdepth": "115.4200000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1736",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8912977",
+          "longitude": "-73.9018030",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901497786273,
+                40.891498940543
+              ],
+              [
+                -73.901448022892,
+                40.891482234268
+              ],
+              [
+                -73.901518735822,
+                40.891355909428
+              ],
+              [
+                -73.901909505031,
+                40.891487094715
+              ],
+              [
+                -73.901837108378,
+                40.891612853436
+              ],
+              [
+                -73.901497786273,
+                40.891498940543
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070614",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 5894.36571100961,
+        "perimeter_ft": 335.7803319264077,
+        "rectangularity": 0.9958907947067993,
+        "compactness": 0.6569562272522904,
+        "pluto": {
+          "bbl": "2058070614.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "614",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "11",
+          "lotarea": "5850",
+          "lotfront": "50.0000000",
+          "lotdepth": "117.0000000",
+          "unitsres": "0",
+          "bldgarea": "0",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.8914760",
+          "longitude": "-73.9016798",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901363431207,
+                40.891738956404
+              ],
+              [
+                -73.901386332382,
+                40.891698044405
+              ],
+              [
+                -73.901497786273,
+                40.891498940543
+              ],
+              [
+                -73.901837108378,
+                40.891612853436
+              ],
+              [
+                -73.901699554075,
+                40.891851795437
+              ],
+              [
+                -73.901363431207,
+                40.891738956404
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070617",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 9699.847778104067,
+        "perimeter_ft": 394.21864620315205,
+        "rectangularity": 0.9910388097699159,
+        "compactness": 0.7843329469127432,
+        "pluto": {
+          "bbl": "2058070617.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "617",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "9500",
+          "lotfront": "95.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "4544",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8916654",
+          "longitude": "-73.9015999",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901264431678,
+                40.891915810459
+              ],
+              [
+                -73.901363431207,
+                40.891738956404
+              ],
+              [
+                -73.901699554075,
+                40.891851795437
+              ],
+              [
+                -73.901598197201,
+                40.892027858
+              ],
+              [
+                -73.901264431678,
+                40.891915810459
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070621",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 7088.450406654395,
+        "perimeter_ft": 342.5354672910796,
+        "rectangularity": 0.9933270550256522,
+        "compactness": 0.7591892960597648,
+        "pluto": {
+          "bbl": "2058070621.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "621",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "7000",
+          "lotfront": "70.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "5184",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8918739",
+          "longitude": "-73.9014803",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901101787859,
+                40.8922063539
+              ],
+              [
+                -73.901179573728,
+                40.892067398372
+              ],
+              [
+                -73.901250288714,
+                40.891941074413
+              ],
+              [
+                -73.901264431678,
+                40.891915810459
+              ],
+              [
+                -73.901598197201,
+                40.892027858
+              ],
+              [
+                -73.901433054889,
+                40.892317564333
+              ],
+              [
+                -73.901101787859,
+                40.8922063539
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070625",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 11560.84689613352,
+        "perimeter_ft": 431.0744947161025,
+        "rectangularity": 0.9891074263518298,
+        "compactness": 0.781798545519212,
+        "pluto": {
+          "bbl": "2058070625.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "625",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "11500",
+          "lotfront": "115.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2808",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8921070",
+          "longitude": "-73.9013497",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901011272459,
+                40.892368049925
+              ],
+              [
+                -73.901101787859,
+                40.8922063539
+              ],
+              [
+                -73.901433054889,
+                40.892317564333
+              ],
+              [
+                -73.901341148247,
+                40.892478791466
+              ],
+              [
+                -73.901011272459,
+                40.892368049925
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070632",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 6396.240009405519,
+        "perimeter_ft": 327.89143814966343,
+        "rectangularity": 0.9926716038175706,
+        "compactness": 0.7476088993705131,
+        "pluto": {
+          "bbl": "2058070632.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "632",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "11",
+          "lotarea": "6500",
+          "lotfront": "65.0000000",
+          "lotdepth": "100.0000000",
+          "unitsres": "0",
+          "bldgarea": "0",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.8923320",
+          "longitude": "-73.9012228",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.900903785489,
+                40.89256006144
+              ],
+              [
+                -73.901002786936,
+                40.892383208418
+              ],
+              [
+                -73.901011272459,
+                40.892368049925
+              ],
+              [
+                -73.901341148247,
+                40.892478791466
+              ],
+              [
+                -73.901305678089,
+                40.892541016406
+              ],
+              [
+                -73.901235077088,
+                40.892671279479
+              ],
+              [
+                -73.900903785489,
+                40.89256006144
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070635",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 7584.315374668555,
+        "perimeter_ft": 351.91552945882586,
+        "rectangularity": 0.9852859455375494,
+        "compactness": 0.7695722229741707,
+        "pluto": {
+          "bbl": "2058070635.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "635",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "7500",
+          "lotfront": "75.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "4188",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8925103",
+          "longitude": "-73.9011213",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901235077088,
+                40.892671279479
+              ],
+              [
+                -73.901201069847,
+                40.892734026293
+              ],
+              [
+                -73.901141720669,
+                40.892843529616
+              ],
+              [
+                -73.900807845392,
+                40.892731444846
+              ],
+              [
+                -73.900903785489,
+                40.89256006144
+              ],
+              [
+                -73.901235077088,
+                40.892671279479
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070639",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 6820.717437597348,
+        "perimeter_ft": 336.79822493285474,
+        "rectangularity": 0.9863148802462005,
+        "compactness": 0.7556145891354564,
+        "pluto": {
+          "bbl": "2058070639.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "639",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "7000",
+          "lotfront": "70.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "1.7500000",
+          "unitsres": "1",
+          "bldgarea": "2113",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8926914",
+          "longitude": "-73.9010233",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.900986709498,
+                40.893111562602
+              ],
+              [
+                -73.900928191685,
+                40.893073444096
+              ],
+              [
+                -73.900866244449,
+                40.893039559531
+              ],
+              [
+                -73.90078808852,
+                40.893004633042
+              ],
+              [
+                -73.900731519771,
+                40.892984031506
+              ],
+              [
+                -73.900675386731,
+                40.892968062116
+              ],
+              [
+                -73.900796391668,
+                40.892751904998
+              ],
+              [
+                -73.900807845392,
+                40.892731444846
+              ],
+              [
+                -73.901141720669,
+                40.892843529616
+              ],
+              [
+                -73.901128883215,
+                40.892874890768
+              ],
+              [
+                -73.901107890577,
+                40.892922763986
+              ],
+              [
+                -73.901087082704,
+                40.89297961217
+              ],
+              [
+                -73.901069499887,
+                40.893028328658
+              ],
+              [
+                -73.901031167694,
+                40.893145518534
+              ],
+              [
+                -73.900986709498,
+                40.893111562602
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070643",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 10476.03683326023,
+        "perimeter_ft": 427.71753240282095,
+        "rectangularity": 0.7891003959661647,
+        "compactness": 0.7196026856207841,
+        "pluto": {
+          "bbl": "2058070643.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "643",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "14149",
+          "lotfront": "117.6700000",
+          "lotdepth": "120.2500000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "4919",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8929109",
+          "longitude": "-73.9009181",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.900442879115,
+                40.892633225587
+              ],
+              [
+                -73.900796391668,
+                40.892751904998
+              ],
+              [
+                -73.900675386731,
+                40.892968062116
+              ],
+              [
+                -73.900628689658,
+                40.892955348421
+              ],
+              [
+                -73.900568570156,
+                40.892943342649
+              ],
+              [
+                -73.900510271392,
+                40.892934825614
+              ],
+              [
+                -73.900442244109,
+                40.892928625194
+              ],
+              [
+                -73.900374847994,
+                40.89292635233
+              ],
+              [
+                -73.900336161202,
+                40.892925400586
+              ],
+              [
+                -73.900310794658,
+                40.892926442479
+              ],
+              [
+                -73.900279822969,
+                40.892928419656
+              ],
+              [
+                -73.900251649066,
+                40.892930649382
+              ],
+              [
+                -73.900165381452,
+                40.892941377888
+              ],
+              [
+                -73.900184099578,
+                40.892925691489
+              ],
+              [
+                -73.900203247764,
+                40.892909097649
+              ],
+              [
+                -73.900232058396,
+                40.892883010364
+              ],
+              [
+                -73.900258692057,
+                40.892857596427
+              ],
+              [
+                -73.900271020643,
+                40.892845376937
+              ],
+              [
+                -73.90028111568,
+                40.89283514258
+              ],
+              [
+                -73.900302169229,
+                40.892813093671
+              ],
+              [
+                -73.900312320016,
+                40.892802105428
+              ],
+              [
+                -73.900324725905,
+                40.892788337382
+              ],
+              [
+                -73.900339581093,
+                40.892771334389
+              ],
+              [
+                -73.900355025282,
+                40.892753017263
+              ],
+              [
+                -73.900370046578,
+                40.892734524111
+              ],
+              [
+                -73.900383406442,
+                40.892717470637
+              ],
+              [
+                -73.900397258964,
+                40.892699134567
+              ],
+              [
+                -73.90041683676,
+                40.892671968445
+              ],
+              [
+                -73.900442879115,
+                40.892633225587
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070650",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 11477.01053991937,
+        "perimeter_ft": 472.13133051421994,
+        "rectangularity": 0.6459255832422567,
+        "compactness": 0.6470129934988758,
+        "pluto": {
+          "bbl": "2058070650.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "650",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "16672",
+          "lotfront": "128.0000000",
+          "lotdepth": "130.2500000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "3618",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8928062",
+          "longitude": "-73.9005168",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.900471297111,
+                40.8925915639
+              ],
+              [
+                -73.900488943274,
+                40.89256569247
+              ],
+              [
+                -73.900507229471,
+                40.892535335939
+              ],
+              [
+                -73.900560166012,
+                40.892444703821
+              ],
+              [
+                -73.900903785489,
+                40.89256006144
+              ],
+              [
+                -73.900807845392,
+                40.892731444846
+              ],
+              [
+                -73.900796391668,
+                40.892751904998
+              ],
+              [
+                -73.900442879115,
+                40.892633225587
+              ],
+              [
+                -73.900471297111,
+                40.8925915639
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070657",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 7960.945100137272,
+        "perimeter_ft": 362.6896287064295,
+        "rectangularity": 0.9809571742247929,
+        "compactness": 0.7605087570807532,
+        "pluto": {
+          "bbl": "2058070657.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "657",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "7700",
+          "lotfront": "77.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "3326",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8925895",
+          "longitude": "-73.9006763",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901002786936,
+                40.892383208418
+              ],
+              [
+                -73.900903785489,
+                40.89256006144
+              ],
+              [
+                -73.900560166012,
+                40.892444703821
+              ],
+              [
+                -73.900662758981,
+                40.892269056396
+              ],
+              [
+                -73.901002786936,
+                40.892383208418
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070661",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 7233.996273738978,
+        "perimeter_ft": 346.6933532496483,
+        "rectangularity": 0.9947741885793137,
+        "compactness": 0.7563052475550475,
+        "pluto": {
+          "bbl": "2058070661.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "661",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "7000",
+          "lotfront": "70.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2819",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8924057",
+          "longitude": "-73.9007814",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.900662758981,
+                40.892269056396
+              ],
+              [
+                -73.900764614744,
+                40.892093161615
+              ],
+              [
+                -73.901101787859,
+                40.8922063539
+              ],
+              [
+                -73.901011272459,
+                40.892368049925
+              ],
+              [
+                -73.901002786936,
+                40.892383208418
+              ],
+              [
+                -73.900662758981,
+                40.892269056396
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070665",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 7165.816877878013,
+        "perimeter_ft": 344.74536697853716,
+        "rectangularity": 0.9941204843381571,
+        "compactness": 0.7576675595091334,
+        "pluto": {
+          "bbl": "2058070665.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "665",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "7000",
+          "lotfront": "70.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "2928",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8922274",
+          "longitude": "-73.9008830",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.900764614744,
+                40.892093161615
+              ],
+              [
+                -73.90084386896,
+                40.891954697311
+              ],
+              [
+                -73.901179573728,
+                40.892067398372
+              ],
+              [
+                -73.901101787859,
+                40.8922063539
+              ],
+              [
+                -73.900764614744,
+                40.892093161615
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070669",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 5594.342683114926,
+        "perimeter_ft": 313.4378888330574,
+        "rectangularity": 0.9942026752679363,
+        "compactness": 0.715576291027165,
+        "pluto": {
+          "bbl": "2058070669.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "669",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "5500",
+          "lotfront": "55.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "3776",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8920710",
+          "longitude": "-73.9009736",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.90084386896,
+                40.891954697311
+              ],
+              [
+                -73.900915916192,
+                40.891828820875
+              ],
+              [
+                -73.901250288714,
+                40.891941074413
+              ],
+              [
+                -73.901179573728,
+                40.892067398372
+              ],
+              [
+                -73.90084386896,
+                40.891954697311
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070671",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 5064.614482323728,
+        "perimeter_ft": 302.591119183009,
+        "rectangularity": 0.9947051765759511,
+        "compactness": 0.6950945785697333,
+        "pluto": {
+          "bbl": "2058070671.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "671",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "5000",
+          "lotfront": "50.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "2450",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8919394",
+          "longitude": "-73.9010462",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.900915916192,
+                40.891828820875
+              ],
+              [
+                -73.900930323939,
+                40.891803645721
+              ],
+              [
+                -73.901264431678,
+                40.891915810459
+              ],
+              [
+                -73.901250288714,
+                40.891941074413
+              ],
+              [
+                -73.900915916192,
+                40.891828820875
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070673",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 1010.4836175297605,
+        "perimeter_ft": 222.10257900680367,
+        "rectangularity": 0.9989311593028072,
+        "compactness": 0.257413866449631,
+        "pluto": {
+          "bbl": "2058070673.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "673",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "11",
+          "lotarea": "1000",
+          "lotfront": "10.0000000",
+          "lotdepth": "100.0000000",
+          "unitsres": "0",
+          "bldgarea": "0",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.8918625",
+          "longitude": "-73.9010897",
+          "irrlotcode": false,
+          "lottype": "8"
+        },
+        "data_flags": [
+          "special_district"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.900930323939,
+                40.891803645721
+              ],
+              [
+                -73.901054964385,
+                40.89158587885
+              ],
+              [
+                -73.901386332382,
+                40.891698044405
+              ],
+              [
+                -73.901363431207,
+                40.891738956404
+              ],
+              [
+                -73.901264431678,
+                40.891915810459
+              ],
+              [
+                -73.900930323939,
+                40.891803645721
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070675",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 8691.930387292192,
+        "perimeter_ft": 374.034783467783,
+        "rectangularity": 0.9890660925615388,
+        "compactness": 0.7807322524100844,
+        "pluto": {
+          "bbl": "2058070675.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "675",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "8600",
+          "lotfront": "86.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "3204",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "easements": "0",
+          "latitude": "40.8917418",
+          "longitude": "-73.9011586",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.901448022892,
+                40.891482234268
+              ],
+              [
+                -73.901497786273,
+                40.891498940543
+              ],
+              [
+                -73.901386332382,
+                40.891698044405
+              ],
+              [
+                -73.901054964385,
+                40.89158587885
+              ],
+              [
+                -73.901168077042,
+                40.891388252265
+              ],
+              [
+                -73.901448022892,
+                40.891482234268
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "2058070677",
+        "block_key": "BX_5807",
+        "borough": "BX",
+        "block": "5807",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 7865.219586234149,
+        "perimeter_ft": 357.3179169326147,
+        "rectangularity": 0.9896364888982613,
+        "compactness": 0.7741250642340466,
+        "pluto": {
+          "bbl": "2058070677.00000000",
+          "borough": "BX",
+          "block": "5807",
+          "lot": "677",
+          "cd": "208",
+          "bct2020": "2035100",
+          "version": "26v2",
+          "zonedist1": "R1-2",
+          "spdist1": "NA-2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "7842",
+          "lotfront": "78.4200000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "4000",
+          "residfar": "0.75000000000",
+          "histdist": "Fieldston Historic District",
+          "ownertype": "X",
+          "easements": "0",
+          "latitude": "40.8915333",
+          "longitude": "-73.9012782",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "special_district",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1446 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.961356261703,
+                40.800482383739
+              ],
+              [
+                -73.961404696752,
+                40.800416543367
+              ],
+              [
+                -73.961722007921,
+                40.800550160441
+              ],
+              [
+                -73.961673572165,
+                40.800616000242
+              ],
+              [
+                -73.961625291774,
+                40.800681630683
+              ],
+              [
+                -73.961580677625,
+                40.800742277023
+              ],
+              [
+                -73.961534869659,
+                40.800804544663
+              ],
+              [
+                -73.961492326343,
+                40.800862375436
+              ],
+              [
+                -73.961448142254,
+                40.800922435855
+              ],
+              [
+                -73.961404070982,
+                40.800982343118
+              ],
+              [
+                -73.961354771213,
+                40.801049357322
+              ],
+              [
+                -73.961037458401,
+                40.800915739248
+              ],
+              [
+                -73.96108675839,
+                40.80084872588
+              ],
+              [
+                -73.96113082986,
+                40.800788818035
+              ],
+              [
+                -73.961175014147,
+                40.800728757736
+              ],
+              [
+                -73.961217557653,
+                40.800670927079
+              ],
+              [
+                -73.961263365824,
+                40.800608659564
+              ],
+              [
+                -73.961307980172,
+                40.800548014048
+              ],
+              [
+                -73.961356261703,
+                40.800482383739
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440001",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 20927.61889419542,
+        "perimeter_ft": 617.606306933763,
+        "rectangularity": 0.9981981596320362,
+        "compactness": 0.6894554950064935,
+        "pluto": {
+          "bbl": "1018440001.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "1",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R8B",
+          "overlay1": "C2-5",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "20183",
+          "lotfront": "201.8300000",
+          "lotdepth": "100.0000000",
+          "numfloors": "5.0000000",
+          "unitsres": "128",
+          "bldgarea": "79340",
+          "residfar": "4.00000000000",
+          "easements": "0",
+          "latitude": "40.8007221",
+          "longitude": "-73.9613815",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.961098150222,
+                40.800620644544
+              ],
+              [
+                -73.960975899459,
+                40.800569165714
+              ],
+              [
+                -73.96089176354,
+                40.800533736278
+              ],
+              [
+                -73.961078903498,
+                40.800279353089
+              ],
+              [
+                -73.961404696752,
+                40.800416543367
+              ],
+              [
+                -73.961356261703,
+                40.800482383739
+              ],
+              [
+                -73.961307980172,
+                40.800548014048
+              ],
+              [
+                -73.961263365824,
+                40.800608659564
+              ],
+              [
+                -73.961217557653,
+                40.800670927079
+              ],
+              [
+                -73.961098150222,
+                40.800620644544
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440005",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 10949.563635463894,
+        "perimeter_ft": 418.6067120851607,
+        "rectangularity": 0.9963799812082159,
+        "compactness": 0.7852253296907221,
+        "pluto": {
+          "bbl": "1018440005.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "5",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "10092",
+          "lotfront": "100.0000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "5.0000000",
+          "unitsres": "18",
+          "bldgarea": "18465",
+          "residfar": "4.00000000000",
+          "easements": "0",
+          "latitude": "40.8004667",
+          "longitude": "-73.9611468",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.96089176354,
+                40.800533736278
+              ],
+              [
+                -73.960733972998,
+                40.800467290623
+              ],
+              [
+                -73.960921113372,
+                40.800212907688
+              ],
+              [
+                -73.961078903498,
+                40.800279353089
+              ],
+              [
+                -73.96089176354,
+                40.800533736278
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440009",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 5303.173768482893,
+        "perimeter_ft": 312.25105700495493,
+        "rectangularity": 0.9982436933184088,
+        "compactness": 0.6834990062588258,
+        "pluto": {
+          "bbl": "1018440009.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "9",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "5046",
+          "lotfront": "50.0000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "5.0000000",
+          "unitsres": "20",
+          "bldgarea": "18640",
+          "residfar": "4.00000000000",
+          "easements": "0",
+          "latitude": "40.8003624",
+          "longitude": "-73.9609085",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960414173841,
+                40.800332622321
+              ],
+              [
+                -73.960601315059,
+                40.800078239899
+              ],
+              [
+                -73.960921113372,
+                40.800212907688
+              ],
+              [
+                -73.960733972998,
+                40.800467290623
+              ],
+              [
+                -73.960658485238,
+                40.800435502284
+              ],
+              [
+                -73.960414173841,
+                40.800332622321
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440012",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 10748.133227694354,
+        "perimeter_ft": 414.81271842140575,
+        "rectangularity": 0.9964453638188746,
+        "compactness": 0.7849441872961344,
+        "pluto": {
+          "bbl": "1018440012.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "12",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "landuse": "7",
+          "lotarea": "10748",
+          "lotfront": "100.9200000",
+          "lotdepth": "100.0000000",
+          "unitsres": "0",
+          "bldgarea": "0",
+          "residfar": "4.00000000000",
+          "ownertype": "X",
+          "easements": "0",
+          "latitude": "40.8002635",
+          "longitude": "-73.9606666",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960364758986,
+                40.799978624881
+              ],
+              [
+                -73.960268848855,
+                40.80010899533
+              ],
+              [
+                -73.959959660826,
+                40.799978792649
+              ],
+              [
+                -73.960055582467,
+                40.799848427377
+              ],
+              [
+                -73.960364758986,
+                40.799978624881
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440018",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 5325.585593098631,
+        "perimeter_ft": 304.5675636053494,
+        "rectangularity": 0.9979049983540778,
+        "compactness": 0.721456141496836,
+        "pluto": {
+          "bbl": "1018440018.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "18",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "4837",
+          "lotfront": "50.9200000",
+          "lotdepth": "95.0000000",
+          "numfloors": "6.0000000",
+          "unitsres": "27",
+          "bldgarea": "23142",
+          "residfar": "3.44000000000",
+          "easements": "0",
+          "latitude": "40.7999696",
+          "longitude": "-73.9601611",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959598399139,
+                40.799986113996
+              ],
+              [
+                -73.959633568964,
+                40.800000924132
+              ],
+              [
+                -73.959712973365,
+                40.800034362931
+              ],
+              [
+                -73.959870099988,
+                40.800100530805
+              ],
+              [
+                -73.959959660826,
+                40.799978792649
+              ],
+              [
+                -73.960268848855,
+                40.80010899533
+              ],
+              [
+                -73.959997515252,
+                40.800477817484
+              ],
+              [
+                -73.959416624496,
+                40.800233196147
+              ],
+              [
+                -73.959598399139,
+                40.799986113996
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440020",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 23936.247261332937,
+        "perimeter_ft": 675.6376336400598,
+        "rectangularity": 0.8429742300755684,
+        "compactness": 0.658928454577181,
+        "pluto": {
+          "bbl": "1018440020.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "20",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "23251",
+          "lotfront": "150.9200000",
+          "lotdepth": "183.3300000",
+          "numfloors": "6.0000000",
+          "unitsres": "181",
+          "bldgarea": "112493",
+          "residfar": "3.44000000000",
+          "ownertype": "X",
+          "easements": "0",
+          "latitude": "40.8001946",
+          "longitude": "-73.9598539",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959712973365,
+                40.800034362931
+              ],
+              [
+                -73.959898456256,
+                40.799782259051
+              ],
+              [
+                -73.960055582467,
+                40.799848427377
+              ],
+              [
+                -73.959959660826,
+                40.799978792649
+              ],
+              [
+                -73.959870099988,
+                40.800100530805
+              ],
+              [
+                -73.959712973365,
+                40.800034362931
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440022",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 5233.655722394649,
+        "perimeter_ft": 309.9347022014013,
+        "rectangularity": 0.9982003618731373,
+        "compactness": 0.6846594458290707,
+        "pluto": {
+          "bbl": "1018440022.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "22",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "5046",
+          "lotfront": "50.0000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "6.0000000",
+          "unitsres": "24",
+          "bldgarea": "21180",
+          "residfar": "3.44000000000",
+          "easements": "0",
+          "latitude": "40.7999311",
+          "longitude": "-73.9598830",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959712973365,
+                40.800034362931
+              ],
+              [
+                -73.959633568964,
+                40.800000924132
+              ],
+              [
+                -73.959819052062,
+                40.799748821081
+              ],
+              [
+                -73.959898456256,
+                40.799782259051
+              ],
+              [
+                -73.959712973365,
+                40.800034362931
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440024",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 2644.8921036567667,
+        "perimeter_ft": 260.7313387062717,
+        "rectangularity": 0.9990964452369883,
+        "compactness": 0.4889127409692668,
+        "pluto": {
+          "bbl": "1018440024.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "24",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2523",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "6.0000000",
+          "unitsres": "12",
+          "bldgarea": "11052",
+          "residfar": "3.44000000000",
+          "easements": "0",
+          "latitude": "40.7998816",
+          "longitude": "-73.9597675",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959474445181,
+                40.799933914862
+              ],
+              [
+                -73.959659928695,
+                40.799681811362
+              ],
+              [
+                -73.959819052062,
+                40.799748821081
+              ],
+              [
+                -73.959633568964,
+                40.800000924132
+              ],
+              [
+                -73.959598399139,
+                40.799986113996
+              ],
+              [
+                -73.959474445181,
+                40.799933914862
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440025",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 5300.28324239338,
+        "perimeter_ft": 311.1992841274048,
+        "rectangularity": 0.9981946364750918,
+        "compactness": 0.6877518447821116,
+        "pluto": {
+          "bbl": "1018440025.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "25",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "landuse": "3",
+          "lotarea": "5046",
+          "lotfront": "50.0000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "6.0000000",
+          "unitsres": "24",
+          "bldgarea": "22584",
+          "residfar": "3.44000000000",
+          "easements": "0",
+          "latitude": "40.7998322",
+          "longitude": "-73.9596483",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959508437468,
+                40.799618015216
+              ],
+              [
+                -73.959659928695,
+                40.799681811362
+              ],
+              [
+                -73.959474445181,
+                40.799933914862
+              ],
+              [
+                -73.959322953558,
+                40.799870118475
+              ],
+              [
+                -73.959395687565,
+                40.799771253109
+              ],
+              [
+                -73.959508437468,
+                40.799618015216
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440027",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 5046.159381253301,
+        "perimeter_ft": 306.3681725281875,
+        "rectangularity": 0.998268091139141,
+        "compactness": 0.6755905021860715,
+        "pluto": {
+          "bbl": "1018440027.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "27",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "landuse": "3",
+          "lotarea": "5046",
+          "lotfront": "50.0000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "6.0000000",
+          "unitsres": "24",
+          "bldgarea": "22584",
+          "residfar": "3.44000000000",
+          "easements": "0",
+          "latitude": "40.7997663",
+          "longitude": "-73.9594930",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959508437468,
+                40.799618015216
+              ],
+              [
+                -73.959395687565,
+                40.799771253109
+              ],
+              [
+                -73.959060610521,
+                40.799630144996
+              ],
+              [
+                -73.95917334894,
+                40.799476901802
+              ],
+              [
+                -73.959508437468,
+                40.799618015216
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440029",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 6784.425834020767,
+        "perimeter_ft": 340.0613611241679,
+        "rectangularity": 0.9977315269407288,
+        "compactness": 0.7372391430858644,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.958987876171,
+                40.79972900945
+              ],
+              [
+                -73.959060610521,
+                40.799630144996
+              ],
+              [
+                -73.959395687565,
+                40.799771253109
+              ],
+              [
+                -73.959322953558,
+                40.799870118475
+              ],
+              [
+                -73.958987876171,
+                40.79972900945
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440032",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 4376.913740143759,
+        "perimeter_ft": 294.66226959019707,
+        "rectangularity": 0.998543502398603,
+        "compactness": 0.6334739968483976,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.958806099964,
+                40.799976090649
+              ],
+              [
+                -73.958987876171,
+                40.79972900945
+              ],
+              [
+                -73.959322953558,
+                40.799870118475
+              ],
+              [
+                -73.95914117821,
+                40.800117200196
+              ],
+              [
+                -73.958806099964,
+                40.799976090649
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440033",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 10938.703493736097,
+        "perimeter_ft": 418.39555017228747,
+        "rectangularity": 0.9963776008137681,
+        "compactness": 0.785238528489779,
+        "pluto": {
+          "bbl": "1018440033.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "33",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "landuse": "3",
+          "lotarea": "10092",
+          "lotfront": "100.9200000",
+          "lotdepth": "100.0000000",
+          "numfloors": "7.0000000",
+          "unitsres": "67",
+          "bldgarea": "54824",
+          "residfar": "3.44000000000",
+          "easements": "0",
+          "latitude": "40.7999143",
+          "longitude": "-73.9590631",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959416624496,
+                40.800233196147
+              ],
+              [
+                -73.95914117821,
+                40.800117200196
+              ],
+              [
+                -73.959322953558,
+                40.799870118475
+              ],
+              [
+                -73.959474445181,
+                40.799933914862
+              ],
+              [
+                -73.959598399139,
+                40.799986113996
+              ],
+              [
+                -73.959416624496,
+                40.800233196147
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440037",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 8991.968659418462,
+        "perimeter_ft": 380.64359091422955,
+        "rectangularity": 0.9968490061890624,
+        "compactness": 0.7798796804115086,
+        "pluto": {
+          "bbl": "1018440037.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "37",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "landuse": "3",
+          "lotarea": "8747",
+          "lotfront": "86.6700000",
+          "lotdepth": "100.9200000",
+          "numfloors": "6.0000000",
+          "unitsres": "41",
+          "bldgarea": "35376",
+          "residfar": "3.44000000000",
+          "easements": "0",
+          "latitude": "40.8000407",
+          "longitude": "-73.9593701",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960414173841,
+                40.800332622321
+              ],
+              [
+                -73.960658485238,
+                40.800435502284
+              ],
+              [
+                -73.960478384566,
+                40.800680314292
+              ],
+              [
+                -73.960234071625,
+                40.800577433248
+              ],
+              [
+                -73.960414173841,
+                40.800332622321
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440052",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 7902.153359346123,
+        "perimeter_ft": 359.0348526756912,
+        "rectangularity": 0.9971747218543381,
+        "compactness": 0.7703393804074732,
+        "pluto": {
+          "bbl": "1018440052.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "52",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "landuse": "8",
+          "lotarea": "7569",
+          "lotfront": "100.9200000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "0",
+          "bldgarea": "15000",
+          "residfar": "4.00000000000",
+          "ownertype": "X",
+          "easements": "0",
+          "latitude": "40.8004967",
+          "longitude": "-73.9604461",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960975899459,
+                40.800569165714
+              ],
+              [
+                -73.960795799593,
+                40.80081397751
+              ],
+              [
+                -73.960553872518,
+                40.800712102045
+              ],
+              [
+                -73.960733972998,
+                40.800467290623
+              ],
+              [
+                -73.96089176354,
+                40.800533736278
+              ],
+              [
+                -73.960975899459,
+                40.800569165714
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440055",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 7824.959659330072,
+        "perimeter_ft": 357.5239088114772,
+        "rectangularity": 0.9972045649657638,
+        "compactness": 0.7692753059740848,
+        "pluto": {
+          "bbl": "1018440055.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "55",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "7569",
+          "lotfront": "75.0000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "5.0000000",
+          "unitsres": "30",
+          "bldgarea": "28285",
+          "residfar": "4.00000000000",
+          "ownertype": "X",
+          "easements": "0",
+          "latitude": "40.8006313",
+          "longitude": "-73.9607639",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960795799593,
+                40.80081397751
+              ],
+              [
+                -73.960975899459,
+                40.800569165714
+              ],
+              [
+                -73.961098150222,
+                40.800620644544
+              ],
+              [
+                -73.960918050666,
+                40.800865457934
+              ],
+              [
+                -73.960795799593,
+                40.80081397751
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440058",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 3954.1263464537124,
+        "perimeter_ft": 281.7623884630035,
+        "rectangularity": 0.9985835697552999,
+        "compactness": 0.6258847445115417,
+        "pluto": {
+          "bbl": "1018440058.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "58",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "3784",
+          "lotfront": "37.5000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "6.0000000",
+          "unitsres": "22",
+          "bldgarea": "15028",
+          "residfar": "4.00000000000",
+          "easements": "0",
+          "latitude": "40.8007082",
+          "longitude": "-73.9609480",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960918050666,
+                40.800865457934
+              ],
+              [
+                -73.961098150222,
+                40.800620644544
+              ],
+              [
+                -73.961217557653,
+                40.800670927079
+              ],
+              [
+                -73.961175014147,
+                40.800728757736
+              ],
+              [
+                -73.96113082986,
+                40.800788818035
+              ],
+              [
+                -73.96108675839,
+                40.80084872588
+              ],
+              [
+                -73.961037458401,
+                40.800915739248
+              ],
+              [
+                -73.960918050666,
+                40.800865457934
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440060",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 3862.1566540229296,
+        "perimeter_ft": 279.96221543071033,
+        "rectangularity": 0.9986171272861029,
+        "compactness": 0.6192141986802931,
+        "pluto": {
+          "bbl": "1018440060.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "60",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "3784",
+          "lotfront": "37.5000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "6.0000000",
+          "unitsres": "22",
+          "bldgarea": "15028",
+          "residfar": "4.00000000000",
+          "easements": "0",
+          "latitude": "40.8007577",
+          "longitude": "-73.9610672",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960658485238,
+                40.800435502284
+              ],
+              [
+                -73.960733972998,
+                40.800467290623
+              ],
+              [
+                -73.960553872518,
+                40.800712102045
+              ],
+              [
+                -73.960478384566,
+                40.800680314292
+              ],
+              [
+                -73.960658485238,
+                40.800435502284
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1018440155",
+        "block_key": "MN_1844",
+        "borough": "MN",
+        "block": "1844",
+        "stratum": "relative_large",
+        "role": "development",
+        "area_sqft": 2441.6114761279478,
+        "perimeter_ft": 252.1586249590925,
+        "rectangularity": 0.999123666323297,
+        "compactness": 0.48254605165483816,
+        "pluto": {
+          "bbl": "1018440155.00000000",
+          "borough": "MN",
+          "block": "1844",
+          "lot": "155",
+          "cd": "107",
+          "bct2020": "1019300",
+          "version": "26v2",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "landuse": "3",
+          "lotarea": "2523",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.9200000",
+          "numfloors": "7.0000000",
+          "unitsres": "7",
+          "bldgarea": "10500",
+          "residfar": "4.00000000000",
+          "easements": "0",
+          "latitude": "40.8005654",
+          "longitude": "-73.9606050",
+          "irrlotcode": false,
+          "lottype": "0"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

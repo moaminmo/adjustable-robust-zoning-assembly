@@ -1,0 +1,18 @@
+[
+  {
+    "dataset": "64uk-42ks",
+    "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Cborough%2Cblock%2Clot%2Cversion%2Czonedist1%2Czonedist2%2Cunitsres%2Clotarea%2Ccondono%2Clandmark%2Chistdist&%24where=borough%3D%27BK%27+AND+block+in%281800%2C1801%29&%24order=bbl&%24limit=5000",
+    "path": "data\\raw\\pluto_bk_1800_1801.json",
+    "retrieved_utc": "2026-10-22T14:47:17.573929+00:00",
+    "sha256": "e68dbc2e589faa11ec7e3f972925b7aca225c6d308e1813f51d58710d1ecc87a",
+    "rows": 128
+  },
+  {
+    "dataset": "i38t-6if2",
+    "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cboro%2Cblock%2Clot%2Cthe_geom%2Ccondo_flag%2Cair_lot_flag%2Csub_lot_flag%2Ceffective_tax_year&%24where=boro%3D%273%27+AND+block+in%281800%2C1801%29&%24order=bbl&%24limit=5000",
+    "path": "data\\raw\\tax_lots_bk_1800_1801.json",
+    "retrieved_utc": "2026-10-22T14:47:25.104025+00:00",
+    "sha256": "f4058e463f52badd9d3062f869acb355860617ded7ebbdbc22a56424fd4cb3e6",
+    "rows": 128
+  }
+]

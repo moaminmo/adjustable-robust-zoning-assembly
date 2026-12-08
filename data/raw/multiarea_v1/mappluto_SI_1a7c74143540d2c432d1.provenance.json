@@ -1,0 +1,12 @@
+{
+  "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27SI%27+AND+Block+in%283711%2C440%2C5481%2C6821%2C1264%2C1577%2C3076%2C870%2C5329%29&outFields=BBL%2CBorough%2CBlock%2CLot%2CVersion%2CCondoNo%2CZoneDist1%2CLotArea&returnGeometry=true&outSR=4326&f=geojson&orderByFields=BBL&resultRecordCount=2000",
+  "file": "mappluto_SI_1a7c74143540d2c432d1.json",
+  "retrieved_utc": "2026-10-22T15:17:03.447577+00:00",
+  "sha256": "4e34f981c8a4e6cab6091b8c389ee0e15eeb2ecf012c28031e6ab0bdd287da0f",
+  "bytes": 130880,
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+    "ETag": "sd14210_1279420743"
+  }
+}

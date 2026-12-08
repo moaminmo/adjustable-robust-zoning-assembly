@@ -1,0 +1,3524 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002995408987,
+                40.735262921474
+              ],
+              [
+                -74.002936626215,
+                40.735271487675
+              ],
+              [
+                -74.002921809811,
+                40.735217366599
+              ],
+              [
+                -74.002980593462,
+                40.735208801107
+              ],
+              [
+                -74.003040513289,
+                40.735200069026
+              ],
+              [
+                -74.003171952212,
+                40.735180915264
+              ],
+              [
+                -74.003186767887,
+                40.735235036308
+              ],
+              [
+                -74.002995408987,
+                40.735262921474
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120001",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1421.432218261025,
+        "perimeter_ft": 181.44908261291965,
+        "rectangularity": 0.995442053180154,
+        "compactness": 0.5425333819651319,
+        "pluto": {
+          "bbl": "1006120001.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "1",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "1418",
+          "lotfront": "21.0000000",
+          "lotdepth": "67.5000000",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "bldgarea": "2868",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7352170",
+          "longitude": "-74.0030563",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002995408987,
+                40.735262921474
+              ],
+              [
+                -74.003186767887,
+                40.735235036308
+              ],
+              [
+                -74.00320310895,
+                40.735294724459
+              ],
+              [
+                -74.00301175081,
+                40.735322609652
+              ],
+              [
+                -74.002995408987,
+                40.735262921474
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120002",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1199.2576846149861,
+        "perimeter_ft": 152.4183532299383,
+        "rectangularity": 0.9934435528541283,
+        "compactness": 0.6487058940536777,
+        "pluto": {
+          "bbl": "1006120002.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "2",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "1067",
+          "lotfront": "21.3300000",
+          "lotdepth": "50.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "5",
+          "bldgarea": "2559",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7352692",
+          "longitude": "-74.0030996",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.00301175081,
+                40.735322609652
+              ],
+              [
+                -74.00320310895,
+                40.735294724459
+              ],
+              [
+                -74.003258603371,
+                40.735497435228
+              ],
+              [
+                -74.00306728902,
+                40.735525498986
+              ],
+              [
+                -74.00301175081,
+                40.735322609652
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120005",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 4074.6877449561716,
+        "perimeter_ft": 258.93522985844936,
+        "rectangularity": 0.9890935955183802,
+        "compactness": 0.7636984531080363,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002910209249,
+                40.735275337501
+              ],
+              [
+                -74.002936626215,
+                40.735271487675
+              ],
+              [
+                -74.002995408987,
+                40.735262921474
+              ],
+              [
+                -74.00301175081,
+                40.735322609652
+              ],
+              [
+                -74.00306728902,
+                40.735525498986
+              ],
+              [
+                -74.002982108361,
+                40.735537993763
+              ],
+              [
+                -74.002910209249,
+                40.735275337501
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120007",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2349.346266266404,
+        "perimeter_ft": 243.54612588640668,
+        "rectangularity": 0.9962207781211916,
+        "compactness": 0.49773071770152405,
+        "pluto": {
+          "bbl": "1006120007.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "7",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2367",
+          "lotfront": "25.0000000",
+          "lotdepth": "94.6700000",
+          "numfloors": "5.0000000",
+          "unitsres": "17",
+          "bldgarea": "9030",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7353900",
+          "longitude": "-74.0029877",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002982108361,
+                40.735537993763
+              ],
+              [
+                -74.002886359177,
+                40.735552038102
+              ],
+              [
+                -74.002814438254,
+                40.735289293247
+              ],
+              [
+                -74.002874555855,
+                40.735280532438
+              ],
+              [
+                -74.002910209249,
+                40.735275337501
+              ],
+              [
+                -74.002982108361,
+                40.735537993763
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120008",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2641.6375520950983,
+        "perimeter_ft": 249.5737932525846,
+        "rectangularity": 0.9957520435882202,
+        "compactness": 0.5329483646675163,
+        "pluto": {
+          "bbl": "1006120008.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "8",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2450",
+          "lotfront": "25.0000000",
+          "lotdepth": "94.6700000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "6189",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354037",
+          "longitude": "-74.0028975",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002731739,
+                40.7353013437
+              ],
+              [
+                -74.002753915117,
+                40.735298112354
+              ],
+              [
+                -74.002814438254,
+                40.735289293247
+              ],
+              [
+                -74.002886359177,
+                40.735552038102
+              ],
+              [
+                -74.002803678088,
+                40.735564165898
+              ],
+              [
+                -74.002731739,
+                40.7353013437
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120009",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2281.804601946402,
+        "perimeter_ft": 242.25839680309792,
+        "rectangularity": 0.9963250419911339,
+        "compactness": 0.48857432196034584,
+        "pluto": {
+          "bbl": "1006120009.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "9",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2446",
+          "lotfront": "25.7500000",
+          "lotdepth": "95.0000000",
+          "numfloors": "5.0000000",
+          "unitsres": "17",
+          "bldgarea": "9490",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354174",
+          "longitude": "-74.0028109",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002634194357,
+                40.735315558618
+              ],
+              [
+                -74.002695396471,
+                40.73530663978
+              ],
+              [
+                -74.002731739,
+                40.7353013437
+              ],
+              [
+                -74.002803678088,
+                40.735564165898
+              ],
+              [
+                -74.002706158021,
+                40.735578470816
+              ],
+              [
+                -74.002634194357,
+                40.735315558618
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120010",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2692.2301391898645,
+        "perimeter_ft": 250.69771104802737,
+        "rectangularity": 0.9956900121932373,
+        "compactness": 0.5382961930359106,
+        "pluto": {
+          "bbl": "1006120010.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "10",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2446",
+          "lotfront": "25.7500000",
+          "lotdepth": "95.0000000",
+          "numfloors": "5.0000000",
+          "unitsres": "22",
+          "bldgarea": "9395",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354311",
+          "longitude": "-74.0027207",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002706158021,
+                40.735578470816
+              ],
+              [
+                -74.002639584115,
+                40.735588235781
+              ],
+              [
+                -74.002567604998,
+                40.735325261708
+              ],
+              [
+                -74.002634194357,
+                40.735315558618
+              ],
+              [
+                -74.002706158021,
+                40.735578470816
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120011",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1838.4080400404991,
+        "perimeter_ft": 233.28506143923187,
+        "rectangularity": 0.9970450211676489,
+        "compactness": 0.42450021641944674,
+        "pluto": {
+          "bbl": "1006120011.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "11",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1979",
+          "lotfront": "20.8300000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3520",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354421",
+          "longitude": "-74.0026377",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002569045498,
+                40.735598582597
+              ],
+              [
+                -74.002497050018,
+                40.735335543134
+              ],
+              [
+                -74.002567604998,
+                40.735325261708
+              ],
+              [
+                -74.002639584115,
+                40.735588235781
+              ],
+              [
+                -74.002569045498,
+                40.735598582597
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120012",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1948.3640106776486,
+        "perimeter_ft": 235.57028413160774,
+        "rectangularity": 0.9968734253912195,
+        "compactness": 0.4412035024436703,
+        "pluto": {
+          "bbl": "1006120012.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "12",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1979",
+          "lotfront": "20.8300000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "4025",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354531",
+          "longitude": "-74.0025692",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002569045498,
+                40.735598582597
+              ],
+              [
+                -74.002493531594,
+                40.735609658835
+              ],
+              [
+                -74.002421519771,
+                40.735346549059
+              ],
+              [
+                -74.002497050018,
+                40.735335543134
+              ],
+              [
+                -74.002569045498,
+                40.735598582597
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120013",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2086.303498004428,
+        "perimeter_ft": 238.42857239864952,
+        "rectangularity": 0.9966472684191482,
+        "compactness": 0.4611803062558744,
+        "pluto": {
+          "bbl": "1006120013.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "13",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "1979",
+          "lotfront": "20.8300000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3332",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354641",
+          "longitude": "-74.0024970",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002345739165,
+                40.735357591479
+              ],
+              [
+                -74.002403944754,
+                40.73534910991
+              ],
+              [
+                -74.002421519771,
+                40.735346549059
+              ],
+              [
+                -74.002493531594,
+                40.735609658835
+              ],
+              [
+                -74.002417769179,
+                40.735620770864
+              ],
+              [
+                -74.002345739165,
+                40.735357591479
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120014",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2093.746430605034,
+        "perimeter_ft": 238.62116225262156,
+        "rectangularity": 0.9966497391307217,
+        "compactness": 0.462078790345383,
+        "pluto": {
+          "bbl": "1006120014.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "14",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "zonedist2": "C2-6",
+          "splitzone": true,
+          "landuse": "2",
+          "lotarea": "1900",
+          "lotfront": "20.8300000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3760",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354751",
+          "longitude": "-74.0024212",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "multiple_zones",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002271205581,
+                40.735368452539
+              ],
+              [
+                -74.002345739165,
+                40.735357591479
+              ],
+              [
+                -74.002417769179,
+                40.735620770864
+              ],
+              [
+                -74.002343252865,
+                40.735631701533
+              ],
+              [
+                -74.002271205581,
+                40.735368452539
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120015",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2059.8499099728297,
+        "perimeter_ft": 237.96936306051762,
+        "rectangularity": 0.9967035013053863,
+        "compactness": 0.45709170965635887,
+        "pluto": {
+          "bbl": "1006120015.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "15",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "zonedist2": "C2-6",
+          "splitzone": true,
+          "landuse": "1",
+          "lotarea": "1979",
+          "lotfront": "20.8300000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "4155",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354860",
+          "longitude": "-74.0023454",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "multiple_zones",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002196880624,
+                40.735403868598
+              ],
+              [
+                -74.002190415496,
+                40.735380227826
+              ],
+              [
+                -74.002271205581,
+                40.735368452539
+              ],
+              [
+                -74.002343252865,
+                40.735631701533
+              ],
+              [
+                -74.002262431994,
+                40.735643559785
+              ],
+              [
+                -74.002196880624,
+                40.735403868598
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120016",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2234.0776721469174,
+        "perimeter_ft": 241.56818466303224,
+        "rectangularity": 0.9961664382779641,
+        "compactness": 0.4810925823042108,
+        "pluto": {
+          "bbl": "1006120016.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "16",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "zonedist2": "R6",
+          "splitzone": true,
+          "landuse": "2",
+          "lotarea": "1985",
+          "lotfront": "20.8300000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "8",
+          "bldgarea": "4320",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354970",
+          "longitude": "-74.0022661",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "multiple_zones",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.00217879091,
+                40.735655824169
+              ],
+              [
+                -74.002113177013,
+                40.735416061967
+              ],
+              [
+                -74.002196880624,
+                40.735403868598
+              ],
+              [
+                -74.002262431994,
+                40.735643559785
+              ],
+              [
+                -74.00217879091,
+                40.735655824169
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120017",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2106.248791963759,
+        "perimeter_ft": 225.6470889889127,
+        "rectangularity": 0.995723393201714,
+        "compactness": 0.5198284718028794,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002012324248,
+                40.735403074459
+              ],
+              [
+                -74.002105897079,
+                40.735389466534
+              ],
+              [
+                -74.002113177013,
+                40.735416061967
+              ],
+              [
+                -74.00217879091,
+                40.735655824169
+              ],
+              [
+                -74.002085243588,
+                40.735669520687
+              ],
+              [
+                -74.002012324248,
+                40.735403074459
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120018",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2617.1119997109754,
+        "perimeter_ft": 251.08140406284286,
+        "rectangularity": 0.9958183918488497,
+        "compactness": 0.521678664715782,
+        "pluto": {
+          "bbl": "1006120018.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "18",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2375",
+          "lotfront": "25.0000000",
+          "lotdepth": "95.0000000",
+          "numfloors": "5.0000000",
+          "unitsres": "15",
+          "bldgarea": "9880",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7355190",
+          "longitude": "-74.0020965",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001804871623,
+                40.735694991825
+              ],
+              [
+                -74.00199971655,
+                40.735357006378
+              ],
+              [
+                -74.002012324248,
+                40.735403074459
+              ],
+              [
+                -74.002085243588,
+                40.735669520687
+              ],
+              [
+                -74.001808799804,
+                40.735710093267
+              ],
+              [
+                -74.001804871623,
+                40.735694991825
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120021",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 4752.205574843966,
+        "perimeter_ft": 334.39078315103404,
+        "rectangularity": 0.5237593095024721,
+        "compactness": 0.534067913541899,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.00199971655,
+                40.735357006378
+              ],
+              [
+                -74.002064846863,
+                40.735239510436
+              ],
+              [
+                -74.002105897079,
+                40.735389466534
+              ],
+              [
+                -74.002012324248,
+                40.735403074459
+              ],
+              [
+                -74.00199971655,
+                40.735357006378
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120028",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 962.8463584353666,
+        "perimeter_ft": 145.80858112415652,
+        "rectangularity": 0.6535868613480584,
+        "compactness": 0.5691158599644138,
+        "pluto": {
+          "bbl": "1006120028.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "28",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "830",
+          "lotfront": "61.5000000",
+          "lotdepth": "32.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "3150",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7353323",
+          "longitude": "-74.0020532",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002105897079,
+                40.735389466534
+              ],
+              [
+                -74.002064846863,
+                40.735239510436
+              ],
+              [
+                -74.002123632233,
+                40.735136030473
+              ],
+              [
+                -74.002190415496,
+                40.735380227826
+              ],
+              [
+                -74.002196880624,
+                40.735403868598
+              ],
+              [
+                -74.002113177013,
+                40.735416061967
+              ],
+              [
+                -74.002105897079,
+                40.735389466534
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120029",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1953.3371784975668,
+        "perimeter_ft": 230.0629239055747,
+        "rectangularity": 0.8294195175871669,
+        "compactness": 0.46376055833303576,
+        "pluto": {
+          "bbl": "1006120029.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "29",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1960",
+          "lotfront": "42.5000000",
+          "lotdepth": "95.9200000",
+          "numfloors": "5.0000000",
+          "unitsres": "12",
+          "bldgarea": "7235",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7352884",
+          "longitude": "-74.0021289",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002123632233,
+                40.735136030473
+              ],
+              [
+                -74.002138198789,
+                40.735110994533
+              ],
+              [
+                -74.002331067914,
+                40.735082890127
+              ],
+              [
+                -74.002403944754,
+                40.73534910991
+              ],
+              [
+                -74.002345739165,
+                40.735357591479
+              ],
+              [
+                -74.002271205581,
+                40.735368452539
+              ],
+              [
+                -74.002190415496,
+                40.735380227826
+              ],
+              [
+                -74.002123632233,
+                40.735136030473
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120030",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 5943.8538348230995,
+        "perimeter_ft": 314.59600756810084,
+        "rectangularity": 0.9872656031770013,
+        "compactness": 0.7546951716707961,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002331067914,
+                40.735082890127
+              ],
+              [
+                -74.002561316634,
+                40.735049338979
+              ],
+              [
+                -74.002634194357,
+                40.735315558618
+              ],
+              [
+                -74.002567604998,
+                40.735325261708
+              ],
+              [
+                -74.002497050018,
+                40.735335543134
+              ],
+              [
+                -74.002421519771,
+                40.735346549059
+              ],
+              [
+                -74.002403944754,
+                40.73534910991
+              ],
+              [
+                -74.002331067914,
+                40.735082890127
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120033",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 6435.952003821435,
+        "perimeter_ft": 328.08589514498686,
+        "rectangularity": 0.9896006684281811,
+        "compactness": 0.7513590831429834,
+        "pluto": {
+          "bbl": "1006120033.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "33",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "zonedist2": "R6",
+          "splitzone": true,
+          "landuse": "3",
+          "lotarea": "6175",
+          "lotfront": "65.0000000",
+          "lotdepth": "95.0000000",
+          "numfloors": "6.0000000",
+          "unitsres": "37",
+          "bldgarea": "27108",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7351896",
+          "longitude": "-74.0024825",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "multiple_zones",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002561316634,
+                40.735049338979
+              ],
+              [
+                -74.002622518513,
+                40.73504042018
+              ],
+              [
+                -74.002695396471,
+                40.73530663978
+              ],
+              [
+                -74.002634194357,
+                40.735315558618
+              ],
+              [
+                -74.002561316634,
+                40.735049338979
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120036",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1710.730530810039,
+        "perimeter_ft": 232.68468576757812,
+        "rectangularity": 0.9972164902542422,
+        "compactness": 0.3970597531378371,
+        "pluto": {
+          "bbl": "1006120036.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "36",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1639",
+          "lotfront": "17.2500000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "3196",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7351676",
+          "longitude": "-74.0026305",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002622518513,
+                40.73504042018
+              ],
+              [
+                -74.002681036011,
+                40.735031893493
+              ],
+              [
+                -74.002753915117,
+                40.735298112354
+              ],
+              [
+                -74.002731739,
+                40.7353013437
+              ],
+              [
+                -74.002695396471,
+                40.73530663978
+              ],
+              [
+                -74.002622518513,
+                40.73504042018
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120037",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1635.702154354323,
+        "perimeter_ft": 231.16973379762106,
+        "rectangularity": 0.9973263026332515,
+        "compactness": 0.384637961141929,
+        "pluto": {
+          "bbl": "1006120037.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "37",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "1584",
+          "lotfront": "16.6700000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "6",
+          "bldgarea": "3311",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7351594",
+          "longitude": "-74.0026882",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002681036011,
+                40.735031893493
+              ],
+              [
+                -74.00274155984,
+                40.735023074424
+              ],
+              [
+                -74.002814438254,
+                40.735289293247
+              ],
+              [
+                -74.002753915117,
+                40.735298112354
+              ],
+              [
+                -74.002681036011,
+                40.735031893493
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120038",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1691.7548182990054,
+        "perimeter_ft": 232.30121012557294,
+        "rectangularity": 0.9972365348493419,
+        "compactness": 0.3939529362436245,
+        "pluto": {
+          "bbl": "1006120038.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "38",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "1584",
+          "lotfront": "16.6700000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "8",
+          "bldgarea": "3132",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7351512",
+          "longitude": "-74.0027496",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.00274155984,
+                40.735023074424
+              ],
+              [
+                -74.00280167721,
+                40.73501431295
+              ],
+              [
+                -74.002874555855,
+                40.735280532438
+              ],
+              [
+                -74.002814438254,
+                40.735289293247
+              ],
+              [
+                -74.00274155984,
+                40.735023074424
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120039",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1680.4172025762377,
+        "perimeter_ft": 232.07245563819345,
+        "rectangularity": 0.997265091827179,
+        "compactness": 0.39208460241789284,
+        "pluto": {
+          "bbl": "1006120039.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "39",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "1583",
+          "lotfront": "16.6700000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "8",
+          "bldgarea": "3100",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7351429",
+          "longitude": "-74.0028073",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.00280167721,
+                40.73501431295
+              ],
+              [
+                -74.002863746408,
+                40.735005268929
+              ],
+              [
+                -74.002921809811,
+                40.735217366599
+              ],
+              [
+                -74.002936626215,
+                40.735271487675
+              ],
+              [
+                -74.002910209249,
+                40.735275337501
+              ],
+              [
+                -74.002874555855,
+                40.735280532438
+              ],
+              [
+                -74.00280167721,
+                40.73501431295
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120040",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1734.9777743188995,
+        "perimeter_ft": 233.17411566360062,
+        "rectangularity": 0.9971638420695895,
+        "compactness": 0.4009988277643573,
+        "pluto": {
+          "bbl": "1006120040.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "40",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1584",
+          "lotfront": "16.6700000",
+          "lotdepth": "95.0000000",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "bldgarea": "3474",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7351320",
+          "longitude": "-74.0028686",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002863746408,
+                40.735005268929
+              ],
+              [
+                -74.002922529879,
+                40.734996702061
+              ],
+              [
+                -74.002980593462,
+                40.735208801107
+              ],
+              [
+                -74.002921809811,
+                40.735217366599
+              ],
+              [
+                -74.002863746408,
+                40.735005268929
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120041",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1309.0903256903193,
+        "perimeter_ft": 191.03793559086455,
+        "rectangularity": 0.9966411870151122,
+        "compactness": 0.45075468016701886,
+        "pluto": {
+          "bbl": "1006120041.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "41",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "1233",
+          "lotfront": "16.6700000",
+          "lotdepth": "74.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "bldgarea": "3268",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7350963",
+          "longitude": "-74.0029228",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002922529879,
+                40.734996702061
+              ],
+              [
+                -74.002982449523,
+                40.734987970713
+              ],
+              [
+                -74.003040513289,
+                40.735200069026
+              ],
+              [
+                -74.002980593462,
+                40.735208801107
+              ],
+              [
+                -74.002922529879,
+                40.734996702061
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120042",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1334.394633594738,
+        "perimeter_ft": 191.6793846953048,
+        "rectangularity": 0.9965778563756185,
+        "compactness": 0.45639758485327686,
+        "pluto": {
+          "bbl": "1006120042.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "42",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1233",
+          "lotfront": "16.6700000",
+          "lotdepth": "74.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "3056",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7350880",
+          "longitude": "-74.0029805",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.002982449523,
+                40.734987970713
+              ],
+              [
+                -74.003113888044,
+                40.734968817016
+              ],
+              [
+                -74.003171952212,
+                40.735180915264
+              ],
+              [
+                -74.003040513289,
+                40.735200069026
+              ],
+              [
+                -74.002982449523,
+                40.734987970713
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120043",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2927.0971028944796,
+        "perimeter_ft": 232.040819974336,
+        "rectangularity": 0.9925263819782167,
+        "compactness": 0.6831533634881813,
+        "pluto": {
+          "bbl": "1006120043.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "43",
+          "cd": "102",
+          "bct2020": "1007300",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2529",
+          "lotfront": "34.1700000",
+          "lotdepth": "74.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "5764",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7350743",
+          "longitude": "-74.0030779",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001525452849,
+                40.735523336773
+              ],
+              [
+                -74.001529853551,
+                40.735522714863
+              ],
+              [
+                -74.00152684873,
+                40.735527873811
+              ],
+              [
+                -74.001525452849,
+                40.735523336773
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120046",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1.0518001708472293,
+        "perimeter_ft": 4.993875366123149,
+        "rectangularity": 0.49999644450305497,
+        "compactness": 0.5299900331077535,
+        "pluto": {
+          "bbl": "1006120046.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "46",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "splitzone": false,
+          "lotarea": "2",
+          "lotfront": "2.0800000",
+          "lotdepth": "1.2500000",
+          "unitsres": "0",
+          "bldgarea": "0",
+          "residfar": "3.44000000000",
+          "easements": "0",
+          "latitude": "40.7355163",
+          "longitude": "-74.0015263",
+          "irrlotcode": true,
+          "lottype": "8"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001525452849,
+                40.735523336773
+              ],
+              [
+                -74.00152684873,
+                40.735527873811
+              ],
+              [
+                -74.001385608681,
+                40.735770431381
+              ],
+              [
+                -74.001358578983,
+                40.735774253455
+              ],
+              [
+                -74.001281023641,
+                40.73552073571
+              ],
+              [
+                -74.001514497356,
+                40.735487719938
+              ],
+              [
+                -74.001525452849,
+                40.735523336773
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120051",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3915.8772049731906,
+        "perimeter_ft": 279.9397165838685,
+        "rectangularity": 0.6256386476336886,
+        "compactness": 0.627928061215448,
+        "pluto": {
+          "bbl": "1006120051.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "51",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "3862",
+          "lotfront": "99.9200000",
+          "lotdepth": "95.0000000",
+          "numfloors": "6.0000000",
+          "unitsres": "21",
+          "bldgarea": "17826",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7355931",
+          "longitude": "-74.0014001",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001203349896,
+                40.735531719781
+              ],
+              [
+                -74.001281023641,
+                40.73552073571
+              ],
+              [
+                -74.001358578983,
+                40.735774253455
+              ],
+              [
+                -74.001280987168,
+                40.735785227037
+              ],
+              [
+                -74.001203349896,
+                40.735531719781
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120052",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2073.15762118212,
+        "perimeter_ft": 233.43238319411117,
+        "rectangularity": 0.9892416483543034,
+        "compactness": 0.4781013596029374,
+        "pluto": {
+          "bbl": "1006120052.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "52",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2097",
+          "lotfront": "22.0000000",
+          "lotdepth": "95.3300000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3960",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7356425",
+          "longitude": "-74.0012810",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001121731746,
+                40.735543261045
+              ],
+              [
+                -74.001203349896,
+                40.735531719781
+              ],
+              [
+                -74.001280987168,
+                40.735785227037
+              ],
+              [
+                -74.001199368721,
+                40.735796767653
+              ],
+              [
+                -74.001121731746,
+                40.735543261045
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120053",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2179.578979413531,
+        "perimeter_ft": 235.68023758517106,
+        "rectangularity": 0.9891850102344354,
+        "compactness": 0.493101291700948,
+        "pluto": {
+          "bbl": "1006120053.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "53",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2097",
+          "lotfront": "22.0000000",
+          "lotdepth": "95.3300000",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "bldgarea": "4214",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7356535",
+          "longitude": "-74.0012016",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001044913334,
+                40.735554103767
+              ],
+              [
+                -74.001121731746,
+                40.735543261045
+              ],
+              [
+                -74.001199368721,
+                40.735796767653
+              ],
+              [
+                -74.001122562961,
+                40.735807607615
+              ],
+              [
+                -74.001044913334,
+                40.735554103767
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120054",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2051.0677772153526,
+        "perimeter_ft": 232.96758493022608,
+        "rectangularity": 0.9896572831430192,
+        "compactness": 0.4748964036083568,
+        "pluto": {
+          "bbl": "1006120054.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "54",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "zonedist2": "R6",
+          "splitzone": true,
+          "landuse": "2",
+          "lotarea": "2097",
+          "lotfront": "22.0000000",
+          "lotdepth": "95.3300000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "4656",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7356645",
+          "longitude": "-74.0011222",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "multiple_zones",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001122562961,
+                40.735807607615
+              ],
+              [
+                -74.001036867044,
+                40.735819746819
+              ],
+              [
+                -74.001007588309,
+                40.735723478158
+              ],
+              [
+                -74.000990765139,
+                40.735668778567
+              ],
+              [
+                -74.000973413589,
+                40.735612363793
+              ],
+              [
+                -74.000959226966,
+                40.735566240806
+              ],
+              [
+                -74.001044913334,
+                40.735554103767
+              ],
+              [
+                -74.001122562961,
+                40.735807607615
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120055",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2285.868351749904,
+        "perimeter_ft": 237.97878262420144,
+        "rectangularity": 0.9875356993104475,
+        "compactness": 0.5072062560942846,
+        "pluto": {
+          "bbl": "1006120055.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "55",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C2-6",
+          "zonedist2": "C1-6",
+          "splitzone": true,
+          "landuse": "2",
+          "lotarea": "2090",
+          "lotfront": "22.0000000",
+          "lotdepth": "95.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "5",
+          "bldgarea": "3454",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7356782",
+          "longitude": "-74.0010428",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "multiple_zones",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.000931825617,
+                40.735807610726
+              ],
+              [
+                -74.000937877967,
+                40.735804317323
+              ],
+              [
+                -74.00095143832,
+                40.73578560897
+              ],
+              [
+                -74.000950868093,
+                40.735766369525
+              ],
+              [
+                -74.000948928223,
+                40.735766404674
+              ],
+              [
+                -74.000947206024,
+                40.735742975997
+              ],
+              [
+                -74.001007588309,
+                40.735723478158
+              ],
+              [
+                -74.001036867044,
+                40.735819746819
+              ],
+              [
+                -74.000951748437,
+                40.735831783367
+              ],
+              [
+                -74.000931825617,
+                40.735807610726
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120056",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 739.4726170381211,
+        "perimeter_ft": 114.51086533876051,
+        "rectangularity": 0.750634446986545,
+        "compactness": 0.7086610565999513,
+        "pluto": {
+          "bbl": "1006120056.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "56",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C1-6",
+          "zonedist2": "C2-6",
+          "splitzone": true,
+          "landuse": "1",
+          "lotarea": "771",
+          "lotfront": "22.6700000",
+          "lotdepth": "34.0000000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "2032",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7357743",
+          "longitude": "-74.0009851",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "multiple_zones",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.00077254734,
+                40.735799373255
+              ],
+              [
+                -74.000947206024,
+                40.735742975997
+              ],
+              [
+                -74.000948928223,
+                40.735766404674
+              ],
+              [
+                -74.000950868093,
+                40.735766369525
+              ],
+              [
+                -74.00095143832,
+                40.73578560897
+              ],
+              [
+                -74.000937877967,
+                40.735804317323
+              ],
+              [
+                -74.000931825617,
+                40.735807610726
+              ],
+              [
+                -74.000951748437,
+                40.735831783367
+              ],
+              [
+                -74.00080457802,
+                40.735852592975
+              ],
+              [
+                -74.00077254734,
+                40.735799373255
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120057",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1192.2297055968995,
+        "perimeter_ft": 151.73172220989022,
+        "rectangularity": 0.7488986525278807,
+        "compactness": 0.6507542723493327,
+        "pluto": {
+          "bbl": "1006120057.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "57",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C1-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1012",
+          "lotfront": "21.0000000",
+          "lotdepth": "40.9200000",
+          "numfloors": "5.0000000",
+          "unitsres": "8",
+          "bldgarea": "4660",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7357935",
+          "longitude": "-74.0008732",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.000742245073,
+                40.735749025976
+              ],
+              [
+                -74.000990765139,
+                40.735668778567
+              ],
+              [
+                -74.001007588309,
+                40.735723478158
+              ],
+              [
+                -74.000947206024,
+                40.735742975997
+              ],
+              [
+                -74.00077254734,
+                40.735799373255
+              ],
+              [
+                -74.000742245073,
+                40.735749025976
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120058",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1467.9473282464996,
+        "perimeter_ft": 186.22582620246544,
+        "rectangularity": 0.9728792125397397,
+        "compactness": 0.5319128931590935,
+        "pluto": {
+          "bbl": "1006120058.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "58",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C1-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1490",
+          "lotfront": "21.0000000",
+          "lotdepth": "73.2500000",
+          "numfloors": "5.0000000",
+          "unitsres": "4",
+          "bldgarea": "5044",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7357249",
+          "longitude": "-74.0008768",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.000973413589,
+                40.735612363793
+              ],
+              [
+                -74.000990765139,
+                40.735668778567
+              ],
+              [
+                -74.000742245073,
+                40.735749025976
+              ],
+              [
+                -74.000710993224,
+                40.735697099825
+              ],
+              [
+                -74.000973413589,
+                40.735612363793
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120059",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1599.7002735114288,
+        "perimeter_ft": 195.74340998158672,
+        "rectangularity": 0.9735130128976676,
+        "compactness": 0.5246554439700384,
+        "pluto": {
+          "bbl": "1006120059.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "59",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C1-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1585",
+          "lotfront": "21.0000000",
+          "lotdepth": "77.7500000",
+          "numfloors": "5.0000000",
+          "unitsres": "8",
+          "bldgarea": "4777",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7356727",
+          "longitude": "-74.0008552",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.000959226966,
+                40.735566240806
+              ],
+              [
+                -74.000973413589,
+                40.735612363793
+              ],
+              [
+                -74.000710993224,
+                40.735697099825
+              ],
+              [
+                -74.000648032412,
+                40.735592488628
+              ],
+              [
+                -74.000864248816,
+                40.735522671909
+              ],
+              [
+                -74.000892039446,
+                40.735575741972
+              ],
+              [
+                -74.000959226966,
+                40.735566240806
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120060",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3015.639209702611,
+        "perimeter_ft": 243.02929099196066,
+        "rectangularity": 0.8658374416075421,
+        "compactness": 0.6416113023104542,
+        "pluto": {
+          "bbl": "1006120060.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "60",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C1-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "3000",
+          "lotfront": "42.0000000",
+          "lotdepth": "77.7500000",
+          "numfloors": "5.0000000",
+          "unitsres": "12",
+          "bldgarea": "10204",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7355986",
+          "longitude": "-74.0008011",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.000648032412,
+                40.735592488628
+              ],
+              [
+                -74.00058183218,
+                40.735482493654
+              ],
+              [
+                -74.000825781709,
+                40.735403722201
+              ],
+              [
+                -74.000864248816,
+                40.735522671909
+              ],
+              [
+                -74.000648032412,
+                40.735592488628
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120062",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3051.8906566458672,
+        "perimeter_ft": 227.24537903009224,
+        "rectangularity": 0.9431563100086997,
+        "compactness": 0.7426577409425071,
+        "pluto": {
+          "bbl": "1006120062.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "62",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C1-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2867",
+          "lotfront": "42.0000000",
+          "lotdepth": "72.5000000",
+          "numfloors": "5.0000000",
+          "unitsres": "12",
+          "bldgarea": "9252",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354888",
+          "longitude": "-74.0007289",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.000807592525,
+                40.735346556968
+              ],
+              [
+                -74.000825781709,
+                40.735403722201
+              ],
+              [
+                -74.00058183218,
+                40.735482493654
+              ],
+              [
+                -74.000550022634,
+                40.735429732
+              ],
+              [
+                -74.000807592525,
+                40.735346556968
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120064",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1595.99785322444,
+        "perimeter_ft": 193.56914276160788,
+        "rectangularity": 0.9735150637567243,
+        "compactness": 0.5352663147964154,
+        "pluto": {
+          "bbl": "1006120064.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "64",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C1-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1570",
+          "lotfront": "21.0000000",
+          "lotdepth": "77.0800000",
+          "numfloors": "5.0000000",
+          "unitsres": "4",
+          "bldgarea": "4884",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354065",
+          "longitude": "-74.0006928",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.000550022634,
+                40.735429732
+              ],
+              [
+                -74.00050698768,
+                40.73535813637
+              ],
+              [
+                -74.000797744161,
+                40.735317019444
+              ],
+              [
+                -74.000807592525,
+                40.735346556968
+              ],
+              [
+                -74.000550022634,
+                40.735429732
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120065",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1565.692349576855,
+        "perimeter_ft": 199.29027176282023,
+        "rectangularity": 0.6823953408143943,
+        "compactness": 0.495386417278862,
+        "pluto": {
+          "bbl": "1006120065.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "65",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C1-6",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1562",
+          "lotfront": "26.8300000",
+          "lotdepth": "82.1700000",
+          "numfloors": "5.0000000",
+          "unitsres": "12",
+          "bldgarea": "7482",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7353571",
+          "longitude": "-74.0006459",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.000959226966,
+                40.735566240806
+              ],
+              [
+                -74.000892039446,
+                40.735575741972
+              ],
+              [
+                -74.000864248816,
+                40.735522671909
+              ],
+              [
+                -74.000825781709,
+                40.735403722201
+              ],
+              [
+                -74.000807592525,
+                40.735346556968
+              ],
+              [
+                -74.000797744161,
+                40.735317019444
+              ],
+              [
+                -74.000965042594,
+                40.735293343538
+              ],
+              [
+                -74.001044913334,
+                40.735554103767
+              ],
+              [
+                -74.000959226966,
+                40.735566240806
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120066",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 4506.707337530503,
+        "perimeter_ft": 285.7731668467374,
+        "rectangularity": 0.9597868158478139,
+        "compactness": 0.693467839855685,
+        "pluto": {
+          "bbl": "1006120066.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "66",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "C1-6",
+          "zonedist2": "R6",
+          "splitzone": true,
+          "landuse": "2",
+          "lotarea": "4138",
+          "lotfront": "44.0000000",
+          "lotdepth": "95.0000000",
+          "numfloors": "4.0000000",
+          "unitsres": "23",
+          "bldgarea": "10958",
+          "residfar": "3.44000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354257",
+          "longitude": "-74.0009237",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "nonresidential_primary_zone",
+          "multiple_zones",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001121731746,
+                40.735543261045
+              ],
+              [
+                -74.001044913334,
+                40.735554103767
+              ],
+              [
+                -74.000965042594,
+                40.735293343538
+              ],
+              [
+                -74.001041844092,
+                40.735282504382
+              ],
+              [
+                -74.001121731746,
+                40.735543261045
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120068",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2109.716792512068,
+        "perimeter_ft": 238.3950604244613,
+        "rectangularity": 0.9899073736029942,
+        "compactness": 0.4664869713064191,
+        "pluto": {
+          "bbl": "1006120068.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "68",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2090",
+          "lotfront": "22.0000000",
+          "lotdepth": "95.0000000",
+          "numfloors": "4.0000000",
+          "unitsres": "10",
+          "bldgarea": "4884",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7354092",
+          "longitude": "-74.0010428",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "heritage"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001041844092,
+                40.735282504382
+              ],
+              [
+                -74.001123488725,
+                40.735270958958
+              ],
+              [
+                -74.001203349896,
+                40.735531719781
+              ],
+              [
+                -74.001121731746,
+                40.735543261045
+              ],
+              [
+                -74.001041844092,
+                40.735282504382
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120069",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2242.3197372344357,
+        "perimeter_ft": 241.11556976370923,
+        "rectangularity": 0.9893174524453098,
+        "compactness": 0.4846820018713978,
+        "pluto": {
+          "bbl": "1006120069.00000000",
+          "borough": "MN",
+          "block": "612",
+          "lot": "69",
+          "cd": "102",
+          "bct2020": "1007100",
+          "version": "26v2",
+          "zonedist1": "R6",
+          "zonedist2": "C2-6",
+          "splitzone": true,
+          "landuse": "2",
+          "lotarea": "2090",
+          "lotfront": "22.0000000",
+          "lotdepth": "95.0000000",
+          "numfloors": "4.0000000",
+          "unitsres": "7",
+          "bldgarea": "5280",
+          "residfar": "2.43000000000",
+          "histdist": "Greenwich Village Historic District",
+          "easements": "0",
+          "latitude": "40.7353982",
+          "longitude": "-74.0011222",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "multiple_zones",
+          "heritage",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.001123488725,
+                40.735270958958
+              ],
+              [
+                -74.001525114136,
+                40.735214164888
+              ],
+              [
+                -74.001578270549,
+                40.735439563889
+              ],
+              [
+                -74.001529853551,
+                40.735522714863
+              ],
+              [
+                -74.001525452849,
+                40.735523336773
+              ],
+              [
+                -74.001514497356,
+                40.735487719938
+              ],
+              [
+                -74.001281023641,
+                40.73552073571
+              ],
+              [
+                -74.001203349896,
+                40.735531719781
+              ],
+              [
+                -74.001123488725,
+                40.735270958958
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1006120074",
+        "block_key": "MN_612",
+        "borough": "MN",
+        "block": "612",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 10802.700592843314,
+        "perimeter_ft": 429.59627802099664,
+        "rectangularity": 0.8615026716427266,
+        "compactness": 0.7355652152567368,
+        "pluto": null,
+        "data_flags": [
+          "no_unique_pluto_match"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

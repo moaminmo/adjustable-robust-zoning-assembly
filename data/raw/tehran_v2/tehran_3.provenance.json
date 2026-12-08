@@ -1,0 +1,36 @@
+{
+  "command": [
+    "C:\\Program Files\\Python314\\python.exe",
+    "-m",
+    "overturemaps",
+    "download",
+    "--bbox=51.294453462378534,35.741477982730814,51.305547161200856,35.750521764247026",
+    "-f",
+    "geoparquet",
+    "--type",
+    "building",
+    "--release",
+    "2026-10-21.0",
+    "--connect_timeout",
+    "10",
+    "--request_timeout",
+    "30",
+    "-o",
+    "D:\\chatgpt\\zahra_paper\\data\\raw\\tehran_v2\\tehran_3.parquet"
+  ],
+  "bbox_wgs84": [
+    51.294453462378534,
+    35.741477982730814,
+    51.305547161200856,
+    35.750521764247026
+  ],
+  "release": "2026-10-21.0",
+  "client_version": "1.0.2",
+  "retrieved_utc": "2026-10-22T15:42:49.004282+00:00",
+  "sha256": "5d056cf7534caa354e32843552260c8d71edefc4de3120d23381bc621bbd8e71",
+  "bytes": 141551,
+  "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+  "license": "ODbL",
+  "feature_provenance": "sources column retained in raw Parquet and processed GeoJSON",
+  "file": "tehran_3.parquet"
+}

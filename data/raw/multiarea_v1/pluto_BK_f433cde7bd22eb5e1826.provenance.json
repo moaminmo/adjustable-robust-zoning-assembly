@@ -1,0 +1,12 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Cborough%2Cblock%2Clot%2Ccd%2Cbct2020%2Cversion%2Czonedist1%2Czonedist2%2Czonedist3%2Czonedist4%2Coverlay1%2Coverlay2%2Cspdist1%2Cspdist2%2Cspdist3%2Csplitzone%2Cltdheight%2Clanduse%2Clotarea%2Clotfront%2Clotdepth%2Cnumfloors%2Cunitsres%2Cbldgarea%2Cresidfar%2Ccondono%2Clandmark%2Chistdist%2Cownertype%2Ceasements%2Clatitude%2Clongitude%2Cirrlotcode%2Clottype&%24where=borough%3D%27BK%27+AND+block+in%288797%2C3811%2C5511%2C816%2C7867%2C8113%2C8260%2C3533%2C6495%29&%24order=bbl&%24limit=20000",
+  "file": "pluto_BK_f433cde7bd22eb5e1826.json",
+  "retrieved_utc": "2026-10-22T15:16:09.487249+00:00",
+  "sha256": "fff893d71e8df2d4e76e9782361ff7e371cced02c73c57b4175677e632cdac7b",
+  "bytes": 168209,
+  "headers": {
+    "Content-Type": "application/json;charset=utf-8",
+    "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNDTE1naC1WU0doVG5STC15TjhLYzFXUUpyWDQ---gziqVYCDTayi2r4JNsb0JMU_lwppa8g--gzip--gzip\"",
+    "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+  }
+}

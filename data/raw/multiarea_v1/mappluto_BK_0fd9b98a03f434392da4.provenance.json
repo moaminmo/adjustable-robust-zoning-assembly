@@ -1,0 +1,12 @@
+{
+  "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27BK%27+AND+Block+in%288797%2C3811%2C5511%2C816%2C7867%2C8113%2C8260%2C3533%2C6495%29&outFields=BBL%2CBorough%2CBlock%2CLot%2CVersion%2CCondoNo%2CZoneDist1%2CLotArea&returnGeometry=true&outSR=4326&f=geojson&orderByFields=BBL&resultRecordCount=2000",
+  "file": "mappluto_BK_0fd9b98a03f434392da4.json",
+  "retrieved_utc": "2026-10-22T15:16:52.154141+00:00",
+  "sha256": "0417a743b64175502dbdba90796d2779c549a26df42630935bc482d15d48445b",
+  "bytes": 168547,
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+    "ETag": "sd14210_1279420743"
+  }
+}

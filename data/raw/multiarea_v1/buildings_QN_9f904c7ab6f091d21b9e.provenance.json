@@ -1,0 +1,12 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cbin%2Cbase_bbl%2Cmappluto_bbl%2Cheight_roof%2Cconstruction_year%2Cfeature_code%2Cgeom_source%2Clast_edited_date&%24where=starts_with%28base_bbl%2C%27400793%27%29+OR+starts_with%28mappluto_bbl%2C%27400793%27%29+OR+starts_with%28base_bbl%2C%27403387%27%29+OR+starts_with%28mappluto_bbl%2C%27403387%27%29+OR+starts_with%28base_bbl%2C%27409520%27%29+OR+starts_with%28mappluto_bbl%2C%27409520%27%29+OR+starts_with%28base_bbl%2C%27409452%27%29+OR+starts_with%28mappluto_bbl%2C%27409452%27%29+OR+starts_with%28base_bbl%2C%27412918%27%29+OR+starts_with%28mappluto_bbl%2C%27412918%27%29+OR+starts_with%28base_bbl%2C%27416133%27%29+OR+starts_with%28mappluto_bbl%2C%27416133%27%29+OR+starts_with%28base_bbl%2C%27415625%27%29+OR+starts_with%28mappluto_bbl%2C%27415625%27%29+OR+starts_with%28base_bbl%2C%27405343%27%29+OR+starts_with%28mappluto_bbl%2C%27405343%27%29+OR+starts_with%28base_bbl%2C%27413769%27%29+OR+starts_with%28mappluto_bbl%2C%27413769%27%29&%24order=bin&%24limit=20000",
+  "file": "buildings_QN_9f904c7ab6f091d21b9e.json",
+  "retrieved_utc": "2026-10-22T15:16:59.602207+00:00",
+  "sha256": "2f3bbcc36b8a6322de43adcc00eda497df87e70038a602d73df0a3e71ae0529e",
+  "bytes": 199502,
+  "headers": {
+    "Content-Type": "application/json;charset=utf-8",
+    "ETag": "W/\"aW5kaWEuNjA3MjRfMl8xNjZBS2xlUnJzbFVMeE01d09pZmJhRktBYlpoMkk---gzipPonYV0SjmGZtJc_Jqp8zDWdO7yQ--gzip--gzip\"",
+    "Last-Modified": "Mon, 19 Oct 2026 18:36:49 GMT"
+  }
+}

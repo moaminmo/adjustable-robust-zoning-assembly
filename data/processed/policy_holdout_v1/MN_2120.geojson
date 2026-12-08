@@ -1,0 +1,4712 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.942282246135,
+                40.836643351693
+              ],
+              [
+                -73.942460287219,
+                40.836399460115
+              ],
+              [
+                -73.942781789802,
+                40.836535098669
+              ],
+              [
+                -73.942603749533,
+                40.836778990034
+              ],
+              [
+                -73.942282246135,
+                40.836643351693
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200001",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "1",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "3860 BROADWAY",
+          "zonedist1": "R8",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "D7",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "PROGRESSIVE ASSOCIATES",
+          "lotarea": "9975",
+          "bldgarea": "45036",
+          "comarea": "6690",
+          "resarea": "38346",
+          "officearea": "0",
+          "retailarea": "6690",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "6.0000000",
+          "unitsres": "28",
+          "unitstotal": "36",
+          "lotfront": "99.9200000",
+          "lotdepth": "99.8300000",
+          "bldgfront": "98.0000000",
+          "bldgdepth": "88.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "290700.00000",
+          "assesstot": "1225350.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "4.51000000000",
+          "residfar": "6.02000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "7.20000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200001.00000000",
+          "tract2010": "245",
+          "xcoord": "1000152",
+          "ycoord": "244071",
+          "latitude": "40.8365795",
+          "longitude": "-73.9425325",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.942420848844,
+                40.837029536964
+              ],
+              [
+                -73.942099344607,
+                40.836893898118
+              ],
+              [
+                -73.942282246135,
+                40.836643351693
+              ],
+              [
+                -73.942603749533,
+                40.836778990034
+              ],
+              [
+                -73.942420848844,
+                40.837029536964
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200008",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "8",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "3868 BROADWAY",
+          "zonedist1": "R8",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "D7",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "3868 BROADWAY ASSOCIATES, L.L.C.",
+          "lotarea": "9992",
+          "bldgarea": "45023",
+          "comarea": "6690",
+          "resarea": "38333",
+          "officearea": "0",
+          "retailarea": "6690",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "6.0000000",
+          "unitsres": "39",
+          "unitstotal": "45",
+          "lotfront": "99.9200000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "98.0000000",
+          "bldgdepth": "88.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "129150.00000",
+          "assesstot": "2193300.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "1985",
+          "yearalter2": "0",
+          "builtfar": "4.51000000000",
+          "residfar": "6.02000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "7.20000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200008.00000000",
+          "tract2010": "245",
+          "xcoord": "1000202",
+          "ycoord": "244161",
+          "latitude": "40.8368264",
+          "longitude": "-73.9423516",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.94203451622,
+                40.836866546675
+              ],
+              [
+                -73.942217416991,
+                40.836616001053
+              ],
+              [
+                -73.942282246135,
+                40.836643351693
+              ],
+              [
+                -73.942099344607,
+                40.836893898118
+              ],
+              [
+                -73.94203451622,
+                40.836866546675
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200010",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "10",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "562 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "LEAF A. JIANG CO-TRUSTEES",
+          "lotarea": "1898",
+          "bldgarea": "3525",
+          "comarea": "0",
+          "resarea": "2850",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "19.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "54.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "33180.00000",
+          "assesstot": "86700.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.86000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200010.00000000",
+          "tract2010": "245",
+          "xcoord": "1000255",
+          "ycoord": "244131",
+          "latitude": "40.8367440",
+          "longitude": "-73.9421601",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.942156538683,
+                40.836590316225
+              ],
+              [
+                -73.942217416991,
+                40.836616001053
+              ],
+              [
+                -73.94203451622,
+                40.836866546675
+              ],
+              [
+                -73.941973636828,
+                40.836840862453
+              ],
+              [
+                -73.942156538683,
+                40.836590316225
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200011",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "11",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "560 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C3",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "JOHNSON, KARL",
+          "lotarea": "1799",
+          "bldgarea": "3057",
+          "comarea": "0",
+          "resarea": "3057",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "unitstotal": "4",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "64.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "127800.00000",
+          "assesstot": "268200.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "2013",
+          "yearalter2": "0",
+          "builtfar": "1.70000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200011.00000000",
+          "tract2010": "245",
+          "xcoord": "1000273",
+          "ycoord": "244122",
+          "latitude": "40.8367192",
+          "longitude": "-73.9420951",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.94204676678,
+                40.836544004519
+              ],
+              [
+                -73.942099929333,
+                40.836566433686
+              ],
+              [
+                -73.941917027331,
+                40.836816979124
+              ],
+              [
+                -73.94186386464,
+                40.836794549873
+              ],
+              [
+                -73.94204676678,
+                40.836544004519
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200012",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "12",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "556 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "B2",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "556 NY HOLDING LLC",
+          "lotarea": "1799",
+          "bldgarea": "3225",
+          "comarea": "0",
+          "resarea": "2625",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "52.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "31260.00000",
+          "assesstot": "102360.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.79000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200012.00000000",
+          "tract2010": "245",
+          "xcoord": "1000304",
+          "ycoord": "244104",
+          "latitude": "40.8366698",
+          "longitude": "-73.9419831",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.94186386464,
+                40.836794549873
+              ],
+              [
+                -73.941807306086,
+                40.836770688297
+              ],
+              [
+                -73.941990207449,
+                40.836520142329
+              ],
+              [
+                -73.94204676678,
+                40.836544004519
+              ],
+              [
+                -73.94186386464,
+                40.836794549873
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200013",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "13",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "554 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "PANDALAI, RINA",
+          "lotarea": "1799",
+          "bldgarea": "3420",
+          "comarea": "0",
+          "resarea": "2565",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "54.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "31260.00000",
+          "assesstot": "105060.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "2014",
+          "yearalter2": "0",
+          "builtfar": "1.90000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200013.00000000",
+          "tract2010": "245",
+          "xcoord": "1000319",
+          "ycoord": "244096",
+          "latitude": "40.8366478",
+          "longitude": "-73.9419289",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941690167113,
+                40.836721267543
+              ],
+              [
+                -73.941873069705,
+                40.836470723164
+              ],
+              [
+                -73.941928899282,
+                40.836494276584
+              ],
+              [
+                -73.941930657337,
+                40.836495018058
+              ],
+              [
+                -73.941747754894,
+                40.836745563932
+              ],
+              [
+                -73.941690167113,
+                40.836721267543
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200014",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "14",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "550 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "N9",
+          "landuse": "8",
+          "easements": "0",
+          "ownertype": "X",
+          "ownername": "BIRCH FAMILY SERVICES INC.",
+          "lotarea": "1799",
+          "bldgarea": "2913",
+          "comarea": "2913",
+          "resarea": "0",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "2913",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "0",
+          "unitstotal": "1",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "52.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "42300.00000",
+          "assesstot": "169200.00000",
+          "exempttot": "169200.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.62000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200014.00000000",
+          "tract2010": "245",
+          "xcoord": "1000352",
+          "ycoord": "244078",
+          "latitude": "40.8365983",
+          "longitude": "-73.9418097",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941633789021,
+                40.836697481859
+              ],
+              [
+                -73.941816691762,
+                40.836446936163
+              ],
+              [
+                -73.941866379667,
+                40.836467899371
+              ],
+              [
+                -73.941873069705,
+                40.836470723164
+              ],
+              [
+                -73.941690167113,
+                40.836721267543
+              ],
+              [
+                -73.941633789021,
+                40.836697481859
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200015",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "15",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "548 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "ADAGO, JOSEPH",
+          "lotarea": "1799",
+          "bldgarea": "4944",
+          "comarea": "0",
+          "resarea": "3744",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "52.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "25920.00000",
+          "assesstot": "136680.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "2008",
+          "yearalter2": "0",
+          "builtfar": "2.75000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200015.00000000",
+          "tract2010": "245",
+          "xcoord": "1000367",
+          "ycoord": "244069",
+          "latitude": "40.8365736",
+          "longitude": "-73.9417555",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941763787419,
+                40.836424616608
+              ],
+              [
+                -73.941580884541,
+                40.836675161518
+              ],
+              [
+                -73.941519176874,
+                40.836649126718
+              ],
+              [
+                -73.941702078988,
+                40.836398581904
+              ],
+              [
+                -73.941755789717,
+                40.836421241976
+              ],
+              [
+                -73.941763787419,
+                40.836424616608
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200016",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "16",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "544 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C5",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "AHMED ABUELGASIM M",
+          "lotarea": "1799",
+          "bldgarea": "2913",
+          "comarea": "0",
+          "resarea": "2913",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "7",
+          "unitstotal": "7",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "52.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "67950.00000",
+          "assesstot": "256050.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "1987",
+          "yearalter2": "0",
+          "builtfar": "1.62000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200016.00000000",
+          "tract2010": "245",
+          "xcoord": "1000398",
+          "ycoord": "244052",
+          "latitude": "40.8365269",
+          "longitude": "-73.9416435",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941460275112,
+                40.836624276565
+              ],
+              [
+                -73.941643178305,
+                40.836373731142
+              ],
+              [
+                -73.941695606292,
+                40.83639585096
+              ],
+              [
+                -73.941702078988,
+                40.836398581904
+              ],
+              [
+                -73.941519176874,
+                40.836649126718
+              ],
+              [
+                -73.941460275112,
+                40.836624276565
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200017",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "17",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "542 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "AHMED ABUELGASIM M",
+          "lotarea": "1898",
+          "bldgarea": "3300",
+          "comarea": "0",
+          "resarea": "2700",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "19.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "52.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "33180.00000",
+          "assesstot": "76920.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "1989",
+          "yearalter2": "0",
+          "builtfar": "1.74000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200017.00000000",
+          "tract2010": "245",
+          "xcoord": "1000415",
+          "ycoord": "244043",
+          "latitude": "40.8365021",
+          "longitude": "-73.9415821",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941146435844,
+                40.836491866898
+              ],
+              [
+                -73.941329339856,
+                40.836241321264
+              ],
+              [
+                -73.941409354401,
+                40.836275080524
+              ],
+              [
+                -73.941470800885,
+                40.836301004937
+              ],
+              [
+                -73.94152658671,
+                40.836324540963
+              ],
+              [
+                -73.941583335292,
+                40.836348483579
+              ],
+              [
+                -73.941640200442,
+                40.836372474709
+              ],
+              [
+                -73.941643178305,
+                40.836373731142
+              ],
+              [
+                -73.941460275112,
+                40.836624276565
+              ],
+              [
+                -73.941146435844,
+                40.836491866898
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200018",
+        "pluto": null,
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941021615543,
+                40.836439203749
+              ],
+              [
+                -73.941204518952,
+                40.836188660418
+              ],
+              [
+                -73.941249534395,
+                40.836207651994
+              ],
+              [
+                -73.941329339856,
+                40.836241321264
+              ],
+              [
+                -73.941146435844,
+                40.836491866898
+              ],
+              [
+                -73.941021615543,
+                40.836439203749
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200023",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "23",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "524 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C1",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "RITZ PARTNERS LLC",
+          "lotarea": "3997",
+          "bldgarea": "14085",
+          "comarea": "0",
+          "resarea": "14085",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "5.0000000",
+          "unitsres": "20",
+          "unitstotal": "20",
+          "lotfront": "40.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "40.0000000",
+          "bldgdepth": "86.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "63000.00000",
+          "assesstot": "359550.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "1978",
+          "yearalter2": "0",
+          "builtfar": "3.52000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200023.00000000",
+          "tract2010": "245",
+          "xcoord": "1000527",
+          "ycoord": "243981",
+          "latitude": "40.8363318",
+          "longitude": "-73.9411775",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.940890262664,
+                40.836383785555
+              ],
+              [
+                -73.941073167342,
+                40.836133241025
+              ],
+              [
+                -73.941092479811,
+                40.836141436016
+              ],
+              [
+                -73.941204518952,
+                40.836188660418
+              ],
+              [
+                -73.941021615543,
+                40.836439203749
+              ],
+              [
+                -73.940890262664,
+                40.836383785555
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200024",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "24",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "520 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C1",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "RITZ PARTNERS LLC",
+          "lotarea": "3997",
+          "bldgarea": "14085",
+          "comarea": "0",
+          "resarea": "14085",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "5.0000000",
+          "unitsres": "15",
+          "unitstotal": "15",
+          "lotfront": "40.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "40.0000000",
+          "bldgdepth": "86.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "22950.00000",
+          "assesstot": "369900.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1905",
+          "yearalter1": "1978",
+          "yearalter2": "0",
+          "builtfar": "3.52000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200024.00000000",
+          "tract2010": "245",
+          "xcoord": "1000563",
+          "ycoord": "243961",
+          "latitude": "40.8362768",
+          "longitude": "-73.9410474",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.94077636739,
+                40.836335732178
+              ],
+              [
+                -73.940959272365,
+                40.836085187827
+              ],
+              [
+                -73.941073167342,
+                40.836133241025
+              ],
+              [
+                -73.940890262664,
+                40.836383785555
+              ],
+              [
+                -73.94077636739,
+                40.836335732178
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200026",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "26",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "516 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "D3",
+          "landuse": "3",
+          "easements": "0",
+          "ownername": "518 CO., LLC",
+          "lotarea": "3997",
+          "bldgarea": "17606",
+          "comarea": "0",
+          "resarea": "17606",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "6.0000000",
+          "unitsres": "20",
+          "unitstotal": "20",
+          "lotfront": "40.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "38.2500000",
+          "bldgdepth": "65.5000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "316800.00000",
+          "assesstot": "1093050.00000",
+          "exempttot": "880173.00000",
+          "yearbuilt": "2015",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "4.40000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200026.00000000",
+          "tract2010": "245",
+          "xcoord": "1000597",
+          "ycoord": "243942",
+          "latitude": "40.8362246",
+          "longitude": "-73.9409246",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.940514792768,
+                40.836225369947
+              ],
+              [
+                -73.940697697499,
+                40.835974826708
+              ],
+              [
+                -73.940774787211,
+                40.836007351059
+              ],
+              [
+                -73.940936784145,
+                40.836075699723
+              ],
+              [
+                -73.940959272365,
+                40.836085187827
+              ],
+              [
+                -73.94077636739,
+                40.836335732178
+              ],
+              [
+                -73.940514792768,
+                40.836225369947
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200028",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "28",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "512 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C6",
+          "landuse": "2",
+          "easements": "0",
+          "ownertype": "X",
+          "ownername": "CASA LIBRE HOUSING DEVELOPMENT FUND CORP ORATION",
+          "lotarea": "7994",
+          "bldgarea": "28170",
+          "comarea": "0",
+          "resarea": "28170",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "5.0000000",
+          "unitsres": "30",
+          "unitstotal": "30",
+          "lotfront": "80.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "40.0000000",
+          "bldgdepth": "86.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "144000.00000",
+          "assesstot": "1019250.00000",
+          "exempttot": "1019250.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "3.52000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200028.00000000",
+          "tract2010": "245",
+          "xcoord": "1000649",
+          "ycoord": "243913",
+          "latitude": "40.8361449",
+          "longitude": "-73.9407368",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.940432452881,
+                40.836190630078
+              ],
+              [
+                -73.940615358753,
+                40.835940086266
+              ],
+              [
+                -73.940697697499,
+                40.835974826708
+              ],
+              [
+                -73.940514792768,
+                40.836225369947
+              ],
+              [
+                -73.940432452881,
+                40.836190630078
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200031",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "31",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "506 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "C4",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "506 WEST 162 LLC",
+          "lotarea": "2498",
+          "bldgarea": "9118",
+          "comarea": "0",
+          "resarea": "9118",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "5.0000000",
+          "unitsres": "16",
+          "unitstotal": "16",
+          "lotfront": "25.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "25.0000000",
+          "bldgdepth": "68.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "16650.00000",
+          "assesstot": "220500.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "1987",
+          "yearalter2": "0",
+          "builtfar": "3.65000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200031.00000000",
+          "tract2010": "245",
+          "xcoord": "1000696",
+          "ycoord": "243887",
+          "latitude": "40.8360734",
+          "longitude": "-73.9405670",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.940228104106,
+                40.835618764939
+              ],
+              [
+                -73.940546981217,
+                40.83575330523
+              ],
+              [
+                -73.940458836302,
+                40.835874046762
+              ],
+              [
+                -73.940615358753,
+                40.835940086266
+              ],
+              [
+                -73.940432452881,
+                40.836190630078
+              ],
+              [
+                -73.940125551774,
+                40.836061142105
+              ],
+              [
+                -73.940083492435,
+                40.835868690048
+              ],
+              [
+                -73.940077967156,
+                40.83584340737
+              ],
+              [
+                -73.940074772866,
+                40.835828795587
+              ],
+              [
+                -73.94008472296,
+                40.835815167311
+              ],
+              [
+                -73.940228104106,
+                40.835618764939
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200033",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "33",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "2042 AMSTERDAM AVENUE",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "K2",
+          "landuse": "5",
+          "easements": "1",
+          "ownername": "2042 AMSTERDAM LLC",
+          "lotarea": "18225",
+          "bldgarea": "27439",
+          "comarea": "27439",
+          "resarea": "0",
+          "officearea": "0",
+          "retailarea": "27439",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "0",
+          "unitstotal": "3",
+          "lotfront": "167.9200000",
+          "lotdepth": "97.4200000",
+          "bldgfront": "167.9200000",
+          "bldgdepth": "84.4200000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "293850.00000",
+          "assesstot": "1674450.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.51000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200033.00000000",
+          "tract2010": "245",
+          "xcoord": "1000763",
+          "ycoord": "243823",
+          "latitude": "40.8358977",
+          "longitude": "-73.9403250",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.940589042162,
+                40.835695690234
+              ],
+              [
+                -73.940546981217,
+                40.83575330523
+              ],
+              [
+                -73.940228104106,
+                40.835618764939
+              ],
+              [
+                -73.940270165242,
+                40.835561150059
+              ],
+              [
+                -73.940589042162,
+                40.835695690234
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200040",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "40",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "2040 AMSTERDAM AVENUE",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "C7",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "2040 AMSTERDAM AVENUE REALTY CORP.",
+          "lotarea": "2500",
+          "bldgarea": "9760",
+          "comarea": "1594",
+          "resarea": "8166",
+          "officearea": "0",
+          "retailarea": "1594",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "5.0000000",
+          "unitsres": "8",
+          "unitstotal": "9",
+          "lotfront": "25.0000000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "25.0000000",
+          "bldgdepth": "90.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "315900.00000",
+          "assesstot": "546300.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1925",
+          "yearalter1": "1987",
+          "yearalter2": "0",
+          "builtfar": "3.90000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200040.00000000",
+          "tract2010": "245",
+          "xcoord": "1000740",
+          "ycoord": "243732",
+          "latitude": "40.8356479",
+          "longitude": "-73.9404084",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.940589042162,
+                40.835695690234
+              ],
+              [
+                -73.940270165242,
+                40.835561150059
+              ],
+              [
+                -73.940318006234,
+                40.835495618626
+              ],
+              [
+                -73.940636882012,
+                40.83563015867
+              ],
+              [
+                -73.940589042162,
+                40.835695690234
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200041",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "41",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "2038 AMSTERDAM AVENUE",
+          "zonedist1": "R7-2",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "K4",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "2308 ASSOCIATES LLC",
+          "lotarea": "2492",
+          "bldgarea": "4560",
+          "comarea": "3600",
+          "resarea": "960",
+          "officearea": "1728",
+          "retailarea": "1872",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "4",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "unitstotal": "7",
+          "lotfront": "24.9200000",
+          "lotdepth": "100.0000000",
+          "bldgfront": "24.0000000",
+          "bldgdepth": "35.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "0",
+          "assessland": "44550.00000",
+          "assesstot": "265950.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.83000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200041.00000000",
+          "tract2010": "245",
+          "xcoord": "1000727",
+          "ycoord": "243709",
+          "latitude": "40.8355848",
+          "longitude": "-73.9404554",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.940615358753,
+                40.835940086266
+              ],
+              [
+                -73.940458836302,
+                40.835874046762
+              ],
+              [
+                -73.940546981217,
+                40.83575330523
+              ],
+              [
+                -73.940589042162,
+                40.835695690234
+              ],
+              [
+                -73.940636882012,
+                40.83563015867
+              ],
+              [
+                -73.94079340499,
+                40.835696197936
+              ],
+              [
+                -73.940615358753,
+                40.835940086266
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200042",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "42",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "505 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C1",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "505 W 161ST STREET OWNER LLC",
+          "lotarea": "4996",
+          "bldgarea": "21732",
+          "comarea": "0",
+          "resarea": "21732",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "6.0000000",
+          "unitsres": "30",
+          "unitstotal": "30",
+          "lotfront": "50.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "50.0000000",
+          "bldgdepth": "88.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "50400.00000",
+          "assesstot": "774900.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1922",
+          "yearalter1": "1988",
+          "yearalter2": "0",
+          "builtfar": "4.35000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200042.00000000",
+          "tract2010": "245",
+          "xcoord": "1000680",
+          "ycoord": "243778",
+          "latitude": "40.8357743",
+          "longitude": "-73.9406251",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.940697697499,
+                40.835974826708
+              ],
+              [
+                -73.940615358753,
+                40.835940086266
+              ],
+              [
+                -73.94079340499,
+                40.835696197936
+              ],
+              [
+                -73.940952832119,
+                40.835763462485
+              ],
+              [
+                -73.940774787211,
+                40.836007351059
+              ],
+              [
+                -73.940697697499,
+                40.835974826708
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200044",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "44",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "509 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C1",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "VISAGE REALTY INC",
+          "lotarea": "4955",
+          "bldgarea": "17495",
+          "comarea": "0",
+          "resarea": "17495",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "5.0000000",
+          "unitsres": "25",
+          "unitstotal": "25",
+          "lotfront": "50.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "50.0000000",
+          "bldgdepth": "86.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "77850.00000",
+          "assesstot": "760950.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "1989",
+          "yearalter2": "0",
+          "builtfar": "3.53000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200044.00000000",
+          "tract2010": "245",
+          "xcoord": "1000636",
+          "ycoord": "243803",
+          "latitude": "40.8358430",
+          "longitude": "-73.9407840",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.940936784145,
+                40.836075699723
+              ],
+              [
+                -73.940774787211,
+                40.836007351059
+              ],
+              [
+                -73.940952832119,
+                40.835763462485
+              ],
+              [
+                -73.941114828642,
+                40.835831810902
+              ],
+              [
+                -73.940936784145,
+                40.836075699723
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200046",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "46",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "511 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "Y1",
+          "landuse": "8",
+          "easements": "0",
+          "ownertype": "C",
+          "ownername": "FIRE DEPARTMENT OF NEW YORK",
+          "lotarea": "5046",
+          "bldgarea": "13486",
+          "comarea": "13486",
+          "resarea": "0",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "13486",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "0",
+          "unitstotal": "2",
+          "lotfront": "50.5000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "25.0000000",
+          "bldgdepth": "100.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "138600.00000",
+          "assesstot": "614250.00000",
+          "exempttot": "614250.00000",
+          "yearbuilt": "1907",
+          "yearalter1": "1992",
+          "yearalter2": "0",
+          "landmark": "INDIVIDUAL LANDMARK",
+          "builtfar": "2.67000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200046.00000000",
+          "tract2010": "245",
+          "xcoord": "1000591",
+          "ycoord": "243827",
+          "latitude": "40.8359090",
+          "longitude": "-73.9409466",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "dcpedited": "t",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941270550774,
+                40.835897511135
+              ],
+              [
+                -73.941092479811,
+                40.836141436016
+              ],
+              [
+                -73.941073167342,
+                40.836133241025
+              ],
+              [
+                -73.940959272365,
+                40.836085187827
+              ],
+              [
+                -73.940936784145,
+                40.836075699723
+              ],
+              [
+                -73.941114828642,
+                40.835831810902
+              ],
+              [
+                -73.941270550774,
+                40.835897511135
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200048",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "48",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "517 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "D1",
+          "landuse": "3",
+          "easements": "0",
+          "ownername": "517 W 161 REALTY LLC",
+          "lotarea": "4996",
+          "bldgarea": "21426",
+          "comarea": "0",
+          "resarea": "21426",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "6.0000000",
+          "unitsres": "41",
+          "unitstotal": "41",
+          "lotfront": "50.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "50.0000000",
+          "bldgdepth": "84.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "92250.00000",
+          "assesstot": "1244250.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1926",
+          "yearalter1": "1987",
+          "yearalter2": "0",
+          "builtfar": "4.29000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200048.00000000",
+          "tract2010": "245",
+          "xcoord": "1000547",
+          "ycoord": "243852",
+          "latitude": "40.8359777",
+          "longitude": "-73.9411055",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941204518952,
+                40.836188660418
+              ],
+              [
+                -73.941092479811,
+                40.836141436016
+              ],
+              [
+                -73.941270550774,
+                40.835897511135
+              ],
+              [
+                -73.941427578099,
+                40.835963761992
+              ],
+              [
+                -73.941249534395,
+                40.836207651994
+              ],
+              [
+                -73.941204518952,
+                40.836188660418
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200050",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "50",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "519 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "G1",
+          "landuse": "10",
+          "easements": "0",
+          "ownername": "HAMP PARK LLC",
+          "lotarea": "4996",
+          "bldgarea": "19984",
+          "comarea": "19984",
+          "resarea": "0",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "19984",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "0",
+          "unitstotal": "2",
+          "lotfront": "50.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "50.0000000",
+          "bldgdepth": "96.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "90000.00000",
+          "assesstot": "730800.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1917",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "4.00000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200050.00000000",
+          "tract2010": "245",
+          "xcoord": "1000504",
+          "ycoord": "243876",
+          "latitude": "40.8360436",
+          "longitude": "-73.9412609",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941329339856,
+                40.836241321264
+              ],
+              [
+                -73.941249534395,
+                40.836207651994
+              ],
+              [
+                -73.941427578099,
+                40.835963761992
+              ],
+              [
+                -73.941587397699,
+                40.836031190981
+              ],
+              [
+                -73.941409354401,
+                40.836275080524
+              ],
+              [
+                -73.941329339856,
+                40.836241321264
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200052",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "52",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "521 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C1",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "FLAMURE REALTY CORP",
+          "lotarea": "4996",
+          "bldgarea": "21468",
+          "comarea": "0",
+          "resarea": "21468",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "6.0000000",
+          "unitsres": "30",
+          "unitstotal": "30",
+          "lotfront": "50.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "50.0000000",
+          "bldgdepth": "85.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "78750.00000",
+          "assesstot": "465750.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1925",
+          "yearalter1": "1987",
+          "yearalter2": "0",
+          "builtfar": "4.30000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200052.00000000",
+          "tract2010": "245",
+          "xcoord": "1000460",
+          "ycoord": "243900",
+          "latitude": "40.8361096",
+          "longitude": "-73.9414198",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941470800885,
+                40.836301004937
+              ],
+              [
+                -73.941409354401,
+                40.836275080524
+              ],
+              [
+                -73.941587397699,
+                40.836031190981
+              ],
+              [
+                -73.941648844952,
+                40.836057115301
+              ],
+              [
+                -73.941470800885,
+                40.836301004937
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200055",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "55",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "551 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C4",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "SKYGATE 010 LLC",
+          "lotarea": "1890",
+          "bldgarea": "4376",
+          "comarea": "0",
+          "resarea": "4376",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "8",
+          "unitstotal": "8",
+          "lotfront": "18.9200000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.9200000",
+          "bldgdepth": "66.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "110700.00000",
+          "assesstot": "385650.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "2016",
+          "yearalter2": "0",
+          "builtfar": "2.32000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200055.00000000",
+          "tract2010": "245",
+          "xcoord": "1000430",
+          "ycoord": "243917",
+          "latitude": "40.8361563",
+          "longitude": "-73.9415282",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.94152658671,
+                40.836324540963
+              ],
+              [
+                -73.941470800885,
+                40.836301004937
+              ],
+              [
+                -73.941648844952,
+                40.836057115301
+              ],
+              [
+                -73.941704630636,
+                40.836080651242
+              ],
+              [
+                -73.94152658671,
+                40.836324540963
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200056",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "56",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "553 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C2",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "553-555 WEST 161ST STREET, LLC",
+          "lotarea": "1799",
+          "bldgarea": "4352",
+          "comarea": "0",
+          "resarea": "4352",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "6",
+          "unitstotal": "6",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "50.0000000",
+          "ext": "E",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "101700.00000",
+          "assesstot": "254250.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1897",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "2.42000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200056.00000000",
+          "tract2010": "245",
+          "xcoord": "1000413",
+          "ycoord": "243926",
+          "latitude": "40.8361810",
+          "longitude": "-73.9415896",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941583335292,
+                40.836348483579
+              ],
+              [
+                -73.94152658671,
+                40.836324540963
+              ],
+              [
+                -73.941704630636,
+                40.836080651242
+              ],
+              [
+                -73.941761379075,
+                40.836104593771
+              ],
+              [
+                -73.941583335292,
+                40.836348483579
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200057",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "57",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "555 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C5",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "553-555 WEST 161ST STREET, LLC",
+          "lotarea": "1799",
+          "bldgarea": "4208",
+          "comarea": "0",
+          "resarea": "4208",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "4",
+          "unitstotal": "4",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "50.0000000",
+          "ext": "E",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "140400.00000",
+          "assesstot": "245700.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1897",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "2.34000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200057.00000000",
+          "tract2010": "245",
+          "xcoord": "1000398",
+          "ycoord": "243935",
+          "latitude": "40.8362057",
+          "longitude": "-73.9416438",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941640200442,
+                40.836372474709
+              ],
+              [
+                -73.941583335292,
+                40.836348483579
+              ],
+              [
+                -73.941761379075,
+                40.836104593771
+              ],
+              [
+                -73.941818243154,
+                40.836128584814
+              ],
+              [
+                -73.941640200442,
+                40.836372474709
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200058",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "58",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "557 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "V1",
+          "landuse": "11",
+          "easements": "0",
+          "ownername": "557 WEST 161ST STREET LLC",
+          "lotarea": "1799",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "224550.00000",
+          "assesstot": "224550.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200058.00000000",
+          "tract2010": "245",
+          "xcoord": "1000382",
+          "ycoord": "243943",
+          "latitude": "40.8362277",
+          "longitude": "-73.9417016",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941640200442,
+                40.836372474709
+              ],
+              [
+                -73.941818243154,
+                40.836128584814
+              ],
+              [
+                -73.94187364979,
+                40.836151960278
+              ],
+              [
+                -73.941695606292,
+                40.83639585096
+              ],
+              [
+                -73.941643178305,
+                40.836373731142
+              ],
+              [
+                -73.941640200442,
+                40.836372474709
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200059",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "59",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "559 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C5",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "W 173 GROUP LLC",
+          "lotarea": "1800",
+          "bldgarea": "4188",
+          "comarea": "0",
+          "resarea": "4188",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "7",
+          "unitstotal": "7",
+          "lotfront": "17.9200000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "64.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "162000.00000",
+          "assesstot": "245250.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "2.33000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200059.00000000",
+          "tract2010": "245",
+          "xcoord": "1000367",
+          "ycoord": "243952",
+          "latitude": "40.8362525",
+          "longitude": "-73.9417558",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941695606292,
+                40.83639585096
+              ],
+              [
+                -73.94187364979,
+                40.836151960278
+              ],
+              [
+                -73.941933832137,
+                40.836177351904
+              ],
+              [
+                -73.941755789717,
+                40.836421241976
+              ],
+              [
+                -73.941702078988,
+                40.836398581904
+              ],
+              [
+                -73.941695606292,
+                40.83639585096
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200060",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "60",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "561 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C1",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "THE JEANETTE BESOSA AND RAFAEL RODRIGUEZ",
+          "lotarea": "1890",
+          "bldgarea": "4435",
+          "comarea": "0",
+          "resarea": "4435",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "7",
+          "unitstotal": "7",
+          "lotfront": "18.9200000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "64.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "103500.00000",
+          "assesstot": "259650.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "2.35000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200060.00000000",
+          "tract2010": "245",
+          "xcoord": "1000351",
+          "ycoord": "243961",
+          "latitude": "40.8362772",
+          "longitude": "-73.9418136",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941763787419,
+                40.836424616608
+              ],
+              [
+                -73.941755789717,
+                40.836421241976
+              ],
+              [
+                -73.941933832137,
+                40.836177351904
+              ],
+              [
+                -73.941990172904,
+                40.836201121265
+              ],
+              [
+                -73.941812129702,
+                40.836445011422
+              ],
+              [
+                -73.941763787419,
+                40.836424616608
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200061",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "61",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "563 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "POLANCO, RAFAELINA R",
+          "lotarea": "1799",
+          "bldgarea": "4208",
+          "comarea": "0",
+          "resarea": "3356",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "50.0000000",
+          "ext": "E",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "33720.00000",
+          "assesstot": "106800.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1900",
+          "yearalter1": "2004",
+          "yearalter2": "0",
+          "builtfar": "2.34000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200061.00000000",
+          "tract2010": "245",
+          "xcoord": "1000334",
+          "ycoord": "243970",
+          "latitude": "40.8363019",
+          "longitude": "-73.9418750",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941816691762,
+                40.836446936163
+              ],
+              [
+                -73.941812129702,
+                40.836445011422
+              ],
+              [
+                -73.941990172904,
+                40.836201121265
+              ],
+              [
+                -73.942044421806,
+                40.836224009131
+              ],
+              [
+                -73.941866379667,
+                40.836467899371
+              ],
+              [
+                -73.941816691762,
+                40.836446936163
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200062",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "62",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "565 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "V1",
+          "landuse": "11",
+          "easements": "0",
+          "ownername": "SJM HOLDINGS 565 LLC",
+          "lotarea": "1890",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "18.9200000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "134550.00000",
+          "assesstot": "134550.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200062.00000000",
+          "tract2010": "245",
+          "xcoord": "1000319",
+          "ycoord": "243978",
+          "latitude": "40.8363239",
+          "longitude": "-73.9419292",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941873069705,
+                40.836470723164
+              ],
+              [
+                -73.941866379667,
+                40.836467899371
+              ],
+              [
+                -73.942044421806,
+                40.836224009131
+              ],
+              [
+                -73.942106941262,
+                40.836250386248
+              ],
+              [
+                -73.941928899282,
+                40.836494276584
+              ],
+              [
+                -73.941873069705,
+                40.836470723164
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200063",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "63",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "567 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C5",
+          "landuse": "2",
+          "easements": "0",
+          "ownertype": "X",
+          "ownername": "NEW YORK EQUITY FUND 2004 LLC",
+          "lotarea": "1799",
+          "bldgarea": "4208",
+          "comarea": "0",
+          "resarea": "4208",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "8",
+          "unitstotal": "8",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "64.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "98550.00000",
+          "assesstot": "245700.00000",
+          "exempttot": "245700.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "2004",
+          "yearalter2": "0",
+          "builtfar": "2.34000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200063.00000000",
+          "tract2010": "245",
+          "xcoord": "1000303",
+          "ycoord": "243987",
+          "latitude": "40.8363486",
+          "longitude": "-73.9419870",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.942168250199,
+                40.8362762519
+              ],
+              [
+                -73.941990207449,
+                40.836520142329
+              ],
+              [
+                -73.941930657337,
+                40.836495018058
+              ],
+              [
+                -73.941928899282,
+                40.836494276584
+              ],
+              [
+                -73.942106941262,
+                40.836250386248
+              ],
+              [
+                -73.942168250199,
+                40.8362762519
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200064",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "64",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "569 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C1",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "CHECA-ROSEN, MARIA",
+          "lotarea": "1890",
+          "bldgarea": "4224",
+          "comarea": "0",
+          "resarea": "4224",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "7",
+          "unitstotal": "7",
+          "lotfront": "18.9200000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "19.0000000",
+          "bldgdepth": "64.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "247500.00000",
+          "assesstot": "372600.00000",
+          "exempttot": "2230.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "2.23000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200064.00000000",
+          "tract2010": "245",
+          "xcoord": "1000286",
+          "ycoord": "243997",
+          "latitude": "40.8363761",
+          "longitude": "-73.9420484",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.94204676678,
+                40.836544004519
+              ],
+              [
+                -73.941990207449,
+                40.836520142329
+              ],
+              [
+                -73.942168250199,
+                40.8362762519
+              ],
+              [
+                -73.942224808462,
+                40.836300113301
+              ],
+              [
+                -73.94204676678,
+                40.836544004519
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200065",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "65",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "571 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C1",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "HARLEM COMMUNITY PRES",
+          "lotarea": "1799",
+          "bldgarea": "4208",
+          "comarea": "0",
+          "resarea": "4208",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "7",
+          "unitstotal": "7",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "62.0000000",
+          "ext": "E",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "98550.00000",
+          "assesstot": "330300.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1900",
+          "yearalter1": "2002",
+          "yearalter2": "0",
+          "builtfar": "2.34000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200065.00000000",
+          "tract2010": "245",
+          "xcoord": "1000270",
+          "ycoord": "244006",
+          "latitude": "40.8364008",
+          "longitude": "-73.9421062",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.94204676678,
+                40.836544004519
+              ],
+              [
+                -73.942224808462,
+                40.836300113301
+              ],
+              [
+                -73.94227797088,
+                40.836322542387
+              ],
+              [
+                -73.942334580086,
+                40.836346425542
+              ],
+              [
+                -73.942156538683,
+                40.836590316225
+              ],
+              [
+                -73.942099929333,
+                40.836566433686
+              ],
+              [
+                -73.94204676678,
+                40.836544004519
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200066",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "66",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "573 WEST 161 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "D7",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "ROHAN 573 W 161 ST LLC",
+          "lotarea": "4297",
+          "bldgarea": "17066",
+          "comarea": "3066",
+          "resarea": "14000",
+          "officearea": "3066",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "6.0000000",
+          "unitsres": "16",
+          "unitstotal": "17",
+          "lotfront": "36.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "36.0000000",
+          "bldgdepth": "90.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "216000.00000",
+          "assesstot": "1440900.00000",
+          "exempttot": "276631.00000",
+          "yearbuilt": "2008",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "3.97000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200066.00000000",
+          "tract2010": "245",
+          "xcoord": "1000247",
+          "ycoord": "244019",
+          "latitude": "40.8364366",
+          "longitude": "-73.9421893",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "appbbl": "1021200066.00000000",
+          "appdate": "2008-09-24T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.942156538683,
+                40.836590316225
+              ],
+              [
+                -73.942334580086,
+                40.836346425542
+              ],
+              [
+                -73.942395459165,
+                40.836372109575
+              ],
+              [
+                -73.942460287219,
+                40.836399460115
+              ],
+              [
+                -73.942282246135,
+                40.836643351693
+              ],
+              [
+                -73.942217416991,
+                40.836616001053
+              ],
+              [
+                -73.942156538683,
+                40.836590316225
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200068",
+        "pluto": null,
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.942156538683,
+                40.836590316225
+              ],
+              [
+                -73.941973636828,
+                40.836840862453
+              ],
+              [
+                -73.941917027331,
+                40.836816979124
+              ],
+              [
+                -73.942099929333,
+                40.836566433686
+              ],
+              [
+                -73.942156538683,
+                40.836590316225
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200111",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "111",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "558 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C3",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "558 W 162 LLC",
+          "lotarea": "1799",
+          "bldgarea": "5079",
+          "comarea": "0",
+          "resarea": "5079",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "unitstotal": "4",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "66.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "92700.00000",
+          "assesstot": "306000.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "2016",
+          "yearalter2": "0",
+          "builtfar": "2.82000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200111.00000000",
+          "tract2010": "245",
+          "xcoord": "1000289",
+          "ycoord": "244113",
+          "latitude": "40.8366945",
+          "longitude": "-73.9420373",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941930657337,
+                40.836495018058
+              ],
+              [
+                -73.941990207449,
+                40.836520142329
+              ],
+              [
+                -73.941807306086,
+                40.836770688297
+              ],
+              [
+                -73.941747754894,
+                40.836745563932
+              ],
+              [
+                -73.941930657337,
+                40.836495018058
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200113",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "113",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "552 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "BRADY MARION L",
+          "lotarea": "1799",
+          "bldgarea": "2916",
+          "comarea": "0",
+          "resarea": "2916",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "54.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "31260.00000",
+          "assesstot": "77520.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.62000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200113.00000000",
+          "tract2010": "245",
+          "xcoord": "1000335",
+          "ycoord": "244087",
+          "latitude": "40.8366231",
+          "longitude": "-73.9418711",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.941580884541,
+                40.836675161518
+              ],
+              [
+                -73.941763787419,
+                40.836424616608
+              ],
+              [
+                -73.941812129702,
+                40.836445011422
+              ],
+              [
+                -73.941816691762,
+                40.836446936163
+              ],
+              [
+                -73.941633789021,
+                40.836697481859
+              ],
+              [
+                -73.941580884541,
+                40.836675161518
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1021200115",
+        "pluto": {
+          "borough": "MN",
+          "block": "2120",
+          "lot": "115",
+          "cd": "112",
+          "ct2010": "245",
+          "cb2010": "4001",
+          "schooldist": "6",
+          "council": "10",
+          "zipcode": "10032",
+          "firecomp": "E084",
+          "policeprct": "33",
+          "healtharea": "500",
+          "sanitboro": "1",
+          "sanitsub": "1A",
+          "address": "546 WEST 162 STREET",
+          "zonedist1": "R7-2",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "HUMBER-FAISON, JOYCE INEZ",
+          "lotarea": "1799",
+          "bldgarea": "3435",
+          "comarea": "0",
+          "resarea": "2700",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "18.0000000",
+          "lotdepth": "99.9200000",
+          "bldgfront": "18.0000000",
+          "bldgdepth": "52.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "31260.00000",
+          "assesstot": "71220.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "1988",
+          "yearalter2": "0",
+          "builtfar": "1.91000000000",
+          "residfar": "3.44000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "6.50000000000",
+          "affresfar": "5.01000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1021200115.00000000",
+          "tract2010": "245",
+          "xcoord": "1000383",
+          "ycoord": "244061",
+          "latitude": "40.8365516",
+          "longitude": "-73.9416977",
+          "zonemap": "3b",
+          "sanborn": "111N083",
+          "taxmap": "10801",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "12",
+          "healthcenterdistrict": "17",
+          "bct2020": "1024500",
+          "bctcb2020": "10245004001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_middle",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

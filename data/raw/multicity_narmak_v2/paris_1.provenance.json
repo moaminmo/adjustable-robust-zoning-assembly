@@ -1,0 +1,35 @@
+{
+  "file": "paris_1.parquet",
+  "release": "2026-10-21.0",
+  "command": [
+    "C:\\Program Files\\Python314\\python.exe",
+    "-m",
+    "overturemaps",
+    "download",
+    "--bbox=2.3531293976034418,48.85646691591072,2.36686942618826,48.86553268376078",
+    "-f",
+    "geoparquet",
+    "--type",
+    "building",
+    "--release",
+    "2026-10-21.0",
+    "--connect_timeout",
+    "10",
+    "--request_timeout",
+    "30",
+    "-o",
+    "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\paris_1.parquet"
+  ],
+  "bbox_wgs84": [
+    2.3531293976034418,
+    48.85646691591072,
+    2.36686942618826,
+    48.86553268376078
+  ],
+  "retrieved_utc": "2026-10-22T15:48:07.036571+00:00",
+  "client_version": "1.0.2",
+  "sha256": "c65f0efe696238bc1aebf2b2ad5fd1f65a7df5ae4d1b6dd2f7c7258f53c165a4",
+  "bytes": 587186,
+  "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+  "license": "ODbL"
+}

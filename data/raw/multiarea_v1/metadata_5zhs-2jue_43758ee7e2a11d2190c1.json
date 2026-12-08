@@ -1,0 +1,1194 @@
+{
+  "id" : "5zhs-2jue",
+  "name" : "BUILDING",
+  "assetType" : "dataset",
+  "attribution" : "Office of Technology and Innovation (OTI)",
+  "averageRating" : 0,
+  "category" : "City Government",
+  "createdAt" : 1731513190,
+  "description" : "Footprint outlines of buildings in New York City. Please see the following link for additional documentation: https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md\n\nFor additional resources, please refer to: https://nycmaps-nyc.hub.arcgis.com/search?tags=building&type=feature%2520service%2Cfeature%2520layer",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 9797,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41347600,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1748378881,
+  "publicationGroup" : 19688234,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1792435009,
+  "rowsUpdatedBy" : "ft46-kupe",
+  "tableId" : 19907009,
+  "totalTimesRated" : 0,
+  "viewCount" : 55740,
+  "viewLastModified" : 1783525924,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1731516094,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6901513,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1731516066,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "reviewer" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1731516094,
+      "failureCount" : 0,
+      "startedAt" : 1731516094,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 610850896,
+    "name" : "the_geom",
+    "dataTypeName" : "multipolygon",
+    "description" : "Geometry column used for mapping",
+    "fieldName" : "the_geom",
+    "position" : 1,
+    "renderTypeName" : "multipolygon",
+    "tableColumnId" : 155517075,
+    "format" : { }
+  }, {
+    "id" : 610850897,
+    "name" : "NAME",
+    "dataTypeName" : "text",
+    "description" : "Building name (limited to commonly known names). This field has not been actively maintained since the original creation of this dataset.",
+    "fieldName" : "name",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155517076,
+    "cachedContents" : {
+      "non_null" : "2248",
+      "largest" : "Zoo Center",
+      "null" : "1080698",
+      "top" : [ {
+        "item" : "Adler Place Town Houses",
+        "count" : "52"
+      }, {
+        "item" : "Cooper Place Town Houses",
+        "count" : "38"
+      }, {
+        "item" : "Broun Place Town Houses",
+        "count" : "36"
+      }, {
+        "item" : "Debs Place Town Houses",
+        "count" : "34"
+      }, {
+        "item" : "Defoe Place Town Houses",
+        "count" : "26"
+      }, {
+        "item" : "Earhart Lane Town Houses",
+        "count" : "26"
+      }, {
+        "item" : "Asch Loop Town Houses",
+        "count" : "18"
+      }, {
+        "item" : "Restrooms",
+        "count" : "8"
+      }, {
+        "item" : "Kimball Block",
+        "count" : "6"
+      }, {
+        "item" : "Educational Park",
+        "count" : "5"
+      }, {
+        "item" : "20",
+        "count" : "5"
+      }, {
+        "item" : "10",
+        "count" : "5"
+      }, {
+        "item" : "5",
+        "count" : "4"
+      }, {
+        "item" : "11",
+        "count" : "4"
+      }, {
+        "item" : "Lawrence C Thompson Mem Park-Building",
+        "count" : "4"
+      }, {
+        "item" : "27",
+        "count" : "4"
+      }, {
+        "item" : "4",
+        "count" : "4"
+      }, {
+        "item" : "Park Maintenance",
+        "count" : "4"
+      }, {
+        "item" : "22",
+        "count" : "4"
+      }, {
+        "item" : "21",
+        "count" : "4"
+      } ],
+      "smallest" : "1",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850898,
+    "name" : "BIN",
+    "dataTypeName" : "number",
+    "description" : "Building Identification Number. A number assigned by City Planning and used by Dept. of Buildings to reference information pertaining to an individual building. The first digit is a borough code (1 = Manhattan, 2 = The Bronx, 3 = Brooklyn, 4 = Queens, 5 = Staten Island). The remaining 6 digits are unique for buildings within that borough. In some cases where these 6 digits are all zeros (e.g. 1000000, 2000000, etc.) the BIN is unassigned or unknown.",
+    "fieldName" : "bin",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155517083,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "5799523",
+      "null" : "0",
+      "top" : [ {
+        "item" : "4000000",
+        "count" : "7"
+      }, {
+        "item" : "3000000",
+        "count" : "3"
+      }, {
+        "item" : "5000000",
+        "count" : "2"
+      }, {
+        "item" : "2000000",
+        "count" : "2"
+      }, {
+        "item" : "5042573",
+        "count" : "1"
+      }, {
+        "item" : "5071221",
+        "count" : "1"
+      }, {
+        "item" : "4237435",
+        "count" : "1"
+      }, {
+        "item" : "5064399",
+        "count" : "1"
+      }, {
+        "item" : "4183498",
+        "count" : "1"
+      }, {
+        "item" : "2053404",
+        "count" : "1"
+      }, {
+        "item" : "3152560",
+        "count" : "1"
+      }, {
+        "item" : "4098135",
+        "count" : "1"
+      }, {
+        "item" : "3092934",
+        "count" : "1"
+      }, {
+        "item" : "5015465",
+        "count" : "1"
+      }, {
+        "item" : "3170143",
+        "count" : "1"
+      }, {
+        "item" : "4220124",
+        "count" : "1"
+      }, {
+        "item" : "4244034",
+        "count" : "1"
+      }, {
+        "item" : "3059893",
+        "count" : "1"
+      }, {
+        "item" : "3330045",
+        "count" : "1"
+      }, {
+        "item" : "4030273",
+        "count" : "1"
+      } ],
+      "smallest" : "1000000",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 610850902,
+    "name" : "DOITT_ID",
+    "dataTypeName" : "number",
+    "description" : "Consistent unique identifier assigned by OTI (formerly DOITT).",
+    "fieldName" : "doitt_id",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155517074,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "1307272",
+      "null" : "0",
+      "top" : [ {
+        "item" : "799",
+        "count" : "1"
+      }, {
+        "item" : "817932",
+        "count" : "1"
+      }, {
+        "item" : "369952",
+        "count" : "1"
+      }, {
+        "item" : "264842",
+        "count" : "1"
+      }, {
+        "item" : "1216523",
+        "count" : "1"
+      }, {
+        "item" : "857477",
+        "count" : "1"
+      }, {
+        "item" : "847835",
+        "count" : "1"
+      }, {
+        "item" : "282804",
+        "count" : "1"
+      }, {
+        "item" : "616133",
+        "count" : "1"
+      }, {
+        "item" : "461061",
+        "count" : "1"
+      }, {
+        "item" : "366961",
+        "count" : "1"
+      }, {
+        "item" : "1257931",
+        "count" : "1"
+      }, {
+        "item" : "1222314",
+        "count" : "1"
+      }, {
+        "item" : "1221471",
+        "count" : "1"
+      }, {
+        "item" : "874824",
+        "count" : "1"
+      }, {
+        "item" : "1202449",
+        "count" : "1"
+      }, {
+        "item" : "777925",
+        "count" : "1"
+      }, {
+        "item" : "443213",
+        "count" : "1"
+      }, {
+        "item" : "187197",
+        "count" : "1"
+      }, {
+        "item" : "639712",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 610850906,
+    "name" : "SHAPE_AREA",
+    "dataTypeName" : "number",
+    "description" : "Measures the enclosed area within a polygon.",
+    "fieldName" : "shape_area",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155517081,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "190324.05078125",
+      "null" : "0",
+      "top" : [ {
+        "item" : "134.77734375",
+        "count" : "59"
+      }, {
+        "item" : "130.8671875",
+        "count" : "46"
+      }, {
+        "item" : "146.2890625",
+        "count" : "46"
+      }, {
+        "item" : "175.77734375",
+        "count" : "45"
+      }, {
+        "item" : "33.69140625",
+        "count" : "45"
+      }, {
+        "item" : "137.57421875",
+        "count" : "44"
+      }, {
+        "item" : "132.85546875",
+        "count" : "44"
+      }, {
+        "item" : "134.7734375",
+        "count" : "44"
+      }, {
+        "item" : "137.4765625",
+        "count" : "43"
+      }, {
+        "item" : "137.2265625",
+        "count" : "42"
+      }, {
+        "item" : "32.515625",
+        "count" : "42"
+      }, {
+        "item" : "130.859375",
+        "count" : "42"
+      }, {
+        "item" : "204.12890625",
+        "count" : "42"
+      }, {
+        "item" : "32.625",
+        "count" : "42"
+      }, {
+        "item" : "115.65234375",
+        "count" : "41"
+      }, {
+        "item" : "125.13671875",
+        "count" : "41"
+      }, {
+        "item" : "36.51953125",
+        "count" : "41"
+      }, {
+        "item" : "124.29296875",
+        "count" : "41"
+      }, {
+        "item" : "162.3984375",
+        "count" : "41"
+      }, {
+        "item" : "120.09375",
+        "count" : "41"
+      } ],
+      "smallest" : "5.24609375",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850908,
+    "name" : "BASE_BBL",
+    "dataTypeName" : "text",
+    "description" : "Borough, block, and lot number for the tax lot that the footprint is physically located within.",
+    "fieldName" : "base_bbl",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155517084,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "5999999999",
+      "null" : "0",
+      "top" : [ {
+        "item" : "4163500400",
+        "count" : "1874"
+      }, {
+        "item" : "4163500300",
+        "count" : "539"
+      }, {
+        "item" : "4163400050",
+        "count" : "406"
+      }, {
+        "item" : "5030240001",
+        "count" : "277"
+      }, {
+        "item" : "2051410120",
+        "count" : "250"
+      }, {
+        "item" : "4076320002",
+        "count" : "247"
+      }, {
+        "item" : "5070550001",
+        "count" : "228"
+      }, {
+        "item" : "4142600001",
+        "count" : "225"
+      }, {
+        "item" : "2055060001",
+        "count" : "214"
+      }, {
+        "item" : "4079140002",
+        "count" : "214"
+      }, {
+        "item" : "2026050040",
+        "count" : "201"
+      }, {
+        "item" : "4065480002",
+        "count" : "161"
+      }, {
+        "item" : "5015520060",
+        "count" : "156"
+      }, {
+        "item" : "4077540003",
+        "count" : "155"
+      }, {
+        "item" : "4077420003",
+        "count" : "148"
+      }, {
+        "item" : "4071150002",
+        "count" : "148"
+      }, {
+        "item" : "4083580001",
+        "count" : "146"
+      }, {
+        "item" : "5031730001",
+        "count" : "146"
+      }, {
+        "item" : "2031200020",
+        "count" : "142"
+      }, {
+        "item" : "4065400003",
+        "count" : "140"
+      } ],
+      "smallest" : "1000010010",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850912,
+    "name" : "OBJECTID",
+    "dataTypeName" : "number",
+    "fieldName" : "objectid",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 158827948,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "1092527",
+      "null" : "0",
+      "top" : [ {
+        "item" : "527545",
+        "count" : "1"
+      }, {
+        "item" : "799",
+        "count" : "1"
+      }, {
+        "item" : "817932",
+        "count" : "1"
+      }, {
+        "item" : "369952",
+        "count" : "1"
+      }, {
+        "item" : "264842",
+        "count" : "1"
+      }, {
+        "item" : "847835",
+        "count" : "1"
+      }, {
+        "item" : "282804",
+        "count" : "1"
+      }, {
+        "item" : "857477",
+        "count" : "1"
+      }, {
+        "item" : "616133",
+        "count" : "1"
+      }, {
+        "item" : "1090787",
+        "count" : "1"
+      }, {
+        "item" : "461061",
+        "count" : "1"
+      }, {
+        "item" : "366961",
+        "count" : "1"
+      }, {
+        "item" : "874824",
+        "count" : "1"
+      }, {
+        "item" : "777925",
+        "count" : "1"
+      }, {
+        "item" : "533497",
+        "count" : "1"
+      }, {
+        "item" : "443213",
+        "count" : "1"
+      }, {
+        "item" : "187197",
+        "count" : "1"
+      }, {
+        "item" : "491939",
+        "count" : "1"
+      }, {
+        "item" : "394683",
+        "count" : "1"
+      }, {
+        "item" : "639712",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850913,
+    "name" : "Construction Year",
+    "dataTypeName" : "number",
+    "fieldName" : "construction_year",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 158827949,
+    "cachedContents" : {
+      "non_null" : "1072879",
+      "largest" : "2026",
+      "null" : "10067",
+      "top" : [ {
+        "item" : "1920",
+        "count" : "129545"
+      }, {
+        "item" : "1930",
+        "count" : "112090"
+      }, {
+        "item" : "1925",
+        "count" : "108640"
+      }, {
+        "item" : "1950",
+        "count" : "62480"
+      }, {
+        "item" : "1910",
+        "count" : "51921"
+      }, {
+        "item" : "1940",
+        "count" : "51100"
+      }, {
+        "item" : "1960",
+        "count" : "40662"
+      }, {
+        "item" : "1935",
+        "count" : "38457"
+      }, {
+        "item" : "1931",
+        "count" : "36363"
+      }, {
+        "item" : "1945",
+        "count" : "33954"
+      }, {
+        "item" : "1955",
+        "count" : "31876"
+      }, {
+        "item" : "1901",
+        "count" : "26186"
+      }, {
+        "item" : "1899",
+        "count" : "22778"
+      }, {
+        "item" : "1965",
+        "count" : "20881"
+      }, {
+        "item" : "1915",
+        "count" : "20767"
+      }, {
+        "item" : "1970",
+        "count" : "17876"
+      }, {
+        "item" : "1975",
+        "count" : "10215"
+      }, {
+        "item" : "1905",
+        "count" : "8283"
+      }, {
+        "item" : "1900",
+        "count" : "7528"
+      }, {
+        "item" : "2004",
+        "count" : "6995"
+      } ],
+      "smallest" : "1652",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850914,
+    "name" : "Feature Code",
+    "dataTypeName" : "number",
+    "fieldName" : "feature_code",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 158827950,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "5110",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2100",
+        "count" : "868561"
+      }, {
+        "item" : "5110",
+        "count" : "213410"
+      }, {
+        "item" : "5100",
+        "count" : "312"
+      }, {
+        "item" : "1004",
+        "count" : "229"
+      }, {
+        "item" : "1001",
+        "count" : "135"
+      }, {
+        "item" : "2110",
+        "count" : "119"
+      }, {
+        "item" : "1000",
+        "count" : "98"
+      }, {
+        "item" : "1003",
+        "count" : "34"
+      }, {
+        "item" : "1005",
+        "count" : "25"
+      }, {
+        "item" : "1006",
+        "count" : "23"
+      } ],
+      "smallest" : "1000",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850915,
+    "name" : "Geometry Source",
+    "dataTypeName" : "text",
+    "fieldName" : "geom_source",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 158827951,
+    "cachedContents" : {
+      "non_null" : "1082562",
+      "largest" : "Photogrammetric",
+      "null" : "384",
+      "top" : [ {
+        "item" : "Photogrammetric",
+        "count" : "1007851"
+      }, {
+        "item" : "Other (Manual)",
+        "count" : "74705"
+      }, {
+        "item" : "Other",
+        "count" : "6"
+      } ],
+      "smallest" : "Other",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850916,
+    "name" : "Ground Elevation",
+    "dataTypeName" : "number",
+    "fieldName" : "ground_elevation",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 158827952,
+    "cachedContents" : {
+      "non_null" : "1082376",
+      "largest" : "407",
+      "null" : "570",
+      "top" : [ {
+        "item" : "10",
+        "count" : "16399"
+      }, {
+        "item" : "30",
+        "count" : "15921"
+      }, {
+        "item" : "28",
+        "count" : "15320"
+      }, {
+        "item" : "32",
+        "count" : "15235"
+      }, {
+        "item" : "24",
+        "count" : "15140"
+      }, {
+        "item" : "26",
+        "count" : "14990"
+      }, {
+        "item" : "16",
+        "count" : "14774"
+      }, {
+        "item" : "22",
+        "count" : "14719"
+      }, {
+        "item" : "29",
+        "count" : "14631"
+      }, {
+        "item" : "8",
+        "count" : "14575"
+      }, {
+        "item" : "12",
+        "count" : "14563"
+      }, {
+        "item" : "20",
+        "count" : "14543"
+      }, {
+        "item" : "9",
+        "count" : "14319"
+      }, {
+        "item" : "14",
+        "count" : "14269"
+      }, {
+        "item" : "18",
+        "count" : "14188"
+      }, {
+        "item" : "11",
+        "count" : "14103"
+      }, {
+        "item" : "31",
+        "count" : "14041"
+      }, {
+        "item" : "27",
+        "count" : "13681"
+      }, {
+        "item" : "21",
+        "count" : "13649"
+      }, {
+        "item" : "25",
+        "count" : "13588"
+      } ],
+      "smallest" : "-16",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850917,
+    "name" : "Height Roof",
+    "dataTypeName" : "number",
+    "fieldName" : "height_roof",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 158827953,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "2130353",
+      "null" : "0",
+      "top" : [ {
+        "item" : "30",
+        "count" : "4447"
+      }, {
+        "item" : "27",
+        "count" : "3792"
+      }, {
+        "item" : "28",
+        "count" : "3763"
+      }, {
+        "item" : "29",
+        "count" : "3512"
+      }, {
+        "item" : "32",
+        "count" : "3486"
+      }, {
+        "item" : "25",
+        "count" : "3447"
+      }, {
+        "item" : "26",
+        "count" : "3334"
+      }, {
+        "item" : "31",
+        "count" : "3088"
+      }, {
+        "item" : "33",
+        "count" : "2995"
+      }, {
+        "item" : "35",
+        "count" : "2894"
+      }, {
+        "item" : "10",
+        "count" : "2771"
+      }, {
+        "item" : "11",
+        "count" : "2512"
+      }, {
+        "item" : "12",
+        "count" : "2409"
+      }, {
+        "item" : "24",
+        "count" : "2341"
+      }, {
+        "item" : "34",
+        "count" : "2280"
+      }, {
+        "item" : "23",
+        "count" : "1592"
+      }, {
+        "item" : "36",
+        "count" : "1501"
+      }, {
+        "item" : "13",
+        "count" : "1392"
+      }, {
+        "item" : "37",
+        "count" : "1226"
+      }, {
+        "item" : "40",
+        "count" : "1168"
+      } ],
+      "smallest" : "0",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850918,
+    "name" : "LAST_EDITED_DATE",
+    "dataTypeName" : "date",
+    "fieldName" : "last_edited_date",
+    "position" : 20,
+    "renderTypeName" : "date",
+    "tableColumnId" : 158827954,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "2026-10-16T20:18:29.000Z",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2009-02-14T00:00:00.000Z",
+        "count" : "2725"
+      }, {
+        "item" : "2022-05-26T17:18:59.000Z",
+        "count" : "1478"
+      }, {
+        "item" : "2015-01-01T00:00:00.000Z",
+        "count" : "913"
+      }, {
+        "item" : "2012-01-01T00:00:00.000Z",
+        "count" : "590"
+      }, {
+        "item" : "2013-05-20T00:00:00.000Z",
+        "count" : "385"
+      }, {
+        "item" : "2017-08-22T17:38:41.000Z",
+        "count" : "358"
+      }, {
+        "item" : "2017-08-22T17:39:51.000Z",
+        "count" : "355"
+      }, {
+        "item" : "2017-08-22T17:34:24.000Z",
+        "count" : "354"
+      }, {
+        "item" : "2013-09-23T00:00:00.000Z",
+        "count" : "349"
+      }, {
+        "item" : "2017-08-22T18:36:32.000Z",
+        "count" : "347"
+      }, {
+        "item" : "2017-08-22T17:34:23.000Z",
+        "count" : "347"
+      }, {
+        "item" : "2017-08-22T17:38:51.000Z",
+        "count" : "347"
+      }, {
+        "item" : "2017-08-22T19:35:22.000Z",
+        "count" : "347"
+      }, {
+        "item" : "2017-08-22T18:05:43.000Z",
+        "count" : "346"
+      }, {
+        "item" : "2017-08-22T17:34:33.000Z",
+        "count" : "346"
+      }, {
+        "item" : "2017-08-22T17:39:42.000Z",
+        "count" : "346"
+      }, {
+        "item" : "2017-08-22T17:38:42.000Z",
+        "count" : "346"
+      }, {
+        "item" : "2017-08-22T17:38:12.000Z",
+        "count" : "346"
+      }, {
+        "item" : "2017-08-22T17:26:33.000Z",
+        "count" : "346"
+      }, {
+        "item" : "2017-08-22T17:39:52.000Z",
+        "count" : "346"
+      } ],
+      "smallest" : "2005-02-16T12:51:02.000Z",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850919,
+    "name" : "LAST_STATUS_TYPE",
+    "dataTypeName" : "text",
+    "fieldName" : "last_status_type",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 158827955,
+    "cachedContents" : {
+      "non_null" : "1082521",
+      "largest" : "Split",
+      "null" : "425",
+      "top" : [ {
+        "item" : "Constructed",
+        "count" : "1079547"
+      }, {
+        "item" : "Alteration",
+        "count" : "1934"
+      }, {
+        "item" : "Split",
+        "count" : "385"
+      }, {
+        "item" : "Correction",
+        "count" : "198"
+      }, {
+        "item" : "Merged",
+        "count" : "144"
+      }, {
+        "item" : "Initialization",
+        "count" : "97"
+      }, {
+        "item" : "Marked for Demolition",
+        "count" : "67"
+      }, {
+        "item" : "Marked for Construction",
+        "count" : "57"
+      }, {
+        "item" : "Investigate Construction",
+        "count" : "54"
+      }, {
+        "item" : "Geometry",
+        "count" : "16"
+      }, {
+        "item" : "Demolition",
+        "count" : "14"
+      }, {
+        "item" : "Investigate Demolition",
+        "count" : "8"
+      } ],
+      "smallest" : "Alteration",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850920,
+    "name" : "Map Pluto BBL",
+    "dataTypeName" : "text",
+    "fieldName" : "mappluto_bbl",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 158827956,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "5999999999",
+      "null" : "0",
+      "top" : [ {
+        "item" : "4163500400",
+        "count" : "1874"
+      }, {
+        "item" : "4163500300",
+        "count" : "539"
+      }, {
+        "item" : "4163400050",
+        "count" : "406"
+      }, {
+        "item" : "5030247501",
+        "count" : "277"
+      }, {
+        "item" : "2051410120",
+        "count" : "250"
+      }, {
+        "item" : "4076320002",
+        "count" : "247"
+      }, {
+        "item" : "5070557501",
+        "count" : "228"
+      }, {
+        "item" : "4142600001",
+        "count" : "225"
+      }, {
+        "item" : "2055060001",
+        "count" : "214"
+      }, {
+        "item" : "4079140002",
+        "count" : "214"
+      }, {
+        "item" : "2026050040",
+        "count" : "201"
+      }, {
+        "item" : "4065487501",
+        "count" : "161"
+      }, {
+        "item" : "5015527501",
+        "count" : "156"
+      }, {
+        "item" : "4077540003",
+        "count" : "155"
+      }, {
+        "item" : "4071150002",
+        "count" : "148"
+      }, {
+        "item" : "4077420003",
+        "count" : "148"
+      }, {
+        "item" : "4083580001",
+        "count" : "146"
+      }, {
+        "item" : "5031737504",
+        "count" : "146"
+      }, {
+        "item" : "2031200020",
+        "count" : "142"
+      }, {
+        "item" : "4064940003",
+        "count" : "140"
+      } ],
+      "smallest" : "1000010010",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  }, {
+    "id" : 610850921,
+    "name" : "Length",
+    "dataTypeName" : "number",
+    "fieldName" : "shape_length",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 158827957,
+    "cachedContents" : {
+      "non_null" : "1082946",
+      "largest" : "8063.5624848484522",
+      "null" : "0",
+      "top" : [ {
+        "item" : "32.7141312308341",
+        "count" : "1"
+      }, {
+        "item" : "71.387222719814574",
+        "count" : "1"
+      }, {
+        "item" : "59.583270392458815",
+        "count" : "1"
+      }, {
+        "item" : "54.856761928890123",
+        "count" : "1"
+      }, {
+        "item" : "73.862689063417378",
+        "count" : "1"
+      }, {
+        "item" : "84.4129514449946",
+        "count" : "1"
+      }, {
+        "item" : "52.291093430339572",
+        "count" : "1"
+      }, {
+        "item" : "19.813141699325286",
+        "count" : "1"
+      }, {
+        "item" : "50.696276088694304",
+        "count" : "1"
+      }, {
+        "item" : "39.566206342096635",
+        "count" : "1"
+      }, {
+        "item" : "46.276345238353528",
+        "count" : "1"
+      }, {
+        "item" : "24.835552761868968",
+        "count" : "1"
+      }, {
+        "item" : "42.667575128342762",
+        "count" : "1"
+      }, {
+        "item" : "57.867939478027765",
+        "count" : "1"
+      }, {
+        "item" : "64.10944172341577",
+        "count" : "1"
+      }, {
+        "item" : "63.736000754282983",
+        "count" : "1"
+      }, {
+        "item" : "66.208967215508892",
+        "count" : "1"
+      }, {
+        "item" : "52.559774653003046",
+        "count" : "1"
+      }, {
+        "item" : "27.861454408753854",
+        "count" : "1"
+      }, {
+        "item" : "27.401053006280236",
+        "count" : "1"
+      } ],
+      "smallest" : "9.5432823133952187",
+      "count" : "1082946",
+      "cardinality" : "1082946"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "custom_fields" : {
+      "Data Collection" : {
+        "Data Collection" : "Building Footprints"
+      },
+      "Update" : {
+        "Automation" : "No",
+        "Date Made Public" : "5/3/2016",
+        "Update Frequency" : "Weekly"
+      },
+      "Dataset Information" : {
+        "Agency" : "Office of Technology and Innovation (OTI)"
+      }
+    },
+    "rowLabel" : "building footprint",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "buildings", "footprints" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

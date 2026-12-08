@@ -1,0 +1,2516 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.828070627192,
+                40.686989424647
+              ],
+              [
+                -73.827942765976,
+                40.686728210461
+              ],
+              [
+                -73.828090330613,
+                40.686685637427
+              ],
+              [
+                -73.828217927207,
+                40.686946927644
+              ],
+              [
+                -73.828070627192,
+                40.686989424647
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200001",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 4440.767878454812,
+        "perimeter_ft": 290.57260579216484,
+        "rectangularity": 0.9966962808919345,
+        "compactness": 0.6609347719596618,
+        "pluto": {
+          "bbl": "4095200001.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "1",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "4000",
+          "lotfront": "40.0000000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "3",
+          "bldgarea": "3378",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6868275",
+          "longitude": "-73.8280818",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.828070627192,
+                40.686989424647
+              ],
+              [
+                -73.827984821802,
+                40.687014179816
+              ],
+              [
+                -73.827856960874,
+                40.686752965536
+              ],
+              [
+                -73.827942765976,
+                40.686728210461
+              ],
+              [
+                -73.828070627192,
+                40.686989424647
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200003",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2584.51396815715,
+        "perimeter_ft": 254.01670095426272,
+        "rectangularity": 0.9985985308535453,
+        "compactness": 0.503343199130291,
+        "pluto": {
+          "bbl": "4095200003.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "3",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2542",
+          "lotfront": "25.4200000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "2",
+          "bldgarea": "1824",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6868603",
+          "longitude": "-73.8279628",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827984821802,
+                40.687014179816
+              ],
+              [
+                -73.82789871243,
+                40.6870390223
+              ],
+              [
+                -73.82777085179,
+                40.686777808627
+              ],
+              [
+                -73.827856960874,
+                40.686752965536
+              ],
+              [
+                -73.827984821802,
+                40.687014179816
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200004",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2593.6657623449673,
+        "perimeter_ft": 254.19674935808303,
+        "rectangularity": 0.9985918793093069,
+        "compactness": 0.5044102324955394,
+        "pluto": {
+          "bbl": "4095200004.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "4",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2558",
+          "lotfront": "25.5800000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "2",
+          "bldgarea": "1928",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6868876",
+          "longitude": "-73.8278798",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827684872893,
+                40.686802613906
+              ],
+              [
+                -73.82777085179,
+                40.686777808627
+              ],
+              [
+                -73.82789871243,
+                40.6870390223
+              ],
+              [
+                -73.827812732319,
+                40.687063828374
+              ],
+              [
+                -73.827684872893,
+                40.686802613906
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200005",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2589.7604368394814,
+        "perimeter_ft": 254.11977559984274,
+        "rectangularity": 0.9985879601168838,
+        "compactness": 0.5039558949581048,
+        "pluto": {
+          "bbl": "4095200005.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "5",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2542",
+          "lotfront": "25.4200000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "2",
+          "bldgarea": "1792",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6869122",
+          "longitude": "-73.8277932",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827598892086,
+                40.686827419117
+              ],
+              [
+                -73.827684872893,
+                40.686802613906
+              ],
+              [
+                -73.827812732319,
+                40.687063828374
+              ],
+              [
+                -73.827726752145,
+                40.687088633681
+              ],
+              [
+                -73.827598892086,
+                40.686827419117
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200007",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2589.7832666154145,
+        "perimeter_ft": 254.12040214559806,
+        "rectangularity": 0.9985915640526102,
+        "compactness": 0.5039578524586721,
+        "pluto": {
+          "bbl": "4095200007.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "7",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2558",
+          "lotfront": "25.5800000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "2",
+          "bldgarea": "1536",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6869367",
+          "longitude": "-73.8277066",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827452717081,
+                40.686869590979
+              ],
+              [
+                -73.827598892086,
+                40.686827419117
+              ],
+              [
+                -73.827726752145,
+                40.687088633681
+              ],
+              [
+                -73.827580575726,
+                40.687130805703
+              ],
+              [
+                -73.827452717081,
+                40.686869590979
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200008",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 4402.9026916840985,
+        "perimeter_ft": 289.8264572985043,
+        "rectangularity": 0.9976109714598118,
+        "compactness": 0.6586776005415745,
+        "pluto": {
+          "bbl": "4095200008.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "8",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "4058",
+          "lotfront": "40.5800000",
+          "lotdepth": "100.0000000",
+          "numfloors": "2.7500000",
+          "unitsres": "3",
+          "bldgarea": "2982",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6869695",
+          "longitude": "-73.8275911",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827419988158,
+                40.686802727095
+              ],
+              [
+                -73.827738123518,
+                40.686710944132
+              ],
+              [
+                -73.82777085179,
+                40.686777808627
+              ],
+              [
+                -73.827684872893,
+                40.686802613906
+              ],
+              [
+                -73.827598892086,
+                40.686827419117
+              ],
+              [
+                -73.827452717081,
+                40.686869590979
+              ],
+              [
+                -73.827419988158,
+                40.686802727095
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200011",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2452.8567667497396,
+        "perimeter_ft": 240.70203007067104,
+        "rectangularity": 0.9984540395945538,
+        "compactness": 0.5320133696192926,
+        "pluto": {
+          "bbl": "4095200011.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "11",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2321",
+          "lotfront": "25.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1344",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6867801",
+          "longitude": "-73.8275952",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827389811022,
+                40.686741074462
+              ],
+              [
+                -73.827707946128,
+                40.686649292285
+              ],
+              [
+                -73.827733082469,
+                40.686700646088
+              ],
+              [
+                -73.827738123518,
+                40.686710944132
+              ],
+              [
+                -73.827419988158,
+                40.686802727095
+              ],
+              [
+                -73.827389811022,
+                40.686741074462
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200012",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2261.6631258833386,
+        "perimeter_ft": 236.64944707183213,
+        "rectangularity": 0.998572914890706,
+        "compactness": 0.5074891869821037,
+        "pluto": {
+          "bbl": "4095200012.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "12",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2321",
+          "lotfront": "25.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1344",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6867169",
+          "longitude": "-73.8275629",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827357614791,
+                40.686675297675
+              ],
+              [
+                -73.827675749627,
+                40.686583515586
+              ],
+              [
+                -73.827695153465,
+                40.68662315726
+              ],
+              [
+                -73.827707946128,
+                40.686649292285
+              ],
+              [
+                -73.827389811022,
+                40.686741074462
+              ],
+              [
+                -73.827357614791,
+                40.686675297675
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200014",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2412.9698048637674,
+        "perimeter_ft": 239.85660529954816,
+        "rectangularity": 0.9984842741626574,
+        "compactness": 0.5270579709257375,
+        "pluto": {
+          "bbl": "4095200014.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "14",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2321",
+          "lotfront": "25.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1344",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6866538",
+          "longitude": "-73.8275342",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827327496535,
+                40.686613765269
+              ],
+              [
+                -73.827645631117,
+                40.686521983965
+              ],
+              [
+                -73.827660191314,
+                40.686551729817
+              ],
+              [
+                -73.827675749627,
+                40.686583515586
+              ],
+              [
+                -73.827357614791,
+                40.686675297675
+              ],
+              [
+                -73.827327496535,
+                40.686613765269
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200015",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2257.252484390639,
+        "perimeter_ft": 236.55578124644893,
+        "rectangularity": 0.9985773266477094,
+        "compactness": 0.506900676727575,
+        "pluto": {
+          "bbl": "4095200015.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "15",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2302",
+          "lotfront": "25.0000000",
+          "lotdepth": "92.0800000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1344",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6865878",
+          "longitude": "-73.8275019",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827300986894,
+                40.686559606393
+              ],
+              [
+                -73.827619121258,
+                40.686467823757
+              ],
+              [
+                -73.827625146598,
+                40.686480133599
+              ],
+              [
+                -73.827645631117,
+                40.686521983965
+              ],
+              [
+                -73.827327496535,
+                40.686613765269
+              ],
+              [
+                -73.827300986894,
+                40.686559606393
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200016",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1986.8000523766543,
+        "perimeter_ft": 230.8230793783291,
+        "rectangularity": 0.9987405767800406,
+        "compactness": 0.4686035405634343,
+        "pluto": {
+          "bbl": "4095200016.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "16",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1857",
+          "lotfront": "20.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1360",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6865302",
+          "longitude": "-73.8274732",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827276133746,
+                40.686508830509
+              ],
+              [
+                -73.827594267902,
+                40.68641704794
+              ],
+              [
+                -73.827619121258,
+                40.686467823757
+              ],
+              [
+                -73.827300986894,
+                40.686559606393
+              ],
+              [
+                -73.827276133746,
+                40.686508830509
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200017",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1862.6714107144965,
+        "perimeter_ft": 228.1920714211829,
+        "rectangularity": 0.9988280958700511,
+        "compactness": 0.4495158518929427,
+        "pluto": {
+          "bbl": "4095200017.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "17",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1857",
+          "lotfront": "20.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "1368",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6864780",
+          "longitude": "-73.8274481",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827225457019,
+                40.686405296458
+              ],
+              [
+                -73.827543590749,
+                40.686313514731
+              ],
+              [
+                -73.827563133997,
+                40.68635344192
+              ],
+              [
+                -73.827593306528,
+                40.686415084665
+              ],
+              [
+                -73.827594267902,
+                40.68641704794
+              ],
+              [
+                -73.827276133746,
+                40.686508830509
+              ],
+              [
+                -73.827225457019,
+                40.686405296458
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200018",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 3798.0479707725144,
+        "perimeter_ft": 269.21621091582614,
+        "rectangularity": 0.997612174127825,
+        "compactness": 0.6585183704111711,
+        "pluto": {
+          "bbl": "4095200018.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "18",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3713",
+          "lotfront": "40.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.5000000",
+          "unitsres": "2",
+          "bldgarea": "1524",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6864011",
+          "longitude": "-73.8274087",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827200746306,
+                40.686354811672
+              ],
+              [
+                -73.827518878906,
+                40.686263030012
+              ],
+              [
+                -73.827531119588,
+                40.686288036456
+              ],
+              [
+                -73.827543590749,
+                40.686313514731
+              ],
+              [
+                -73.827225457019,
+                40.686405296458
+              ],
+              [
+                -73.827200746306,
+                40.686354811672
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200020",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1851.9944538007915,
+        "perimeter_ft": 227.96540270437757,
+        "rectangularity": 0.9988350919630542,
+        "compactness": 0.44782843282127816,
+        "pluto": {
+          "bbl": "4095200020.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "20",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1857",
+          "lotfront": "20.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1368",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6863242",
+          "longitude": "-73.8273728",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827174130357,
+                40.686300436186
+              ],
+              [
+                -73.827492263661,
+                40.686208653194
+              ],
+              [
+                -73.827502173898,
+                40.686228901228
+              ],
+              [
+                -73.827518878906,
+                40.686263030012
+              ],
+              [
+                -73.827200746306,
+                40.686354811672
+              ],
+              [
+                -73.827174130357,
+                40.686300436186
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200021",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1994.7438093958874,
+        "perimeter_ft": 230.9914419633404,
+        "rectangularity": 0.9987365954968482,
+        "compactness": 0.469791559811596,
+        "pluto": {
+          "bbl": "4095200021.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "21",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "1857",
+          "lotfront": "20.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1368",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6862720",
+          "longitude": "-73.8273477",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827123942433,
+                40.686197898495
+              ],
+              [
+                -73.827275073028,
+                40.686154296839
+              ],
+              [
+                -73.827336022189,
+                40.68613671282
+              ],
+              [
+                -73.827408799028,
+                40.686115716812
+              ],
+              [
+                -73.827412170721,
+                40.686114743762
+              ],
+              [
+                -73.827436052363,
+                40.686163534546
+              ],
+              [
+                -73.827465956053,
+                40.686154907119
+              ],
+              [
+                -73.827492263661,
+                40.686208653194
+              ],
+              [
+                -73.827174130357,
+                40.686300436186
+              ],
+              [
+                -73.827123942433,
+                40.686197898495
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200022",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 3593.250841580242,
+        "perimeter_ft": 268.44129312768376,
+        "rectangularity": 0.9540850854931012,
+        "compactness": 0.6266120691404611,
+        "pluto": {
+          "bbl": "4095200022.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "22",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "zonedist2": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": true,
+          "landuse": "1",
+          "lotarea": "3713",
+          "lotfront": "40.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2392",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6861978",
+          "longitude": "-73.8273010",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "multiple_zones",
+          "commercial_overlay",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827275073028,
+                40.686154296839
+              ],
+              [
+                -73.827123942433,
+                40.686197898495
+              ],
+              [
+                -73.826992384294,
+                40.68592911912
+              ],
+              [
+                -73.82715651235,
+                40.68591207182
+              ],
+              [
+                -73.827275073028,
+                40.686154296839
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200025",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 4452.645594195193,
+        "perimeter_ft": 289.44150555699827,
+        "rectangularity": 0.9506001765809963,
+        "compactness": 0.6678922068330504,
+        "pluto": {
+          "bbl": "4095200025.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "25",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "4000",
+          "lotfront": "42.0000000",
+          "lotdepth": "93.2500000",
+          "numfloors": "2.0000000",
+          "unitsres": "4",
+          "bldgarea": "7120",
+          "residfar": "2.00000000000",
+          "easements": "0",
+          "latitude": "40.6860383",
+          "longitude": "-73.8271356",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827336022189,
+                40.68613671282
+              ],
+              [
+                -73.827275073028,
+                40.686154296839
+              ],
+              [
+                -73.82715651235,
+                40.68591207182
+              ],
+              [
+                -73.827222702389,
+                40.68590519729
+              ],
+              [
+                -73.827336022189,
+                40.68613671282
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200027",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1664.7398433361889,
+        "perimeter_ft": 220.79302138777376,
+        "rectangularity": 0.9778889373302911,
+        "compactness": 0.42912671581322015,
+        "pluto": {
+          "bbl": "4095200027.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "27",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1794",
+          "lotfront": "20.3300000",
+          "lotdepth": "88.2500000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "4020",
+          "residfar": "2.00000000000",
+          "easements": "0",
+          "latitude": "40.6860165",
+          "longitude": "-73.8272474",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827301738383,
+                40.685896988672
+              ],
+              [
+                -73.827408799028,
+                40.686115716812
+              ],
+              [
+                -73.827336022189,
+                40.68613671282
+              ],
+              [
+                -73.827222702389,
+                40.68590519729
+              ],
+              [
+                -73.827301738383,
+                40.685896988672
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200028",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1889.2176206827003,
+        "perimeter_ft": 218.76120295637963,
+        "rectangularity": 0.9723807958466179,
+        "compactness": 0.49607946029814504,
+        "pluto": {
+          "bbl": "4095200028.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "28",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1750",
+          "lotfront": "20.3300000",
+          "lotdepth": "88.2500000",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "bldgarea": "2820",
+          "residfar": "2.00000000000",
+          "easements": "0",
+          "latitude": "40.6860029",
+          "longitude": "-73.8273159",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827408799028,
+                40.686115716812
+              ],
+              [
+                -73.827301738383,
+                40.685896988672
+              ],
+              [
+                -73.827368201693,
+                40.685890084956
+              ],
+              [
+                -73.827493881058,
+                40.686146850795
+              ],
+              [
+                -73.827465956053,
+                40.686154907119
+              ],
+              [
+                -73.827436052363,
+                40.686163534546
+              ],
+              [
+                -73.827412170721,
+                40.686114743762
+              ],
+              [
+                -73.827408799028,
+                40.686115716812
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200029",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1830.9902295385775,
+        "perimeter_ft": 240.59569568921688,
+        "rectangularity": 0.969906259848726,
+        "compactness": 0.39748448724080643,
+        "pluto": {
+          "bbl": "4095200029.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "29",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2006",
+          "lotfront": "20.3300000",
+          "lotdepth": "100.8300000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3600",
+          "residfar": "2.00000000000",
+          "easements": "0",
+          "latitude": "40.6860140",
+          "longitude": "-73.8273988",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827368201693,
+                40.685890084956
+              ],
+              [
+                -73.827443108623,
+                40.685882305698
+              ],
+              [
+                -73.827562855701,
+                40.686126951467
+              ],
+              [
+                -73.827493881058,
+                40.686146850795
+              ],
+              [
+                -73.827368201693,
+                40.685890084956
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200030",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1994.000293549321,
+        "perimeter_ft": 236.37181228524958,
+        "rectangularity": 0.976398310078196,
+        "compactness": 0.44848065216749156,
+        "pluto": {
+          "bbl": "4095200030.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "30",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "2050",
+          "lotfront": "20.3300000",
+          "lotdepth": "100.8300000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "3967",
+          "residfar": "2.00000000000",
+          "easements": "0",
+          "latitude": "40.6860032",
+          "longitude": "-73.8274674",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827443108623,
+                40.685882305698
+              ],
+              [
+                -73.82751392991,
+                40.685874948892
+              ],
+              [
+                -73.827628069716,
+                40.686108136998
+              ],
+              [
+                -73.827562855701,
+                40.686126951467
+              ],
+              [
+                -73.827443108623,
+                40.685882305698
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200031",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1796.625012509483,
+        "perimeter_ft": 224.9460972399151,
+        "rectangularity": 0.9765800581841655,
+        "compactness": 0.44618028884781474,
+        "pluto": {
+          "bbl": "4095200031.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "31",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1824",
+          "lotfront": "20.3300000",
+          "lotdepth": "91.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "bldgarea": "4020",
+          "residfar": "2.00000000000",
+          "easements": "0",
+          "latitude": "40.6859895",
+          "longitude": "-73.8275359",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827701045963,
+                40.686087082783
+              ],
+              [
+                -73.827628069716,
+                40.686108136998
+              ],
+              [
+                -73.82751392991,
+                40.685874948892
+              ],
+              [
+                -73.827593182809,
+                40.685866717211
+              ],
+              [
+                -73.827701045963,
+                40.686087082783
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200032",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 1908.3344476720497,
+        "perimeter_ft": 220.16835140366123,
+        "rectangularity": 0.9725027338725025,
+        "compactness": 0.4947144240189429,
+        "pluto": {
+          "bbl": "4095200032.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "32",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1776",
+          "lotfront": "20.3300000",
+          "lotdepth": "91.1700000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "2964",
+          "residfar": "2.00000000000",
+          "easements": "0",
+          "latitude": "40.6859759",
+          "longitude": "-73.8276081",
+          "irrlotcode": true,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827685738678,
+                40.685857103584
+              ],
+              [
+                -73.827786064157,
+                40.686062554309
+              ],
+              [
+                -73.827701045963,
+                40.686087082783
+              ],
+              [
+                -73.827593182809,
+                40.685866717211
+              ],
+              [
+                -73.827685738678,
+                40.685857103584
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200033",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2089.612712140526,
+        "perimeter_ft": 216.65630333578227,
+        "rectangularity": 0.9648846019155043,
+        "compactness": 0.5594135841511768,
+        "pluto": {
+          "bbl": "4095200033.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "33",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": false,
+          "landuse": "4",
+          "lotarea": "1871",
+          "lotfront": "23.6700000",
+          "lotdepth": "81.5800000",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "bldgarea": "3772",
+          "residfar": "2.00000000000",
+          "easements": "0",
+          "latitude": "40.6859596",
+          "longitude": "-73.8276910",
+          "irrlotcode": true,
+          "lottype": "3"
+        },
+        "data_flags": [
+          "commercial_overlay"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827492263661,
+                40.686208653194
+              ],
+              [
+                -73.827465956053,
+                40.686154907119
+              ],
+              [
+                -73.827493881058,
+                40.686146850795
+              ],
+              [
+                -73.827562855701,
+                40.686126951467
+              ],
+              [
+                -73.827628069716,
+                40.686108136998
+              ],
+              [
+                -73.827701045963,
+                40.686087082783
+              ],
+              [
+                -73.827786064157,
+                40.686062554309
+              ],
+              [
+                -73.827822207485,
+                40.686136569285
+              ],
+              [
+                -73.827502173898,
+                40.686228901228
+              ],
+              [
+                -73.827492263661,
+                40.686208653194
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200034",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2730.9368378666677,
+        "perimeter_ft": 247.39626011749897,
+        "rectangularity": 0.9981812188278908,
+        "compactness": 0.5607060724067294,
+        "pluto": {
+          "bbl": "4095200034.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "34",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "zonedist2": "R6B",
+          "overlay1": "C2-3",
+          "splitzone": true,
+          "landuse": "1",
+          "lotarea": "2507",
+          "lotfront": "27.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2520",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6861352",
+          "longitude": "-73.8276437",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [
+          "multiple_zones",
+          "commercial_overlay",
+          "split_zone"
+        ],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827518878906,
+                40.686263030012
+              ],
+              [
+                -73.827502173898,
+                40.686228901228
+              ],
+              [
+                -73.827822207485,
+                40.686136569285
+              ],
+              [
+                -73.827851093373,
+                40.686195722613
+              ],
+              [
+                -73.827531119588,
+                40.686288036456
+              ],
+              [
+                -73.827518878906,
+                40.686263030012
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200036",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2182.1099181550167,
+        "perimeter_ft": 235.80267207517184,
+        "rectangularity": 0.9985462312251396,
+        "compactness": 0.4931613616374049,
+        "pluto": {
+          "bbl": "4095200036.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "36",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2228",
+          "lotfront": "24.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2520",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6862038",
+          "longitude": "-73.8276760",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827543590749,
+                40.686313514731
+              ],
+              [
+                -73.827531119588,
+                40.686288036456
+              ],
+              [
+                -73.827851093373,
+                40.686195722613
+              ],
+              [
+                -73.827883040618,
+                40.686261147562
+              ],
+              [
+                -73.827563133997,
+                40.68635344192
+              ],
+              [
+                -73.827543590749,
+                40.686313514731
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200037",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2412.9815268302614,
+        "perimeter_ft": 240.6401233038526,
+        "rectangularity": 0.9983950087347145,
+        "compactness": 0.523633928024894,
+        "pluto": {
+          "bbl": "4095200037.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "37",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2228",
+          "lotfront": "24.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2520",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6862643",
+          "longitude": "-73.8277083",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827563133997,
+                40.68635344192
+              ],
+              [
+                -73.827883040618,
+                40.686261147562
+              ],
+              [
+                -73.827913151512,
+                40.686322807698
+              ],
+              [
+                -73.827593306528,
+                40.686415084665
+              ],
+              [
+                -73.827563133997,
+                40.68635344192
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200038",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2273.696779394945,
+        "perimeter_ft": 237.67571797147235,
+        "rectangularity": 0.9984875811312384,
+        "compactness": 0.5057929616577467,
+        "pluto": {
+          "bbl": "4095200038.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "38",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2321",
+          "lotfront": "25.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "bldgarea": "2520",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6863274",
+          "longitude": "-73.8277370",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827619121258,
+                40.686467823757
+              ],
+              [
+                -73.827594267902,
+                40.68641704794
+              ],
+              [
+                -73.827593306528,
+                40.686415084665
+              ],
+              [
+                -73.827913151512,
+                40.686322807698
+              ],
+              [
+                -73.827944926262,
+                40.686387876121
+              ],
+              [
+                -73.827625146598,
+                40.686480133599
+              ],
+              [
+                -73.827619121258,
+                40.686467823757
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200039",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2398.8740595843014,
+        "perimeter_ft": 240.28692326086193,
+        "rectangularity": 0.9984014953779444,
+        "compactness": 0.5221040223816653,
+        "pluto": {
+          "bbl": "4095200039.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "39",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2321",
+          "lotfront": "25.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2520",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6863906",
+          "longitude": "-73.8277693",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827645631117,
+                40.686521983965
+              ],
+              [
+                -73.827625146598,
+                40.686480133599
+              ],
+              [
+                -73.827944926262,
+                40.686387876121
+              ],
+              [
+                -73.8279798983,
+                40.686459491808
+              ],
+              [
+                -73.827660191314,
+                40.686551729817
+              ],
+              [
+                -73.827645631117,
+                40.686521983965
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200040",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2639.7196229511446,
+        "perimeter_ft": 245.33633220333974,
+        "rectangularity": 0.9982369750012776,
+        "compactness": 0.5511171531734697,
+        "pluto": {
+          "bbl": "4095200040.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "40",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2545",
+          "lotfront": "27.4200000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2520",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6864593",
+          "longitude": "-73.8278015",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827675749627,
+                40.686583515586
+              ],
+              [
+                -73.827660191314,
+                40.686551729817
+              ],
+              [
+                -73.8279798983,
+                40.686459491808
+              ],
+              [
+                -73.828014787767,
+                40.686530940828
+              ],
+              [
+                -73.827695153465,
+                40.68662315726
+              ],
+              [
+                -73.827675749627,
+                40.686583515586
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200042",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2632.9309183908354,
+        "perimeter_ft": 245.16263991822396,
+        "rectangularity": 0.9982430822214797,
+        "compactness": 0.5504789925995613,
+        "pluto": {
+          "bbl": "4095200042.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "42",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2545",
+          "lotfront": "27.4200000",
+          "lotdepth": "92.8300000",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "bldgarea": "2520",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6865307",
+          "longitude": "-73.8278374",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827707946128,
+                40.686649292285
+              ],
+              [
+                -73.827695153465,
+                40.68662315726
+              ],
+              [
+                -73.828014787767,
+                40.686530940828
+              ],
+              [
+                -73.82805263857,
+                40.686608452622
+              ],
+              [
+                -73.827733082469,
+                40.686700646088
+              ],
+              [
+                -73.827707946128,
+                40.686649292285
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200043",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2855.67837154239,
+        "perimeter_ft": 249.83080277289957,
+        "rectangularity": 0.9980964250929325,
+        "compactness": 0.5749461753940495,
+        "pluto": {
+          "bbl": "4095200043.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "43",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "2",
+          "lotarea": "2785",
+          "lotfront": "30.0000000",
+          "lotdepth": "92.8300000",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "bldgarea": "3000",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6866049",
+          "longitude": "-73.8278733",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.827738123518,
+                40.686710944132
+              ],
+              [
+                -73.827733082469,
+                40.686700646088
+              ],
+              [
+                -73.82805263857,
+                40.686608452622
+              ],
+              [
+                -73.828090330613,
+                40.686685637427
+              ],
+              [
+                -73.827942765976,
+                40.686728210461
+              ],
+              [
+                -73.827856960874,
+                40.686752965536
+              ],
+              [
+                -73.82777085179,
+                40.686777808627
+              ],
+              [
+                -73.827738123518,
+                40.686710944132
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4095200046",
+        "block_key": "QN_9520",
+        "borough": "QN",
+        "block": "9520",
+        "stratum": "relative_small",
+        "role": "heldout",
+        "area_sqft": 2842.9450935020363,
+        "perimeter_ft": 249.53057597106041,
+        "rectangularity": 0.9981050684922136,
+        "compactness": 0.5737607004441238,
+        "pluto": {
+          "bbl": "4095200046.00000000",
+          "borough": "QN",
+          "block": "9520",
+          "lot": "46",
+          "cd": "410",
+          "bct2020": "4009800",
+          "version": "26v2",
+          "zonedist1": "R4-1",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2760",
+          "lotfront": "30.0000000",
+          "lotdepth": "92.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "2",
+          "bldgarea": "1992",
+          "residfar": "1.00000000000",
+          "easements": "0",
+          "latitude": "40.6866845",
+          "longitude": "-73.8279127",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

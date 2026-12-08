@@ -1,0 +1,1022 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.136190638013,
+                40.618215616322
+              ],
+              [
+                -74.135925431654,
+                40.618173740638
+              ],
+              [
+                -74.135953499847,
+                40.618070392789
+              ],
+              [
+                -74.13621868293,
+                40.618112351351
+              ],
+              [
+                -74.136190638013,
+                40.618215616322
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400001",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2889.9440989853847,
+        "perimeter_ft": 227.251305860107,
+        "rectangularity": 0.9994707783446402,
+        "compactness": 0.7032124177692648,
+        "pluto": {
+          "bbl": "5004400001.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "1",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "1136",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6181323",
+          "longitude": "-74.1360739",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135925431654,
+                40.618173740638
+              ],
+              [
+                -74.136190638013,
+                40.618215616322
+              ],
+              [
+                -74.136160728647,
+                40.618325745748
+              ],
+              [
+                -74.135895521869,
+                40.618283869995
+              ],
+              [
+                -74.135925431654,
+                40.618173740638
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400003",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3080.815327764687,
+        "perimeter_ft": 232.3283149866631,
+        "rectangularity": 0.9998635132700973,
+        "compactness": 0.7172511365951493,
+        "pluto": {
+          "bbl": "5004400003.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "3",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "1.5000000",
+          "unitsres": "1",
+          "bldgarea": "1140",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6182394",
+          "longitude": "-74.1360417",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135866699324,
+                40.618389997771
+              ],
+              [
+                -74.135873622379,
+                40.618364505232
+              ],
+              [
+                -74.135895521869,
+                40.618283869995
+              ],
+              [
+                -74.136160728647,
+                40.618325745748
+              ],
+              [
+                -74.136131905582,
+                40.618431872887
+              ],
+              [
+                -74.135866699324,
+                40.618389997771
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400005",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2968.8591039295775,
+        "perimeter_ft": 229.35020879741467,
+        "rectangularity": 0.9998679018280655,
+        "compactness": 0.7092529840384554,
+        "pluto": {
+          "bbl": "5004400005.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "5",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.7500000",
+          "unitsres": "1",
+          "bldgarea": "1868",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6183492",
+          "longitude": "-74.1360131",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.136131905582,
+                40.618431872887
+              ],
+              [
+                -74.13610270718,
+                40.618539386124
+              ],
+              [
+                -74.135837499591,
+                40.618497510941
+              ],
+              [
+                -74.135851849145,
+                40.618444676553
+              ],
+              [
+                -74.135866699324,
+                40.618389997771
+              ],
+              [
+                -74.136131905582,
+                40.618431872887
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400007",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3007.6206260583476,
+        "perimeter_ft": 230.38126572712434,
+        "rectangularity": 0.9998669771683948,
+        "compactness": 0.7120960858021061,
+        "pluto": {
+          "bbl": "5004400007.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "7",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "1.5000000",
+          "unitsres": "1",
+          "bldgarea": "1179",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6184563",
+          "longitude": "-74.1359845",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135808299765,
+                40.618605024806
+              ],
+              [
+                -74.135837499591,
+                40.618497510941
+              ],
+              [
+                -74.13610270718,
+                40.618539386124
+              ],
+              [
+                -74.136073507764,
+                40.618646900056
+              ],
+              [
+                -74.135808299765,
+                40.618605024806
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400009",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3007.64721102171,
+        "perimeter_ft": 230.38207049210513,
+        "rectangularity": 0.9998688426078706,
+        "compactness": 0.7120974051742263,
+        "pluto": {
+          "bbl": "5004400009.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "9",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "1045",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6185634",
+          "longitude": "-74.1359559",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135778850903,
+                40.618713460856
+              ],
+              [
+                -74.135793449491,
+                40.61865970358
+              ],
+              [
+                -74.135808299765,
+                40.618605024806
+              ],
+              [
+                -74.136073507764,
+                40.618646900056
+              ],
+              [
+                -74.136044057469,
+                40.618755336175
+              ],
+              [
+                -74.135778850903,
+                40.618713460856
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400011",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3033.436489442477,
+        "perimeter_ft": 231.06770080507053,
+        "rectangularity": 0.999865580660277,
+        "compactness": 0.7139475122595349,
+        "pluto": {
+          "bbl": "5004400011.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "11",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "1148",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6186705",
+          "longitude": "-74.1359273",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.13574952366,
+                40.618821440723
+              ],
+              [
+                -74.135778850903,
+                40.618713460856
+              ],
+              [
+                -74.136044057469,
+                40.618755336175
+              ],
+              [
+                -74.136014730637,
+                40.618863316109
+              ],
+              [
+                -74.13574952366,
+                40.618821440723
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400013",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3020.6665260860964,
+        "perimeter_ft": 230.72790392495867,
+        "rectangularity": 0.9998699188137986,
+        "compactness": 0.713037557007339,
+        "pluto": {
+          "bbl": "5004400013.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "13",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "1358",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6187776",
+          "longitude": "-74.1358987",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135512563589,
+                40.618671414748
+              ],
+              [
+                -74.135778850903,
+                40.618713460856
+              ],
+              [
+                -74.13574952366,
+                40.618821440723
+              ],
+              [
+                -74.135483596603,
+                40.618779451741
+              ],
+              [
+                -74.135512563589,
+                40.618671414748
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400017",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3030.9272910924356,
+        "perimeter_ft": 231.23880344473997,
+        "rectangularity": 0.9991940494213187,
+        "compactness": 0.7123016581984501,
+        "pluto": {
+          "bbl": "5004400017.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "17",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.5000000",
+          "unitsres": "1",
+          "bldgarea": "1240",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6187367",
+          "longitude": "-74.1356321",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135512563589,
+                40.618671414748
+              ],
+              [
+                -74.135526985276,
+                40.618617628905
+              ],
+              [
+                -74.135793449491,
+                40.61865970358
+              ],
+              [
+                -74.135778850903,
+                40.618713460856
+              ],
+              [
+                -74.135512563589,
+                40.618671414748
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400019",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 1510.457586818745,
+        "perimeter_ft": 191.04448760566862,
+        "rectangularity": 0.9995914128087662,
+        "compactness": 0.5200551204530514,
+        "pluto": {
+          "bbl": "5004400019.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "19",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "11",
+          "lotarea": "1500",
+          "lotfront": "20.0000000",
+          "lotdepth": "75.0000000",
+          "unitsres": "0",
+          "bldgarea": "0",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6186571",
+          "longitude": "-74.1356535",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135793449491,
+                40.61865970358
+              ],
+              [
+                -74.135526985276,
+                40.618617628905
+              ],
+              [
+                -74.13558466811,
+                40.618402489027
+              ],
+              [
+                -74.135851849145,
+                40.618444676553
+              ],
+              [
+                -74.135837499591,
+                40.618497510941
+              ],
+              [
+                -74.135808299765,
+                40.618605024806
+              ],
+              [
+                -74.135793449491,
+                40.61865970358
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400021",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 6051.904421123718,
+        "perimeter_ft": 311.2979823815857,
+        "rectangularity": 0.9984232513343225,
+        "compactness": 0.7847825048244927,
+        "pluto": {
+          "bbl": "5004400021.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "21",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "6000",
+          "lotfront": "80.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1650",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6185225",
+          "longitude": "-74.1356893",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135873622379,
+                40.618364505232
+              ],
+              [
+                -74.135866699324,
+                40.618389997771
+              ],
+              [
+                -74.135851849145,
+                40.618444676553
+              ],
+              [
+                -74.13558466811,
+                40.618402489027
+              ],
+              [
+                -74.135606175072,
+                40.61832227591
+              ],
+              [
+                -74.135873622379,
+                40.618364505232
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400024",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2260.568831491633,
+        "perimeter_ft": 211.2315228292137,
+        "rectangularity": 0.9994024088686058,
+        "compactness": 0.6366637739757565,
+        "pluto": {
+          "bbl": "5004400024.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "24",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "4500",
+          "lotfront": "60.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1748",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6183743",
+          "longitude": "-74.1357286",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135606175072,
+                40.61832227591
+              ],
+              [
+                -74.135627805526,
+                40.61824159818
+              ],
+              [
+                -74.135895521869,
+                40.618283869995
+              ],
+              [
+                -74.135873622379,
+                40.618364505232
+              ],
+              [
+                -74.135606175072,
+                40.61832227591
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400026",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2275.932196226055,
+        "perimeter_ft": 211.72877300421933,
+        "rectangularity": 0.9993991350732961,
+        "compactness": 0.6379834637252437,
+        "pluto": {
+          "bbl": "5004400026.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "26",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "2250",
+          "lotfront": "30.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "2.0000000",
+          "unitsres": "1",
+          "bldgarea": "1748",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6182947",
+          "longitude": "-74.1357500",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135627805526,
+                40.61824159818
+              ],
+              [
+                -74.135657347689,
+                40.618131411004
+              ],
+              [
+                -74.135925431654,
+                40.618173740638
+              ],
+              [
+                -74.135895521869,
+                40.618283869995
+              ],
+              [
+                -74.135627805526,
+                40.61824159818
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400027",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 3112.1036966503943,
+        "perimeter_ft": 233.8558009902629,
+        "rectangularity": 0.9991805336395382,
+        "compactness": 0.7151014005540519,
+        "pluto": {
+          "bbl": "5004400027.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "27",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "1.5000000",
+          "unitsres": "1",
+          "bldgarea": "1070",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6181986",
+          "longitude": "-74.1357751",
+          "irrlotcode": false,
+          "lottype": "5"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -74.135657347689,
+                40.618131411004
+              ],
+              [
+                -74.135685095098,
+                40.618027923066
+              ],
+              [
+                -74.135953499847,
+                40.618070392789
+              ],
+              [
+                -74.135925431654,
+                40.618173740638
+              ],
+              [
+                -74.135657347689,
+                40.618131411004
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "5004400029",
+        "block_key": "SI_440",
+        "borough": "SI",
+        "block": "440",
+        "stratum": "relative_small",
+        "role": "development",
+        "area_sqft": 2925.5674334440873,
+        "perimeter_ft": 229.0437412094617,
+        "rectangularity": 0.9988208339859855,
+        "compactness": 0.7007822921258842,
+        "pluto": {
+          "bbl": "5004400029.00000000",
+          "borough": "SI",
+          "block": "440",
+          "lot": "29",
+          "cd": "501",
+          "bct2020": "5019700",
+          "version": "26v2",
+          "zonedist1": "R2",
+          "splitzone": false,
+          "landuse": "1",
+          "lotarea": "3000",
+          "lotfront": "40.0000000",
+          "lotdepth": "75.0000000",
+          "numfloors": "1.0000000",
+          "unitsres": "1",
+          "bldgarea": "820",
+          "residfar": "0.75000000000",
+          "easements": "0",
+          "latitude": "40.6180915",
+          "longitude": "-74.1358073",
+          "irrlotcode": false,
+          "lottype": "3"
+        },
+        "data_flags": [],
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,6000 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.89822121229,
+                40.704959624136
+              ],
+              [
+                -73.898294457527,
+                40.704938434103
+              ],
+              [
+                -73.898415277148,
+                40.705179995259
+              ],
+              [
+                -73.898341999465,
+                40.705201121397
+              ],
+              [
+                -73.89822121229,
+                40.704959624136
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320001",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "1",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-52 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "CABELLO, NICOLAS",
+          "lotarea": "1800",
+          "bldgarea": "3600",
+          "comarea": "0",
+          "resarea": "3600",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "3.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "G",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "10320.00000",
+          "assesstot": "86760.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1910",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "2.00000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320001.00000000",
+          "tract2010": "585",
+          "xcoord": "1012442",
+          "ycoord": "196165",
+          "latitude": "40.7050594",
+          "longitude": "-73.8983192",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.898155350379,
+                40.704978678244
+              ],
+              [
+                -73.89822121229,
+                40.704959624136
+              ],
+              [
+                -73.898341999465,
+                40.705201121397
+              ],
+              [
+                -73.898276107893,
+                40.705220116524
+              ],
+              [
+                -73.898155350379,
+                40.704978678244
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320002",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "2",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-54 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "MULONE, ELEONORA FAILLA",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "43430.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320002.00000000",
+          "tract2010": "585",
+          "xcoord": "1012461",
+          "ycoord": "196173",
+          "latitude": "40.7050813",
+          "longitude": "-73.8982506",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.898205839641,
+                40.705240374639
+              ],
+              [
+                -73.898085113642,
+                40.704998998148
+              ],
+              [
+                -73.898155350379,
+                40.704978678244
+              ],
+              [
+                -73.898276107893,
+                40.705220116524
+              ],
+              [
+                -73.898205839641,
+                40.705240374639
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320003",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "3",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-56 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "HERNANDEZ, DIEGO",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320003.00000000",
+          "tract2010": "585",
+          "xcoord": "1012480",
+          "ycoord": "196180",
+          "latitude": "40.7051005",
+          "longitude": "-73.8981820",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.898085113642,
+                40.704998998148
+              ],
+              [
+                -73.898205839641,
+                40.705240374639
+              ],
+              [
+                -73.898142234227,
+                40.70525871121
+              ],
+              [
+                -73.898021536963,
+                40.705017390891
+              ],
+              [
+                -73.898085113642,
+                40.704998998148
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320004",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "4",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-58 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "NEISS CHARLES",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320004.00000000",
+          "tract2010": "585",
+          "xcoord": "1012499",
+          "ycoord": "196187",
+          "latitude": "40.7051196",
+          "longitude": "-73.8981135",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897951150501,
+                40.705037754145
+              ],
+              [
+                -73.898021536963,
+                40.705017390891
+              ],
+              [
+                -73.898142234227,
+                40.70525871121
+              ],
+              [
+                -73.898071817174,
+                40.705279011271
+              ],
+              [
+                -73.897951150501,
+                40.705037754145
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320005",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "5",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-60 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "EPPICH, HELMUT",
+          "lotarea": "1800",
+          "bldgarea": "2360",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "9660.00000",
+          "assesstot": "72660.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.31000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320005.00000000",
+          "tract2010": "585",
+          "xcoord": "1012517",
+          "ycoord": "196194",
+          "latitude": "40.7051388",
+          "longitude": "-73.8980485",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897885876852,
+                40.705056637874
+              ],
+              [
+                -73.897951150501,
+                40.705037754145
+              ],
+              [
+                -73.898071817174,
+                40.705279011271
+              ],
+              [
+                -73.898006514787,
+                40.705297838127
+              ],
+              [
+                -73.897885876852,
+                40.705056637874
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320006",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "6",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-62 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "THE BASIL A IMBURGIA REVOCABLE TRUST",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320006.00000000",
+          "tract2010": "585",
+          "xcoord": "1012536",
+          "ycoord": "196201",
+          "latitude": "40.7051579",
+          "longitude": "-73.8979800",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.89781638448,
+                40.705076741854
+              ],
+              [
+                -73.897885876852,
+                40.705056637874
+              ],
+              [
+                -73.898006514787,
+                40.705297838127
+              ],
+              [
+                -73.897936990901,
+                40.705317881021
+              ],
+              [
+                -73.89781638448,
+                40.705076741854
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320007",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "7",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-64 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "LAW, JENNIFER MARIA",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320007.00000000",
+          "tract2010": "585",
+          "xcoord": "1012555",
+          "ycoord": "196208",
+          "latitude": "40.7051771",
+          "longitude": "-73.8979114",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897753116179,
+                40.705095045485
+              ],
+              [
+                -73.89781638448,
+                40.705076741854
+              ],
+              [
+                -73.897936990901,
+                40.705317881021
+              ],
+              [
+                -73.89787369479,
+                40.70533612848
+              ],
+              [
+                -73.897753116179,
+                40.705095045485
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320008",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "8",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-66 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "HUANG, ZHEN",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320008.00000000",
+          "tract2010": "585",
+          "xcoord": "1012573",
+          "ycoord": "196215",
+          "latitude": "40.7051962",
+          "longitude": "-73.8978465",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897681775336,
+                40.705115684575
+              ],
+              [
+                -73.897753116179,
+                40.705095045485
+              ],
+              [
+                -73.89787369479,
+                40.70533612848
+              ],
+              [
+                -73.897802321508,
+                40.705356703673
+              ],
+              [
+                -73.897681775336,
+                40.705115684575
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320009",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "9",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-68 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "ROESCH, GERHARD C",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "86880.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320009.00000000",
+          "tract2010": "585",
+          "xcoord": "1012592",
+          "ycoord": "196222",
+          "latitude": "40.7052154",
+          "longitude": "-73.8977779",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897802321508,
+                40.705356703673
+              ],
+              [
+                -73.897736219015,
+                40.705375760137
+              ],
+              [
+                -73.897615702505,
+                40.705134799318
+              ],
+              [
+                -73.897681775336,
+                40.705115684575
+              ],
+              [
+                -73.897802321508,
+                40.705356703673
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320010",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "10",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-70 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "KULAKOWSKI, JERZY",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "43430.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320010.00000000",
+          "tract2010": "585",
+          "xcoord": "1012611",
+          "ycoord": "196230",
+          "latitude": "40.7052373",
+          "longitude": "-73.8977094",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897736219015,
+                40.705375760137
+              ],
+              [
+                -73.897667117114,
+                40.70539568098
+              ],
+              [
+                -73.897546631193,
+                40.705154781247
+              ],
+              [
+                -73.897615702505,
+                40.705134799318
+              ],
+              [
+                -73.897736219015,
+                40.705375760137
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320011",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "11",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-72 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "DABKOWSKI DARIUSZ",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320011.00000000",
+          "tract2010": "585",
+          "xcoord": "1012630",
+          "ycoord": "196237",
+          "latitude": "40.7052564",
+          "longitude": "-73.8976408",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897602181224,
+                40.705414401128
+              ],
+              [
+                -73.897481724037,
+                40.705173558971
+              ],
+              [
+                -73.897546631193,
+                40.705154781247
+              ],
+              [
+                -73.897667117114,
+                40.70539568098
+              ],
+              [
+                -73.897602181224,
+                40.705414401128
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320012",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "12",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-74 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "HENRY D RUBIO",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320012.00000000",
+          "tract2010": "585",
+          "xcoord": "1012648",
+          "ycoord": "196244",
+          "latitude": "40.7052756",
+          "longitude": "-73.8975758",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897532262659,
+                40.705434557257
+              ],
+              [
+                -73.897411836987,
+                40.705193776889
+              ],
+              [
+                -73.897481724037,
+                40.705173558971
+              ],
+              [
+                -73.897602181224,
+                40.705414401128
+              ],
+              [
+                -73.897532262659,
+                40.705434557257
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320013",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "13",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-76 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "BLOCK FAMILY TRUST DATED SEPTEMBER 23, 2 021",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320013.00000000",
+          "tract2010": "585",
+          "xcoord": "1012667",
+          "ycoord": "196251",
+          "latitude": "40.7052948",
+          "longitude": "-73.8975073",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897468279989,
+                40.705453002734
+              ],
+              [
+                -73.897347882128,
+                40.705212278538
+              ],
+              [
+                -73.897411836987,
+                40.705193776889
+              ],
+              [
+                -73.897532262659,
+                40.705434557257
+              ],
+              [
+                -73.897468279989,
+                40.705453002734
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320014",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "14",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-78 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "GRUDA, ALEKSANDER",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320014.00000000",
+          "tract2010": "585",
+          "xcoord": "1012686",
+          "ycoord": "196258",
+          "latitude": "40.7053139",
+          "longitude": "-73.8974387",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897397725812,
+                40.70547334161
+              ],
+              [
+                -73.897277360389,
+                40.705232679906
+              ],
+              [
+                -73.897347882128,
+                40.705212278538
+              ],
+              [
+                -73.897468279989,
+                40.705453002734
+              ],
+              [
+                -73.897397725812,
+                40.70547334161
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320015",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "15",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-80 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C3",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "GAO, XUEHAI",
+          "lotarea": "1800",
+          "bldgarea": "2200",
+          "comarea": "0",
+          "resarea": "2200",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "4",
+          "unitstotal": "4",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "69300.00000",
+          "assesstot": "286650.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.22000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320015.00000000",
+          "tract2010": "585",
+          "xcoord": "1012704",
+          "ycoord": "196265",
+          "latitude": "40.7053331",
+          "longitude": "-73.8973738",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897332557911,
+                40.705492128854
+              ],
+              [
+                -73.8972122203,
+                40.705251524725
+              ],
+              [
+                -73.897277360389,
+                40.705232679906
+              ],
+              [
+                -73.897397725812,
+                40.70547334161
+              ],
+              [
+                -73.897332557911,
+                40.705492128854
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320016",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "16",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-82 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "PEGGY GARCIA",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320016.00000000",
+          "tract2010": "585",
+          "xcoord": "1012723",
+          "ycoord": "196272",
+          "latitude": "40.7053522",
+          "longitude": "-73.8973052",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897141875836,
+                40.705271874874
+              ],
+              [
+                -73.8972122203,
+                40.705251524725
+              ],
+              [
+                -73.897332557911,
+                40.705492128854
+              ],
+              [
+                -73.897262181933,
+                40.705512416511
+              ],
+              [
+                -73.897141875836,
+                40.705271874874
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320017",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "17",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-84 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "6084 REALTY LLC",
+          "lotarea": "1800",
+          "bldgarea": "2360",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "9660.00000",
+          "assesstot": "72660.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.31000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320017.00000000",
+          "tract2010": "585",
+          "xcoord": "1012742",
+          "ycoord": "196279",
+          "latitude": "40.7053714",
+          "longitude": "-73.8972367",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897199402747,
+                40.705530514394
+              ],
+              [
+                -73.897079124458,
+                40.705290028227
+              ],
+              [
+                -73.897141875836,
+                40.705271874874
+              ],
+              [
+                -73.897262181933,
+                40.705512416511
+              ],
+              [
+                -73.897199402747,
+                40.705530514394
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320018",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "18",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-86 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "DE DIOS, GODOFREDO",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320018.00000000",
+          "tract2010": "585",
+          "xcoord": "1012760",
+          "ycoord": "196286",
+          "latitude": "40.7053905",
+          "longitude": "-73.8971717",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897007036818,
+                40.705310881948
+              ],
+              [
+                -73.897079124458,
+                40.705290028227
+              ],
+              [
+                -73.897199402747,
+                40.705530514394
+              ],
+              [
+                -73.897127282666,
+                40.705551304921
+              ],
+              [
+                -73.897007036818,
+                40.705310881948
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320019",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "19",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-88 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "AKRAB, REDA",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320019.00000000",
+          "tract2010": "585",
+          "xcoord": "1012779",
+          "ycoord": "196294",
+          "latitude": "40.7054124",
+          "longitude": "-73.8971032",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.89694329604,
+                40.705329322431
+              ],
+              [
+                -73.897007036818,
+                40.705310881948
+              ],
+              [
+                -73.897127282666,
+                40.705551304921
+              ],
+              [
+                -73.897063513156,
+                40.70556968853
+              ],
+              [
+                -73.89694329604,
+                40.705329322431
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320020",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "20",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-90 67 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C3",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "GJINI, ZEF",
+          "lotarea": "1800",
+          "bldgarea": "2200",
+          "comarea": "0",
+          "resarea": "2200",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "4",
+          "unitstotal": "4",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "69300.00000",
+          "assesstot": "286650.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.22000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320020.00000000",
+          "tract2010": "585",
+          "xcoord": "1012798",
+          "ycoord": "196301",
+          "latitude": "40.7054316",
+          "longitude": "-73.8970346",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.896962510395,
+                40.705533669738
+              ],
+              [
+                -73.896934306772,
+                40.705477279187
+              ],
+              [
+                -73.896908698035,
+                40.705426075883
+              ],
+              [
+                -73.896883473178,
+                40.705375640222
+              ],
+              [
+                -73.89687079725,
+                40.705350295151
+              ],
+              [
+                -73.89694329604,
+                40.705329322431
+              ],
+              [
+                -73.897063513156,
+                40.70556968853
+              ],
+              [
+                -73.896990981925,
+                40.705590597354
+              ],
+              [
+                -73.896962510395,
+                40.705533669738
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320021",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "21",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-92 67 AVENUE",
+          "zonedist1": "R5B",
+          "zonedist2": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": true,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "GJONI, FRANC",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1911",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320021.00000000",
+          "tract2010": "585",
+          "xcoord": "1012817",
+          "ycoord": "196308",
+          "latitude": "40.7054507",
+          "longitude": "-73.8969660",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.89663827088,
+                40.705627468072
+              ],
+              [
+                -73.896962510395,
+                40.705533669738
+              ],
+              [
+                -73.896990981925,
+                40.705590597354
+              ],
+              [
+                -73.896666550544,
+                40.70568412226
+              ],
+              [
+                -73.89663827088,
+                40.705627468072
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320022",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "22",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "67-06 FRESH POND ROAD",
+          "zonedist1": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "S9",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "DI GIOVANNA, CATHERINE",
+          "lotarea": "1848",
+          "bldgarea": "3600",
+          "comarea": "1188",
+          "resarea": "2412",
+          "officearea": "0",
+          "retailarea": "1188",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "4",
+          "lotfront": "20.0000000",
+          "lotdepth": "92.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "48600.00000",
+          "assesstot": "493200.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1931",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.95000000000",
+          "residfar": "2.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.40000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320022.00000000",
+          "tract2010": "585",
+          "xcoord": "1012859",
+          "ycoord": "196362",
+          "latitude": "40.7055988",
+          "longitude": "-73.8968143",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.896934306772,
+                40.705477279187
+              ],
+              [
+                -73.896962510395,
+                40.705533669738
+              ],
+              [
+                -73.89663827088,
+                40.705627468072
+              ],
+              [
+                -73.896610116449,
+                40.705571063433
+              ],
+              [
+                -73.896934306772,
+                40.705477279187
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320023",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "23",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "67-08 FRESH POND ROAD",
+          "zonedist1": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "S4",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "67-08 REALTY, LLC",
+          "lotarea": "1839",
+          "bldgarea": "3600",
+          "comarea": "1200",
+          "resarea": "2400",
+          "officearea": "0",
+          "retailarea": "1200",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "unitstotal": "5",
+          "lotfront": "20.0000000",
+          "lotdepth": "91.7500000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "33750.00000",
+          "assesstot": "471150.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1931",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.96000000000",
+          "residfar": "2.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.40000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320023.00000000",
+          "tract2010": "585",
+          "xcoord": "1012867",
+          "ycoord": "196342",
+          "latitude": "40.7055439",
+          "longitude": "-73.8967856",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.896908698035,
+                40.705426075883
+              ],
+              [
+                -73.896934306772,
+                40.705477279187
+              ],
+              [
+                -73.896610116449,
+                40.705571063433
+              ],
+              [
+                -73.896584551342,
+                40.705519847449
+              ],
+              [
+                -73.896908698035,
+                40.705426075883
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320024",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "24",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "67-10 FRESH POND ROAD",
+          "zonedist1": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "S2",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "6710 FRESH POND ROAD LLC",
+          "lotarea": "1836",
+          "bldgarea": "3600",
+          "comarea": "1188",
+          "resarea": "2412",
+          "officearea": "0",
+          "retailarea": "1188",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "91.6700000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "15120.00000",
+          "assesstot": "82440.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1931",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.96000000000",
+          "residfar": "2.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.40000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320024.00000000",
+          "tract2010": "585",
+          "xcoord": "1012874",
+          "ycoord": "196322",
+          "latitude": "40.7054890",
+          "longitude": "-73.8967604",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.896559371032,
+                40.705469399812
+              ],
+              [
+                -73.896883473178,
+                40.705375640222
+              ],
+              [
+                -73.896908698035,
+                40.705426075883
+              ],
+              [
+                -73.896584551342,
+                40.705519847449
+              ],
+              [
+                -73.896559371032,
+                40.705469399812
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320025",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "25",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "67-12 FRESH POND ROAD",
+          "zonedist1": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "S4",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "LEONARD J GANGI",
+          "lotarea": "1836",
+          "bldgarea": "3600",
+          "comarea": "1200",
+          "resarea": "2400",
+          "officearea": "0",
+          "retailarea": "1200",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "4",
+          "unitstotal": "5",
+          "lotfront": "20.0000000",
+          "lotdepth": "91.6700000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "125100.00000",
+          "assesstot": "471150.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1930",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.96000000000",
+          "residfar": "2.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.40000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320025.00000000",
+          "tract2010": "585",
+          "xcoord": "1012881",
+          "ycoord": "196303",
+          "latitude": "40.7054368",
+          "longitude": "-73.8967352",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.896534480701,
+                40.705419537043
+              ],
+              [
+                -73.896858541993,
+                40.705325790134
+              ],
+              [
+                -73.89687079725,
+                40.705350295151
+              ],
+              [
+                -73.896883473178,
+                40.705375640222
+              ],
+              [
+                -73.896559371032,
+                40.705469399812
+              ],
+              [
+                -73.896534480701,
+                40.705419537043
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320026",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "26",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "67-14 FRESH POND ROAD",
+          "zonedist1": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "S2",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "HJCE REALTY LLC",
+          "lotarea": "1836",
+          "bldgarea": "3600",
+          "comarea": "1188",
+          "resarea": "2412",
+          "officearea": "0",
+          "retailarea": "1188",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "91.5800000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "15120.00000",
+          "assesstot": "82440.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1931",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.96000000000",
+          "residfar": "2.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.40000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320026.00000000",
+          "tract2010": "585",
+          "xcoord": "1012888",
+          "ycoord": "196285",
+          "latitude": "40.7053874",
+          "longitude": "-73.8967101",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.8968315232,
+                40.705271768584
+              ],
+              [
+                -73.896858541993,
+                40.705325790134
+              ],
+              [
+                -73.896534480701,
+                40.705419537043
+              ],
+              [
+                -73.896507470583,
+                40.705365424781
+              ],
+              [
+                -73.8968315232,
+                40.705271768584
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320027",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "27",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "67-16 FRESH POND ROAD",
+          "zonedist1": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "S2",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "ADDEO, JR., MICHAEL",
+          "lotarea": "1835",
+          "bldgarea": "3600",
+          "comarea": "1188",
+          "resarea": "2412",
+          "officearea": "0",
+          "retailarea": "1188",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "91.5000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "15120.00000",
+          "assesstot": "82440.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1931",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.96000000000",
+          "residfar": "2.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.40000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320027.00000000",
+          "tract2010": "585",
+          "xcoord": "1012895",
+          "ycoord": "196266",
+          "latitude": "40.7053352",
+          "longitude": "-73.8966849",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.896806265322,
+                40.705221266825
+              ],
+              [
+                -73.8968315232,
+                40.705271768584
+              ],
+              [
+                -73.896507470583,
+                40.705365424781
+              ],
+              [
+                -73.896482230557,
+                40.705314859026
+              ],
+              [
+                -73.896806265322,
+                40.705221266825
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320028",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "28",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "67-18 FRESH POND ROAD",
+          "zonedist1": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "S2",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "ADDEO, SR., CRAIG",
+          "lotarea": "1830",
+          "bldgarea": "3600",
+          "comarea": "1188",
+          "resarea": "2412",
+          "officearea": "0",
+          "retailarea": "1188",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "91.5000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "15120.00000",
+          "assesstot": "82440.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1931",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.97000000000",
+          "residfar": "2.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.40000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320028.00000000",
+          "tract2010": "585",
+          "xcoord": "1012903",
+          "ycoord": "196247",
+          "latitude": "40.7052830",
+          "longitude": "-73.8966561",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.89677966175,
+                40.705168073367
+              ],
+              [
+                -73.896806265322,
+                40.705221266825
+              ],
+              [
+                -73.896482230557,
+                40.705314859026
+              ],
+              [
+                -73.89645573598,
+                40.705261780828
+              ],
+              [
+                -73.89677966175,
+                40.705168073367
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320029",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "29",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "67-20 FRESH POND ROAD",
+          "zonedist1": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "S2",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "BALDASSARE BERTOLINO",
+          "lotarea": "1828",
+          "bldgarea": "3600",
+          "comarea": "1188",
+          "resarea": "2412",
+          "officearea": "0",
+          "retailarea": "1188",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "91.4200000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "15120.00000",
+          "assesstot": "82440.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1931",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.97000000000",
+          "residfar": "2.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.40000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320029.00000000",
+          "tract2010": "585",
+          "xcoord": "1012910",
+          "ycoord": "196228",
+          "latitude": "40.7052308",
+          "longitude": "-73.8966310",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.89645573598,
+                40.705261780828
+              ],
+              [
+                -73.896428164509,
+                40.705206543785
+              ],
+              [
+                -73.896752042016,
+                40.705112849708
+              ],
+              [
+                -73.89677966175,
+                40.705168073367
+              ],
+              [
+                -73.89645573598,
+                40.705261780828
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320030",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "30",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "67-22 FRESH POND ROAD",
+          "zonedist1": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": false,
+          "bldgclass": "S2",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "67-22 FRESH POND ROAD LLC",
+          "lotarea": "1827",
+          "bldgarea": "3600",
+          "comarea": "1188",
+          "resarea": "2412",
+          "officearea": "0",
+          "retailarea": "1188",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "91.3300000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "EG",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "0",
+          "assessland": "15120.00000",
+          "assesstot": "82440.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1931",
+          "yearalter1": "2015",
+          "yearalter2": "0",
+          "builtfar": "1.97000000000",
+          "residfar": "2.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.40000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320030.00000000",
+          "tract2010": "585",
+          "xcoord": "1012917",
+          "ycoord": "196209",
+          "latitude": "40.7051787",
+          "longitude": "-73.8966058",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.896858541993,
+                40.705325790134
+              ],
+              [
+                -73.8968315232,
+                40.705271768584
+              ],
+              [
+                -73.896806265322,
+                40.705221266825
+              ],
+              [
+                -73.89677966175,
+                40.705168073367
+              ],
+              [
+                -73.896752042016,
+                40.705112849708
+              ],
+              [
+                -73.896824541508,
+                40.705091877064
+              ],
+              [
+                -73.89694329604,
+                40.705329322431
+              ],
+              [
+                -73.89687079725,
+                40.705350295151
+              ],
+              [
+                -73.896858541993,
+                40.705325790134
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320032",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "32",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-89 68 AVENUE",
+          "zonedist1": "R5B",
+          "zonedist2": "R6B",
+          "overlay1": "C1-4",
+          "splitzone": true,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "LASALA, ANTONINO",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "12480.00000",
+          "assesstot": "86880.00000",
+          "exempttot": "4130.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320032.00000000",
+          "tract2010": "585",
+          "xcoord": "1012850",
+          "ycoord": "196221",
+          "latitude": "40.7052118",
+          "longitude": "-73.8968474",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.896824541508,
+                40.705091877064
+              ],
+              [
+                -73.896888281167,
+                40.705073437347
+              ],
+              [
+                -73.897007036818,
+                40.705310881948
+              ],
+              [
+                -73.89694329604,
+                40.705329322431
+              ],
+              [
+                -73.896824541508,
+                40.705091877064
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320033",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "33",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-87 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "GASPARE AND ANTONINA PIPITONE IRREVOCABL E INTER",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320033.00000000",
+          "tract2010": "585",
+          "xcoord": "1012831",
+          "ycoord": "196214",
+          "latitude": "40.7051927",
+          "longitude": "-73.8969159",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.896888281167,
+                40.705073437347
+              ],
+              [
+                -73.896960369512,
+                40.705052582998
+              ],
+              [
+                -73.897079124458,
+                40.705290028227
+              ],
+              [
+                -73.897007036818,
+                40.705310881948
+              ],
+              [
+                -73.896888281167,
+                40.705073437347
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320034",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "34",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-85 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "DEMIROVIC, SYLEJMAN",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320034.00000000",
+          "tract2010": "585",
+          "xcoord": "1012812",
+          "ycoord": "196206",
+          "latitude": "40.7051708",
+          "longitude": "-73.8969845",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897023119775,
+                40.705034429709
+              ],
+              [
+                -73.897141875836,
+                40.705271874874
+              ],
+              [
+                -73.897079124458,
+                40.705290028227
+              ],
+              [
+                -73.896960369512,
+                40.705052582998
+              ],
+              [
+                -73.897023119775,
+                40.705034429709
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320035",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "35",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-83 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "ALINA BRYS",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320035.00000000",
+          "tract2010": "585",
+          "xcoord": "1012793",
+          "ycoord": "196199",
+          "latitude": "40.7051516",
+          "longitude": "-73.8970531",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.8972122203,
+                40.705251524725
+              ],
+              [
+                -73.897141875836,
+                40.705271874874
+              ],
+              [
+                -73.897023119775,
+                40.705034429709
+              ],
+              [
+                -73.897093464948,
+                40.705014079633
+              ],
+              [
+                -73.8972122203,
+                40.705251524725
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320036",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "36",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-81 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "KISIELSKI, SANDRA",
+          "lotarea": "1800",
+          "bldgarea": "2360",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "9660.00000",
+          "assesstot": "72660.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.31000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320036.00000000",
+          "tract2010": "585",
+          "xcoord": "1012775",
+          "ycoord": "196192",
+          "latitude": "40.7051325",
+          "longitude": "-73.8971180",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897158603914,
+                40.704995235582
+              ],
+              [
+                -73.897277360389,
+                40.705232679906
+              ],
+              [
+                -73.8972122203,
+                40.705251524725
+              ],
+              [
+                -73.897093464948,
+                40.705014079633
+              ],
+              [
+                -73.897158603914,
+                40.704995235582
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320037",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "37",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-79 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "PYO, GENE CALVIN",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "88560.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320037.00000000",
+          "tract2010": "585",
+          "xcoord": "1012756",
+          "ycoord": "196185",
+          "latitude": "40.7051133",
+          "longitude": "-73.8971866",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897229126363,
+                40.704974833584
+              ],
+              [
+                -73.897347882128,
+                40.705212278538
+              ],
+              [
+                -73.897277360389,
+                40.705232679906
+              ],
+              [
+                -73.897158603914,
+                40.704995235582
+              ],
+              [
+                -73.897229126363,
+                40.704974833584
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320038",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "38",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-77 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "ROMAN URBAN",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320038.00000000",
+          "tract2010": "585",
+          "xcoord": "1012737",
+          "ycoord": "196178",
+          "latitude": "40.7050942",
+          "longitude": "-73.8972551",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897347882128,
+                40.705212278538
+              ],
+              [
+                -73.897229126363,
+                40.704974833584
+              ],
+              [
+                -73.897293080104,
+                40.704956332
+              ],
+              [
+                -73.897411836987,
+                40.705193776889
+              ],
+              [
+                -73.897347882128,
+                40.705212278538
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320039",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "39",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-75 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B9",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "VERONICA A. ARCHUL",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "86880.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320039.00000000",
+          "tract2010": "585",
+          "xcoord": "1012719",
+          "ycoord": "196171",
+          "latitude": "40.7050750",
+          "longitude": "-73.8973201",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897411836987,
+                40.705193776889
+              ],
+              [
+                -73.897293080104,
+                40.704956332
+              ],
+              [
+                -73.897362966941,
+                40.704936114153
+              ],
+              [
+                -73.897481724037,
+                40.705173558971
+              ],
+              [
+                -73.897411836987,
+                40.705193776889
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320040",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "40",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-73 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "MATOVIC, MILAN",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320040.00000000",
+          "tract2010": "585",
+          "xcoord": "1012700",
+          "ycoord": "196164",
+          "latitude": "40.7050559",
+          "longitude": "-73.8973886",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897546631193,
+                40.705154781247
+              ],
+              [
+                -73.897481724037,
+                40.705173558971
+              ],
+              [
+                -73.897362966941,
+                40.704936114153
+              ],
+              [
+                -73.897427873899,
+                40.704917336496
+              ],
+              [
+                -73.897546631193,
+                40.705154781247
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320041",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "41",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-71 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "QUIJIJE, RAMON",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320041.00000000",
+          "tract2010": "585",
+          "xcoord": "1012682",
+          "ycoord": "196157",
+          "latitude": "40.7050367",
+          "longitude": "-73.8974536",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897427873899,
+                40.704917336496
+              ],
+              [
+                -73.897496945,
+                40.704897354637
+              ],
+              [
+                -73.897615702505,
+                40.705134799318
+              ],
+              [
+                -73.897546631193,
+                40.705154781247
+              ],
+              [
+                -73.897427873899,
+                40.704917336496
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320042",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "42",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-69 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "SING CHEU, CHI",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "86880.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320042.00000000",
+          "tract2010": "585",
+          "xcoord": "1012663",
+          "ycoord": "196150",
+          "latitude": "40.7050175",
+          "longitude": "-73.8975221",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897496945,
+                40.704897354637
+              ],
+              [
+                -73.897563016707,
+                40.704878239961
+              ],
+              [
+                -73.897681775336,
+                40.705115684575
+              ],
+              [
+                -73.897615702505,
+                40.705134799318
+              ],
+              [
+                -73.897496945,
+                40.704897354637
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320043",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "43",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-67 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "SALVATORE MILITO",
+          "lotarea": "1800",
+          "bldgarea": "2360",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "9840.00000",
+          "assesstot": "69660.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.31000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320043.00000000",
+          "tract2010": "585",
+          "xcoord": "1012644",
+          "ycoord": "196142",
+          "latitude": "40.7049956",
+          "longitude": "-73.8975907",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897563016707,
+                40.704878239961
+              ],
+              [
+                -73.897634359179,
+                40.704857600946
+              ],
+              [
+                -73.897753116179,
+                40.705095045485
+              ],
+              [
+                -73.897681775336,
+                40.705115684575
+              ],
+              [
+                -73.897563016707,
+                40.704878239961
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320044",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "44",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-65 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "ZUBA, ZDZISLAW",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320044.00000000",
+          "tract2010": "585",
+          "xcoord": "1012625",
+          "ycoord": "196135",
+          "latitude": "40.7049765",
+          "longitude": "-73.8976593",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897753116179,
+                40.705095045485
+              ],
+              [
+                -73.897634359179,
+                40.704857600946
+              ],
+              [
+                -73.897697626363,
+                40.704839298082
+              ],
+              [
+                -73.89781638448,
+                40.705076741854
+              ],
+              [
+                -73.897753116179,
+                40.705095045485
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320045",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "45",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-63 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "LIVOTI,CALOGERO",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320045.00000000",
+          "tract2010": "585",
+          "xcoord": "1012607",
+          "ycoord": "196128",
+          "latitude": "40.7049573",
+          "longitude": "-73.8977242",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897767118524,
+                40.704819193469
+              ],
+              [
+                -73.897885876852,
+                40.705056637874
+              ],
+              [
+                -73.89781638448,
+                40.705076741854
+              ],
+              [
+                -73.897697626363,
+                40.704839298082
+              ],
+              [
+                -73.897767118524,
+                40.704819193469
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320046",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "46",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-61 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "JEANETTE TROCHE",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320046.00000000",
+          "tract2010": "585",
+          "xcoord": "1012588",
+          "ycoord": "196121",
+          "latitude": "40.7049382",
+          "longitude": "-73.8977928",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897951150501,
+                40.705037754145
+              ],
+              [
+                -73.897885876852,
+                40.705056637874
+              ],
+              [
+                -73.897767118524,
+                40.704819193469
+              ],
+              [
+                -73.897832392898,
+                40.704800309808
+              ],
+              [
+                -73.897951150501,
+                40.705037754145
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320047",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "47",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-59 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "TINOCO, DIEGO",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320047.00000000",
+          "tract2010": "585",
+          "xcoord": "1012569",
+          "ycoord": "196114",
+          "latitude": "40.7049190",
+          "longitude": "-73.8978613",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.898021536963,
+                40.705017390891
+              ],
+              [
+                -73.897951150501,
+                40.705037754145
+              ],
+              [
+                -73.897832392898,
+                40.704800309808
+              ],
+              [
+                -73.897902778221,
+                40.704779947328
+              ],
+              [
+                -73.898021536963,
+                40.705017390891
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320048",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "48",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-57 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "CHOY, YUAT PENG",
+          "lotarea": "1800",
+          "bldgarea": "2360",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "9660.00000",
+          "assesstot": "72660.00000",
+          "exempttot": "1400.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.31000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320048.00000000",
+          "tract2010": "585",
+          "xcoord": "1012551",
+          "ycoord": "196107",
+          "latitude": "40.7048999",
+          "longitude": "-73.8979263",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.897966354707,
+                40.70476155465
+              ],
+              [
+                -73.898085113642,
+                40.704998998148
+              ],
+              [
+                -73.898021536963,
+                40.705017390891
+              ],
+              [
+                -73.897902778221,
+                40.704779947328
+              ],
+              [
+                -73.897966354707,
+                40.70476155465
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320049",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "49",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-55 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "BRAVO, LAURA",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "78600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320049.00000000",
+          "tract2010": "585",
+          "xcoord": "1012532",
+          "ycoord": "196100",
+          "latitude": "40.7048807",
+          "longitude": "-73.8979948",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.898036592152,
+                40.704741234819
+              ],
+              [
+                -73.898155350379,
+                40.704978678244
+              ],
+              [
+                -73.898085113642,
+                40.704998998148
+              ],
+              [
+                -73.897966354707,
+                40.70476155465
+              ],
+              [
+                -73.898036592152,
+                40.704741234819
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320050",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "50",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-53 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "NADOLNA, JOLANTA",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "9840.00000",
+          "assesstot": "75480.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320050.00000000",
+          "tract2010": "585",
+          "xcoord": "1012514",
+          "ycoord": "196093",
+          "latitude": "40.7048616",
+          "longitude": "-73.8980598",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.898036592152,
+                40.704741234819
+              ],
+              [
+                -73.898102453864,
+                40.704722180778
+              ],
+              [
+                -73.89822121229,
+                40.704959624136
+              ],
+              [
+                -73.898155350379,
+                40.704978678244
+              ],
+              [
+                -73.898036592152,
+                40.704741234819
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320051",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "51",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-51 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "C0",
+          "landuse": "2",
+          "easements": "0",
+          "ownername": "BONO, AS TRUSTEE, ANTONELA",
+          "lotarea": "1800",
+          "bldgarea": "3540",
+          "comarea": "0",
+          "resarea": "2360",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "2.0000000",
+          "unitsres": "3",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "8880.00000",
+          "assesstot": "75480.00000",
+          "exempttot": "41870.00000",
+          "yearbuilt": "1909",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "1.97000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320051.00000000",
+          "tract2010": "585",
+          "xcoord": "1012495",
+          "ycoord": "196085",
+          "latitude": "40.7048397",
+          "longitude": "-73.8981283",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "dcpedited": "t",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.898102453864,
+                40.704722180778
+              ],
+              [
+                -73.898175697956,
+                40.704700989414
+              ],
+              [
+                -73.898294457527,
+                40.704938434103
+              ],
+              [
+                -73.89822121229,
+                40.704959624136
+              ],
+              [
+                -73.898102453864,
+                40.704722180778
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "4035320052",
+        "pluto": {
+          "borough": "QN",
+          "block": "3532",
+          "lot": "52",
+          "cd": "405",
+          "ct2010": "585",
+          "cb2010": "1001",
+          "schooldist": "24",
+          "council": "30",
+          "zipcode": "11385",
+          "firecomp": "L135",
+          "policeprct": "104",
+          "healtharea": "2300",
+          "sanitboro": "4",
+          "sanitsub": "2D",
+          "address": "60-49 68 AVENUE",
+          "zonedist1": "R5B",
+          "splitzone": false,
+          "bldgclass": "S2",
+          "landuse": "4",
+          "easements": "0",
+          "ownername": "CASCIO NICOLOSI, AS TRUSTEE, JOSEPHINE",
+          "lotarea": "1802",
+          "bldgarea": "4200",
+          "comarea": "1800",
+          "resarea": "2400",
+          "officearea": "0",
+          "retailarea": "1800",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "3",
+          "lotfront": "20.0000000",
+          "lotdepth": "90.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "60.0000000",
+          "ext": "EG",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "0",
+          "assessland": "14520.00000",
+          "assesstot": "69480.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1930",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "histdist": "Central Ridgewood Historic District",
+          "builtfar": "2.33000000000",
+          "residfar": "1.50000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "2.00000000000",
+          "affresfar": "2.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "4",
+          "bbl": "4035320052.00000000",
+          "tract2010": "585",
+          "xcoord": "1012475",
+          "ycoord": "196078",
+          "latitude": "40.7048205",
+          "longitude": "-73.8982005",
+          "zonemap": "13d",
+          "sanborn": "403 067",
+          "taxmap": "41804",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "5",
+          "healthcenterdistrict": "46",
+          "bct2020": "4058500",
+          "bctcb2020": "40585001001",
+          "transitzone": "Outer Transit Zone"
+        },
+        "stratum": "relative_small",
+        "role": "policy_holdout_v1",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

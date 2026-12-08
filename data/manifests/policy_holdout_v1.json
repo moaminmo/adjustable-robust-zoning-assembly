@@ -1,0 +1,562 @@
+{
+  "selection_sha256": "a5e4b178226d6cf128fa2b764605101caa79f00ccfbde3a6c98e4321c6b6ecf3",
+  "sources": [
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27MN%27+AND+block%3D468&%24order=bbl&%24limit=2000",
+      "file": "pluto_MN_468_088a70fed1d753f9d16d.json",
+      "retrieved_utc": "2026-10-26T18:49:51.324025+00:00",
+      "sha256": "dd7154c9d2b843310d8ae054ce095e71065d7f81e12c86afb3d1709feff081dc",
+      "bytes": 51208,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNrTjdPaHV0d29DNGdRaWVIamZtTFhkLWNBMGM---gzipn5eKXBKg97ch0spFDshuQRcnAMg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%271%27+AND+block%3D468&%24order=bbl&%24limit=2000",
+      "file": "tax_MN_468_21f919510b6f60846acd.json",
+      "retrieved_utc": "2026-10-26T18:49:54.367262+00:00",
+      "sha256": "de0c86fe8a90ff6e9cbf255b5413e68e99c9f26304f890ffbea0947cc254733a",
+      "bytes": 13274,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2QTRwX2VrcGdRNnAxV3JrWHd3TnVDMUVjMGY0---gzipB8M_E8lrpxSiu1dVm6aOYCKO5bA--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27MN%27+AND+block%3D2120&%24order=bbl&%24limit=2000",
+      "file": "pluto_MN_2120_f66c4f56edb8e77b51fd.json",
+      "retrieved_utc": "2026-10-26T18:49:51.655365+00:00",
+      "sha256": "602d4769706f078ba73273cf8a26cef9d87a410372a5903baa95faeedd19df0d",
+      "bytes": 59860,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTMzZXBHbV9XSnFYVzRnYTUycWJwcnVCalFZUVE---gzipEGJg-uYX1gWg-pQbeP00n0Jm6dg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%271%27+AND+block%3D2120&%24order=bbl&%24limit=2000",
+      "file": "tax_MN_2120_67a417d5e83fed56b4da.json",
+      "retrieved_utc": "2026-10-26T18:50:01.663852+00:00",
+      "sha256": "c0d7cf55d451e1f7dce0e9084c880857ca36e6c38de58f6a0944b8c7004eaba4",
+      "bytes": 16274,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2TWF1VUJYQmcwZ3pzQ3g2cER6cWc0SzVsRlFz---gzipGT0I1RGj7yNQ7psSjJ6cMoi4cSU--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27MN%27+AND+block%3D1235&%24order=bbl&%24limit=2000",
+      "file": "pluto_MN_1235_e4da558ef5d25207302b.json",
+      "retrieved_utc": "2026-10-26T18:50:13.654138+00:00",
+      "sha256": "7d297ebd5eee8a1b2024fa3c322232edf3bd4bf6f4e32f79199235962ea47d51",
+      "bytes": 36689,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNybmxEUDdabFNSMTBLZGhXQVQ5T2JMMWo1UEE---gziqHlNycwq_YqWryYNjH-URBpIZNug--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%271%27+AND+block%3D1235&%24order=bbl&%24limit=2000",
+      "file": "tax_MN_1235_7bc090ab3a998be20973.json",
+      "retrieved_utc": "2026-10-26T18:50:01.362389+00:00",
+      "sha256": "3d2f90fcd3e657f22564e8693da3abc9e384571a2fe2e40a684993f2d4b79718",
+      "bytes": 9957,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2cVNjR1R4Z2JDSUN4OXNjelVpVkswMl9nUDNz---gzippJxIaFnz9DVJWzSxhaozu-8RaHA--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27BX%27+AND+block%3D2656&%24order=bbl&%24limit=2000",
+      "file": "pluto_BX_2656_c7cf80cf00e0ae54a097.json",
+      "retrieved_utc": "2026-10-26T18:50:53.712652+00:00",
+      "sha256": "c32da5d591dd8a26f6b385484ea3deced612a2ba992a56a01242caff804f1cce",
+      "bytes": 24240,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNvRjRlaHphY25PZ0Q5bm11ZkktOW4xVzU0em8---gzio5iTVuf4muw6tk5jDctdC7kLiD1Q--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%272%27+AND+block%3D2656&%24order=bbl&%24limit=2000",
+      "file": "tax_BX_2656_6113005cce856aa37a7d.json",
+      "retrieved_utc": "2026-10-26T18:50:15.061289+00:00",
+      "sha256": "a053bc91a346f868b36219af4e4a9f46078a9da61c03bb35c8f999098bb005b1",
+      "bytes": 6506,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2Sk1UeWtpTnh1d3Bkd3F3Y0VTUm1RWEtlVHQ0---gzip8WYm9z3nlZl5SBJHoymklhkZbMM--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27BX%27+AND+block%3D3381&%24order=bbl&%24limit=2000",
+      "file": "pluto_BX_3381_3e637b3d0dffa8e49c25.json",
+      "retrieved_utc": "2026-10-26T18:50:19.192959+00:00",
+      "sha256": "a9e108a18e577000857f6b6d983f28441c0a3451e79df806177ea500f63d20b8",
+      "bytes": 39722,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNtU2ViZjl3blhld0JEWjZRd2ZvMFhFRXllbG8---gzip6D6u0dZxmOb_r0pn16mo4S7MKsA--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%272%27+AND+block%3D3381&%24order=bbl&%24limit=2000",
+      "file": "tax_BX_3381_4ba84367020935e0075c.json",
+      "retrieved_utc": "2026-10-26T18:50:25.746948+00:00",
+      "sha256": "b3274f18dad7f931bb6c29f7f7d8fc2cb218a91b3a92044252b4d8b62892d1dd",
+      "bytes": 10498,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2R3lVZUFNYnhGOFJmYTBYczRWcHE0ZXhuTE5Z---gzipNHd4weX19p1nGlrwvc2vzs_ExDM--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27BX%27+AND+block%3D4417&%24order=bbl&%24limit=2000",
+      "file": "pluto_BX_4417_614b038e77716a3031d4.json",
+      "retrieved_utc": "2026-10-26T18:50:57.373344+00:00",
+      "sha256": "fbe44aea70c7722e463e5d4b9aa4344e4fdda65f438ab603b0c16d68fbd4cea5",
+      "bytes": 32536,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNFVG9fWGk4RjBxTnVOTlAtQXZMZ1pUUzZQTHc---gziru9bQar-VIz8p0C-o2ZlXIIoRPgA--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%272%27+AND+block%3D4417&%24order=bbl&%24limit=2000",
+      "file": "tax_BX_4417_494f2cba3a45e709be00.json",
+      "retrieved_utc": "2026-10-26T18:50:37.684779+00:00",
+      "sha256": "fcb442c772433a5ebaf8f83f04bd1294dfff589cbc9b1a4515f2e8bc77b0bdc1",
+      "bytes": 8726,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2UmVkaE5rZUdYbU1GaDMyMi1iMTlkZWhoVVpR---gzipxq6BTJFTcm0d0xZzmXG2CljJ-kA--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27BK%27+AND+block%3D7361&%24order=bbl&%24limit=2000",
+      "file": "pluto_BK_7361_a380b175031a4ae2b7be.json",
+      "retrieved_utc": "2026-10-26T18:50:54.558124+00:00",
+      "sha256": "0c76b8275da267b9409af5d8a2f799558a8f0aaaea462272c76a72fd47386526",
+      "bytes": 93715,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNueG9DLUEwbGZkUkZDT1dEMkt4eG1uMkRReGc---gzioyWFIYeR0YdlSd1D3aF0q7ZS4AMw--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%273%27+AND+block%3D7361&%24order=bbl&%24limit=2000",
+      "file": "tax_BK_7361_96734182816ddbd0fbed.json",
+      "retrieved_utc": "2026-10-26T18:51:09.579327+00:00",
+      "sha256": "b3d5107c517cebcebed812581b56784f871890ee919a4d923f445a99540114bd",
+      "bytes": 28321,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2RzhQanUydmxXLVVycXBuYWt5a3lqVU9Rb2Fr---gzipfmWCMGVmzvZqCCC5h_8p9UOtN2k--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27BK%27+AND+block%3D4748&%24order=bbl&%24limit=2000",
+      "file": "pluto_BK_4748_c97b1a208a7ea3147fc6.json",
+      "retrieved_utc": "2026-10-26T18:51:01.507021+00:00",
+      "sha256": "0a926c2a245f6facc39e416998d560a84196a65a5d36a47ca4d414cbb5829349",
+      "bytes": 81943,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNmQko3UEtjZUFISVVZUlBxcGpIeUtUZS1TeTg---gziraQeLQIGVmhN-dUigha08tKLsoLw--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%273%27+AND+block%3D4748&%24order=bbl&%24limit=2000",
+      "file": "tax_BK_4748_d17f9134ddcc661b2b10.json",
+      "retrieved_utc": "2026-10-26T18:51:07.198581+00:00",
+      "sha256": "f40d74d0e298b343ed5be9ba2e1ab8b83cbb09828d9f8c63201ad637cdadfb31",
+      "bytes": 22933,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2aHZzVlVqWFVvanB3azJtS0RpTE9HTXpVbkdN---gzipMct9WtiQhVwbJqBdtI_He2Ed1g0--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27BK%27+AND+block%3D2027&%24order=bbl&%24limit=2000",
+      "file": "pluto_BK_2027_58e1760f2aaaff7402f0.json",
+      "retrieved_utc": "2026-10-26T18:51:39.750939+00:00",
+      "sha256": "be104fc87dad5bebbb801f690858d86b730b51671d55fda2938192eab29e8658",
+      "bytes": 50518,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNlcUNxb0Flc0tKLUQ2dTh6YnJWWUFnZnJWVEk---gzip0VybqwikxSHWoCArzK93Sb9JIKg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%273%27+AND+block%3D2027&%24order=bbl&%24limit=2000",
+      "file": "tax_BK_2027_89f4927b45f4238745b2.json",
+      "retrieved_utc": "2026-10-26T18:51:13.649724+00:00",
+      "sha256": "24c60eca2ef397dcb4bafec073685d45d3fc82b6ae862d0fec2e857832befd9b",
+      "bytes": 13807,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2UnZmeEVSdjdCVVQ2eW81TVhIU1JHcUpvM1Rr---gzipS5H7fRHxGW_HsN7XNb3-I_sA1Iw--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27QN%27+AND+block%3D3532&%24order=bbl&%24limit=2000",
+      "file": "pluto_QN_3532_9a78d6bd359fe6740af1.json",
+      "retrieved_utc": "2026-10-26T18:52:21.524363+00:00",
+      "sha256": "d925714f51f60f74e7cf9e5303b180a90f157f16516f4230629b685fa45e827f",
+      "bytes": 76837,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNWNW9EZXdrY3hMcjJ5dmpFMmdNazloLUlETTQ---gzioCQibS8r893tvR1bdyT33QQAJGxQ--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%274%27+AND+block%3D3532&%24order=bbl&%24limit=2000",
+      "file": "tax_QN_3532_3a8fc1d06786506d869b.json",
+      "retrieved_utc": "2026-10-26T18:51:58.586319+00:00",
+      "sha256": "eeadf52abbdb78a3574a26da10ad3428c97222cfd922ea18f1340c96f3c8de72",
+      "bytes": 20374,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2T2JJR1hEZ3N3ejVyX1RMdFJfQUc0VHpZUkk0---gzipKc0titWJHLite2c0E92VpaiV5M4--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27QN%27+AND+block%3D9456&%24order=bbl&%24limit=2000",
+      "file": "pluto_QN_9456_04068139838c2a5cd53d.json",
+      "retrieved_utc": "2026-10-26T18:52:02.392899+00:00",
+      "sha256": "f41c6e89a3ad7914930651a2fbe2f5b8962add53900140e4dcea72b6a297b253",
+      "bytes": 35103,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTM1aEp3Y0tUSmNQMzdjSWx0QzRJUXVubDcxOTg---gziq1D0EEaycx9k64Xdcgn-ZPCL9U-A--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%274%27+AND+block%3D9456&%24order=bbl&%24limit=2000",
+      "file": "tax_QN_9456_8cde2dd36909c2680916.json",
+      "retrieved_utc": "2026-10-26T18:52:06.596062+00:00",
+      "sha256": "68cc235aa3339be68a5b027ec66a03bad14fff3abbc0411a89189a3ccf6d71e7",
+      "bytes": 10122,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2OVV5SzBHVHJlN1Q0M3FFbDhLOFFHTlFsdjJr---gzipzYPVjNlx8iDRCFclPcjdU61W1xA--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27QN%27+AND+block%3D16264&%24order=bbl&%24limit=2000",
+      "file": "pluto_QN_16264_1b6276c9b376d0d037d4.json",
+      "retrieved_utc": "2026-10-26T18:52:09.728224+00:00",
+      "sha256": "12ed194e80e662acd9a69b6fbd62d01509a4b76e19c1f079d930d351f658f977",
+      "bytes": 38900,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTM5N05zOTlZVU95Z01Kd3VKSnZBNDVNWGNVZjA---gzioRFB-ePuzh9AxvWEdhmr7Zt9qNkg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%274%27+AND+block%3D16264&%24order=bbl&%24limit=2000",
+      "file": "tax_QN_16264_230fdc936c024575468b.json",
+      "retrieved_utc": "2026-10-26T18:52:12.736425+00:00",
+      "sha256": "f3f0e10bc4c78999a2a2ff373353d6c4603e3c298bb6b686d48787174b40a656",
+      "bytes": 10480,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2VE9obUdHYmIyZlBkdWdvdnQ1a1NNZEtnd1Zj---gzipnMAA2WH1WDSetqqe3zjF6Hj0zI8--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27SI%27+AND+block%3D5674&%24order=bbl&%24limit=2000",
+      "file": "pluto_SI_5674_e59ac80b3eb00c907fdc.json",
+      "retrieved_utc": "2026-10-26T18:52:16.319565+00:00",
+      "sha256": "3a407f14ac591852d1c91a7b71eccf51736f316cd3f4812ee2d7adc889e903f1",
+      "bytes": 84181,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNUazcxZjJaNHNmSTc3X2tmbEs0b24zb3Vacmc---gzirUMJ-REc_GL8qnvpA9H8zOtfAytg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%275%27+AND+block%3D5674&%24order=bbl&%24limit=2000",
+      "file": "tax_SI_5674_eb57ab070b9a6b2d1dae.json",
+      "retrieved_utc": "2026-10-26T18:52:19.453451+00:00",
+      "sha256": "82b769a342a1f72d7e62111d2d7cdece545d591fbf23bce4face424bb0913581",
+      "bytes": 24580,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2al9DTHgteGZ1dVBiQlRLa0xVMUJvcGdjVTUw---gzipFRqLclBRrTXM-liWT1sb50pkXpg--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27SI%27+AND+block%3D387&%24order=bbl&%24limit=2000",
+      "file": "pluto_SI_387_e971c1d70d1df97cf8ca.json",
+      "retrieved_utc": "2026-10-26T18:52:22.027992+00:00",
+      "sha256": "70bf686279e94f41079db2e5366c25b4b373efd4ae1a8085eb0399fecb0b4bdd",
+      "bytes": 39747,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTN0MHRjTEU3OWx0cDREdkRwT1F0VmVYYzZweEE---gzip3erSEg-MrxL4_hOgsjyeCXpGGzA--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%275%27+AND+block%3D387&%24order=bbl&%24limit=2000",
+      "file": "tax_SI_387_5bf2785139e6f45ad552.json",
+      "retrieved_utc": "2026-10-26T18:52:29.526521+00:00",
+      "sha256": "305ad1c31af96516396f21f71ce350ff8eddeacd3451a404546b5973288837b7",
+      "bytes": 12624,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2Y084MlUtYUNyWUpDRWNhVmM2cERUQnRRRmln---gzip-lTih2Z8_MmnIY-Wvsax5mLK5PY--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24where=borough%3D%27SI%27+AND+block%3D7939&%24order=bbl&%24limit=2000",
+      "file": "pluto_SI_7939_656b9c0f6cc1c8808a9f.json",
+      "retrieved_utc": "2026-10-26T18:52:26.393025+00:00",
+      "sha256": "cb0a6ba4363160af9301c990073f0792e4affff85eb315698387203e849ebbcc",
+      "bytes": 44387,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTN0enZJYUZ2QXNaV0lxQXlPYjBuenRvNFRRNTQ---gziqAXKRLS6ZfvLMaaA6LOrW2MTPSWw--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=boro%3D%275%27+AND+block%3D7939&%24order=bbl&%24limit=2000",
+      "file": "tax_SI_7939_07280c0abb6b6b9ad5e7.json",
+      "retrieved_utc": "2026-10-26T18:52:30.519103+00:00",
+      "sha256": "eff86d00850a3ce0180227cbee38706ad9bb799ddb632ca2d749c9eaf2e917aa",
+      "bytes": 13265,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2RFJOQ1FTYllZOVVTUDBOcUYzcFB0aEcxaGlN---gzipITj95D27WdXCvEMy6OOnsMvN0a4--gzip--gzip\"",
+        "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+      }
+    }
+  ],
+  "audits": [
+    {
+      "key": "MN_468",
+      "pluto_rows": 34,
+      "tax_rows": 34,
+      "geometry_ids": 34,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [
+        "1004680042",
+        "1004680052"
+      ],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "MN_2120",
+      "pluto_rows": 41,
+      "tax_rows": 41,
+      "geometry_ids": 41,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [
+        "1021200018",
+        "1021200068"
+      ],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "MN_1235",
+      "pluto_rows": 24,
+      "tax_rows": 24,
+      "geometry_ids": 24,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [
+        "1012350052",
+        "1012350056",
+        "1012350156"
+      ],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "BX_2656",
+      "pluto_rows": 16,
+      "tax_rows": 16,
+      "geometry_ids": 16,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "BX_3381",
+      "pluto_rows": 27,
+      "tax_rows": 27,
+      "geometry_ids": 27,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "BX_4417",
+      "pluto_rows": 23,
+      "tax_rows": 22,
+      "geometry_ids": 22,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "BK_7361",
+      "pluto_rows": 64,
+      "tax_rows": 64,
+      "geometry_ids": 64,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "BK_4748",
+      "pluto_rows": 56,
+      "tax_rows": 56,
+      "geometry_ids": 56,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "BK_2027",
+      "pluto_rows": 34,
+      "tax_rows": 34,
+      "geometry_ids": 34,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [
+        "3020270010",
+        "3020270011",
+        "3020270015"
+      ],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "QN_3532",
+      "pluto_rows": 51,
+      "tax_rows": 51,
+      "geometry_ids": 51,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "QN_9456",
+      "pluto_rows": 24,
+      "tax_rows": 24,
+      "geometry_ids": 24,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "QN_16264",
+      "pluto_rows": 26,
+      "tax_rows": 26,
+      "geometry_ids": 26,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "SI_5674",
+      "pluto_rows": 57,
+      "tax_rows": 57,
+      "geometry_ids": 57,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "SI_387",
+      "pluto_rows": 27,
+      "tax_rows": 27,
+      "geometry_ids": 27,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    },
+    {
+      "key": "SI_7939",
+      "pluto_rows": 30,
+      "tax_rows": 30,
+      "geometry_ids": 30,
+      "duplicate_pluto": [],
+      "duplicate_tax": [],
+      "tax_without_pluto": [],
+      "versions": [
+        "26v2"
+      ]
+    }
+  ],
+  "snapshot_scope": "Immutable response snapshots; separate requests are not an atomic citywide snapshot"
+}

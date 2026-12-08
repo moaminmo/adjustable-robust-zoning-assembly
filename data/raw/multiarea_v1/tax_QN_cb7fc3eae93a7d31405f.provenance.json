@@ -1,0 +1,12 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cboro%2Cblock%2Clot%2Cthe_geom%2Ccondo_flag%2Cair_lot_flag%2Csub_lot_flag%2Ceasement_flag%2Ceffective_tax_year&%24where=boro%3D%274%27+AND+block+in%28793%2C3387%2C9520%2C9452%2C12918%2C16133%2C15625%2C5343%2C13769%29&%24order=bbl&%24limit=20000",
+  "file": "tax_QN_cb7fc3eae93a7d31405f.json",
+  "retrieved_utc": "2026-10-22T15:16:17.951160+00:00",
+  "sha256": "8a3c467040fc71f45d0eba8fcdad052194cd8230e13ace374963c469f5dcd4fd",
+  "bytes": 89605,
+  "headers": {
+    "Content-Type": "application/json;charset=utf-8",
+    "ETag": "W/\"anVsaWV0dC40MjU4NF8xXzc2TVJCSUM3bE9LbnNfWkU3cG9ibzF1WTI5WVVB---gzipKFlpa4-RG3CPZJHYQkuVtj7r-88--gzip--gzip\"",
+    "Last-Modified": "Fri, 02 Oct 2026 17:01:29 GMT"
+  }
+}

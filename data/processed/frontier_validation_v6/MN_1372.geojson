@@ -1,0 +1,5382 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960323088158,
+                40.756336244852
+              ],
+              [
+                -73.960326316323,
+                40.756337314702
+              ],
+              [
+                -73.960283599133,
+                40.756411833757
+              ],
+              [
+                -73.960280453597,
+                40.756410494115
+              ],
+              [
+                -73.960323088158,
+                40.756336244852
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720001",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "1",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6003",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "EAST 56 STREET",
+          "zonedist1": "PARK",
+          "splitzone": false,
+          "bldgclass": "T2",
+          "landuse": "7",
+          "easements": "0",
+          "ownertype": "C",
+          "ownername": "NYC DEPARTMENT OF SMALL BUSINESS SERVICES",
+          "lotarea": "60",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "30.0000000",
+          "lotdepth": "2.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "9",
+          "bsmtcode": "0",
+          "assessland": "16731.00000",
+          "assesstot": "16731.00000",
+          "exempttot": "16731.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "0.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "0.00000000000",
+          "affresfar": "0.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720001.00000000",
+          "tract2010": "10601",
+          "xcoord": "995248",
+          "ycoord": "214843",
+          "latitude": "40.7563640",
+          "longitude": "-73.9603027",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "pfirm15_flag": "1",
+          "dcpedited": "t",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016000",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960161390638,
+                40.756999245518
+              ],
+              [
+                -73.960174804546,
+                40.756980997114
+              ],
+              [
+                -73.960192355024,
+                40.756961110736
+              ],
+              [
+                -73.960207201482,
+                40.756939998347
+              ],
+              [
+                -73.960219196069,
+                40.756917870201
+              ],
+              [
+                -73.960228219334,
+                40.756894946664
+              ],
+              [
+                -73.960235968402,
+                40.75685982624
+              ],
+              [
+                -73.960236774274,
+                40.756824223886
+              ],
+              [
+                -73.96023478861,
+                40.756807807249
+              ],
+              [
+                -73.960233230938,
+                40.756782475887
+              ],
+              [
+                -73.96023703096,
+                40.756757280947
+              ],
+              [
+                -73.960246091238,
+                40.75673286846
+              ],
+              [
+                -73.960260179456,
+                40.756709864391
+              ],
+              [
+                -73.960278934374,
+                40.756688858597
+              ],
+              [
+                -73.960301875093,
+                40.756670389694
+              ],
+              [
+                -73.960328413385,
+                40.756654931249
+              ],
+              [
+                -73.960357868775,
+                40.756642879639
+              ],
+              [
+                -73.96037531696,
+                40.756635664118
+              ],
+              [
+                -73.960390886768,
+                40.75662630194
+              ],
+              [
+                -73.960404122765,
+                40.75661506696
+              ],
+              [
+                -73.960414637782,
+                40.756602287812
+              ],
+              [
+                -73.960459333044,
+                40.756535996424
+              ],
+              [
+                -73.960485366164,
+                40.756497384629
+              ],
+              [
+                -73.960544655382,
+                40.756522524689
+              ],
+              [
+                -73.960961494142,
+                40.756699264963
+              ],
+              [
+                -73.960608236236,
+                40.757188500997
+              ],
+              [
+                -73.960258261434,
+                40.757040281525
+              ],
+              [
+                -73.96016788431,
+                40.757002005508
+              ],
+              [
+                -73.960161390638,
+                40.756999245518
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720002",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "2",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6004",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "1 SUTTON PLACE SOUTH",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "D4",
+          "landuse": "3",
+          "easements": "0",
+          "ownername": "SUTTON PLACE SOUTH CORP-C/OB.H.S.",
+          "lotarea": "25995",
+          "bldgarea": "231680",
+          "comarea": "0",
+          "resarea": "231680",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "13.0000000",
+          "unitsres": "43",
+          "unitstotal": "43",
+          "lotfront": "200.8300000",
+          "lotdepth": "147.0000000",
+          "bldgfront": "201.0000000",
+          "bldgdepth": "110.0000000",
+          "ext": "N",
+          "proxcode": "1",
+          "irrlotcode": true,
+          "lottype": "1",
+          "bsmtcode": "1",
+          "assessland": "4846500.00000",
+          "assesstot": "32053500.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1926",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "8.91000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720002.00000000",
+          "tract2010": "10601",
+          "xcoord": "995181",
+          "ycoord": "215012",
+          "latitude": "40.7568280",
+          "longitude": "-73.9605442",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "appbbl": "1013720002.00000000",
+          "appdate": "2014-08-11T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960135631433,
+                40.756988296798
+              ],
+              [
+                -73.95996241737,
+                40.756914672449
+              ],
+              [
+                -73.959959266733,
+                40.756913333324
+              ],
+              [
+                -73.960280452209,
+                40.756410496486
+              ],
+              [
+                -73.960283599133,
+                40.756411833757
+              ],
+              [
+                -73.960351048597,
+                40.75644043309
+              ],
+              [
+                -73.960485366164,
+                40.756497384629
+              ],
+              [
+                -73.960459333044,
+                40.756535996424
+              ],
+              [
+                -73.960414637782,
+                40.756602287812
+              ],
+              [
+                -73.960404122765,
+                40.75661506696
+              ],
+              [
+                -73.960390886768,
+                40.75662630194
+              ],
+              [
+                -73.96037531696,
+                40.756635664118
+              ],
+              [
+                -73.960357868775,
+                40.756642879639
+              ],
+              [
+                -73.960328413385,
+                40.756654931249
+              ],
+              [
+                -73.960301875093,
+                40.756670389694
+              ],
+              [
+                -73.960278934374,
+                40.756688858597
+              ],
+              [
+                -73.960260179456,
+                40.756709864391
+              ],
+              [
+                -73.960246091238,
+                40.75673286846
+              ],
+              [
+                -73.96023703096,
+                40.756757280947
+              ],
+              [
+                -73.960233230938,
+                40.756782475887
+              ],
+              [
+                -73.96023478861,
+                40.756807807249
+              ],
+              [
+                -73.960236774274,
+                40.756824223886
+              ],
+              [
+                -73.960235968402,
+                40.75685982624
+              ],
+              [
+                -73.960228219334,
+                40.756894946664
+              ],
+              [
+                -73.960219196069,
+                40.756917870201
+              ],
+              [
+                -73.960207201482,
+                40.756939998347
+              ],
+              [
+                -73.960192355024,
+                40.756961110736
+              ],
+              [
+                -73.960174804546,
+                40.756980997114
+              ],
+              [
+                -73.960161390638,
+                40.756999245518
+              ],
+              [
+                -73.960135631433,
+                40.756988296798
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720010",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "10",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6004",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "EAST 57 STREET",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "Q1",
+          "landuse": "9",
+          "easements": "0",
+          "ownertype": "C",
+          "ownername": "NYC DEPARTMENT OF PARKS AND RECREATION",
+          "lotarea": "15621",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "65.1600000",
+          "lotdepth": "201.0700000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "779850.00000",
+          "assesstot": "779850.00000",
+          "exempttot": "779850.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720010.00000000",
+          "tract2010": "10601",
+          "xcoord": "995273",
+          "ycoord": "214962",
+          "latitude": "40.7566906",
+          "longitude": "-73.9602122",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "appbbl": "1013720002.00000000",
+          "appdate": "2014-08-11T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "pfirm15_flag": "1",
+          "dcpedited": "t",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959773070368,
+                40.757141808371
+              ],
+              [
+                -73.959959266733,
+                40.756913333324
+              ],
+              [
+                -73.95996241737,
+                40.756914672449
+              ],
+              [
+                -73.959776235113,
+                40.757143130292
+              ],
+              [
+                -73.959773070368,
+                40.757141808371
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720020",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "20",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6003",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "EAST 57 STREET",
+          "zonedist1": "PARK",
+          "splitzone": false,
+          "bldgclass": "T2",
+          "landuse": "7",
+          "easements": "0",
+          "ownertype": "C",
+          "ownername": "NYC DEPARTMENT OF SMALL BUSINESS SERVICES",
+          "lotarea": "100",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "100.1700000",
+          "lotdepth": "1.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "2",
+          "bsmtcode": "0",
+          "assessland": "129150.00000",
+          "assesstot": "129150.00000",
+          "exempttot": "129150.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "0.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "0.00000000000",
+          "affresfar": "0.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720020.00000000",
+          "tract2010": "10601",
+          "xcoord": "995368",
+          "ycoord": "215082",
+          "latitude": "40.7570199",
+          "longitude": "-73.9598691",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "pfirm15_flag": "1",
+          "dcpedited": "t",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016000",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.95985998467,
+                40.75781406578
+              ],
+              [
+                -73.959950950878,
+                40.757688656687
+              ],
+              [
+                -73.959891695262,
+                40.757663906839
+              ],
+              [
+                -73.959785703739,
+                40.757619637064
+              ],
+              [
+                -73.959683805789,
+                40.757577076076
+              ],
+              [
+                -73.959628408227,
+                40.757553937926
+              ],
+              [
+                -73.959654735132,
+                40.757517643959
+              ],
+              [
+                -73.959656498766,
+                40.757515212513
+              ],
+              [
+                -73.959650476414,
+                40.757512697007
+              ],
+              [
+                -73.959592907952,
+                40.757488651655
+              ],
+              [
+                -73.959564818311,
+                40.757527377054
+              ],
+              [
+                -73.959489144029,
+                40.757495769646
+              ],
+              [
+                -73.959773070368,
+                40.757141808371
+              ],
+              [
+                -73.959776235113,
+                40.757143130292
+              ],
+              [
+                -73.959951095413,
+                40.757216164908
+              ],
+              [
+                -73.959995303575,
+                40.757234629877
+              ],
+              [
+                -73.960206112568,
+                40.757322679494
+              ],
+              [
+                -73.960167619247,
+                40.757375748254
+              ],
+              [
+                -73.960098670892,
+                40.757470802029
+              ],
+              [
+                -73.960028499735,
+                40.757567541006
+              ],
+              [
+                -73.960087629676,
+                40.757592238745
+              ],
+              [
+                -73.960059215668,
+                40.757631411742
+              ],
+              [
+                -73.960028427624,
+                40.75767385547
+              ],
+              [
+                -73.960000604506,
+                40.757712213577
+              ],
+              [
+                -73.95997171689,
+                40.757752037749
+              ],
+              [
+                -73.959940876944,
+                40.757794553808
+              ],
+              [
+                -73.959911205008,
+                40.757835459779
+              ],
+              [
+                -73.95985998467,
+                40.75781406578
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720025",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "25",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "EAST 57 STREET",
+          "zonedist1": "R10",
+          "zonedist2": "R8B",
+          "splitzone": true,
+          "bldgclass": "Q1",
+          "landuse": "9",
+          "easements": "0",
+          "ownername": "SUTTON SQ INC",
+          "lotarea": "21525",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "137.2500000",
+          "lotdepth": "200.8300000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "5",
+          "assessland": "385650.00000",
+          "assesstot": "385650.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720025.00000000",
+          "tract2010": "10601",
+          "xcoord": "995369",
+          "ycoord": "215229",
+          "latitude": "40.7574233",
+          "longitude": "-73.9598653",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "pfirm15_flag": "1",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960440623608,
+                40.757420628138
+              ],
+              [
+                -73.960402263448,
+                40.75747375253
+              ],
+              [
+                -73.960167619247,
+                40.757375748254
+              ],
+              [
+                -73.960206112568,
+                40.757322679494
+              ],
+              [
+                -73.960440623608,
+                40.757420628138
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720026",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "26",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "1 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "A7",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "BROWNE, THOMAS J",
+          "lotarea": "1434",
+          "bldgarea": "5513",
+          "comarea": "0",
+          "resarea": "5513",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "20.4200000",
+          "lotdepth": "70.2500000",
+          "bldgfront": "20.4200000",
+          "bldgdepth": "70.2500000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "77160.00000",
+          "assesstot": "572040.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "2019",
+          "yearalter2": "0",
+          "builtfar": "3.84000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720026.00000000",
+          "tract2010": "10601",
+          "xcoord": "995247",
+          "ycoord": "215216",
+          "latitude": "40.7573878",
+          "longitude": "-73.9603057",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960098670892,
+                40.757470802029
+              ],
+              [
+                -73.960167619247,
+                40.757375748254
+              ],
+              [
+                -73.960402263448,
+                40.75747375253
+              ],
+              [
+                -73.960333554595,
+                40.757568907007
+              ],
+              [
+                -73.960098670892,
+                40.757470802029
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720027",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "27",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "3 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "Z5",
+          "landuse": "8",
+          "easements": "0",
+          "ownertype": "X",
+          "ownername": "UNITED NATIONS",
+          "lotarea": "2810",
+          "bldgarea": "11240",
+          "comarea": "11240",
+          "resarea": "0",
+          "officearea": "11240",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "40.0000000",
+          "lotdepth": "70.2500000",
+          "bldgfront": "40.0000000",
+          "bldgdepth": "70.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "2047500.00000",
+          "assesstot": "4266000.00000",
+          "exempttot": "4266000.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "4.00000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720027.00000000",
+          "tract2010": "10601",
+          "xcoord": "995262",
+          "ycoord": "215243",
+          "latitude": "40.7574619",
+          "longitude": "-73.9602515",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960333554595,
+                40.757568907007
+              ],
+              [
+                -73.960263627564,
+                40.757665748095
+              ],
+              [
+                -73.960087629676,
+                40.757592238745
+              ],
+              [
+                -73.960028499735,
+                40.757567541006
+              ],
+              [
+                -73.960098670892,
+                40.757470802029
+              ],
+              [
+                -73.960333554595,
+                40.757568907007
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720029",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "29",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "7 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "A7",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "ALEXANDRA CREEL GOELET, CO-TRUSTEE",
+          "lotarea": "2810",
+          "bldgarea": "12634",
+          "comarea": "0",
+          "resarea": "12634",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "40.0000000",
+          "lotdepth": "70.2500000",
+          "bldgfront": "40.0000000",
+          "bldgdepth": "70.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "648000.00000",
+          "assesstot": "2127180.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "4.50000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720029.00000000",
+          "tract2010": "10601",
+          "xcoord": "995281",
+          "ycoord": "215278",
+          "latitude": "40.7575580",
+          "longitude": "-73.9601828",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960059215668,
+                40.757631411742
+              ],
+              [
+                -73.960087629676,
+                40.757592238745
+              ],
+              [
+                -73.960263627564,
+                40.757665748095
+              ],
+              [
+                -73.960235311554,
+                40.757704961923
+              ],
+              [
+                -73.960059215668,
+                40.757631411742
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720031",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "31",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "11 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "A4",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "GARDNER TOMPKINS LLC",
+          "lotarea": "830",
+          "bldgarea": "3480",
+          "comarea": "0",
+          "resarea": "2610",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "16.2500000",
+          "lotdepth": "51.0800000",
+          "bldgfront": "16.3000000",
+          "bldgdepth": "55.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "195060.00000",
+          "assesstot": "335340.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "2022",
+          "yearalter2": "0",
+          "builtfar": "4.19000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720031.00000000",
+          "tract2010": "10601",
+          "xcoord": "995287",
+          "ycoord": "215308",
+          "latitude": "40.7576403",
+          "longitude": "-73.9601611",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960028427624,
+                40.75767385547
+              ],
+              [
+                -73.960059215668,
+                40.757631411742
+              ],
+              [
+                -73.960235311554,
+                40.757704961923
+              ],
+              [
+                -73.960204631676,
+                40.757747450704
+              ],
+              [
+                -73.960028427624,
+                40.75767385547
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720032",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "32",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "13 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "A4",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "BROWN, GREG",
+          "lotarea": "851",
+          "bldgarea": "3920",
+          "comarea": "0",
+          "resarea": "3136",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "16.6700000",
+          "lotdepth": "51.0800000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "49.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "42960.00000",
+          "assesstot": "347940.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "2020",
+          "yearalter2": "0",
+          "builtfar": "4.61000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720032.00000000",
+          "tract2010": "10601",
+          "xcoord": "995295",
+          "ycoord": "215322",
+          "latitude": "40.7576787",
+          "longitude": "-73.9601322",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960000604506,
+                40.757712213577
+              ],
+              [
+                -73.960028427624,
+                40.75767385547
+              ],
+              [
+                -73.960204631676,
+                40.757747450704
+              ],
+              [
+                -73.960176904705,
+                40.757785849641
+              ],
+              [
+                -73.960000604506,
+                40.757712213577
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720033",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "33",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "15 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "DE LUCA, LAURA A",
+          "lotarea": "858",
+          "bldgarea": "4703",
+          "comarea": "0",
+          "resarea": "3919",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "16.6700000",
+          "lotdepth": "51.5000000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "49.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "52200.00000",
+          "assesstot": "393720.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "5.48000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720033.00000000",
+          "tract2010": "10601",
+          "xcoord": "995303",
+          "ycoord": "215337",
+          "latitude": "40.7577199",
+          "longitude": "-73.9601033",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.95997171689,
+                40.757752037749
+              ],
+              [
+                -73.960000604506,
+                40.757712213577
+              ],
+              [
+                -73.960176904705,
+                40.757785849641
+              ],
+              [
+                -73.960148117859,
+                40.757825715348
+              ],
+              [
+                -73.95997171689,
+                40.757752037749
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720034",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "34",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "17 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "A4",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "ANTHONY WHITE, MARTIN",
+          "lotarea": "851",
+          "bldgarea": "4833",
+          "comarea": "0",
+          "resarea": "4017",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "16.6700000",
+          "lotdepth": "51.0800000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "49.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "58080.00000",
+          "assesstot": "461160.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "5.68000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720034.00000000",
+          "tract2010": "10601",
+          "xcoord": "995311",
+          "ycoord": "215351",
+          "latitude": "40.7577583",
+          "longitude": "-73.9600744",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960148117859,
+                40.757825715348
+              ],
+              [
+                -73.96011738608,
+                40.757868276461
+              ],
+              [
+                -73.959940876944,
+                40.757794553808
+              ],
+              [
+                -73.95997171689,
+                40.757752037749
+              ],
+              [
+                -73.960148117859,
+                40.757825715348
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720035",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "35",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "19 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "A4",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "DELL, MICHAEL J",
+          "lotarea": "851",
+          "bldgarea": "4703",
+          "comarea": "0",
+          "resarea": "3919",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "16.6700000",
+          "lotdepth": "51.0800000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "49.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "52200.00000",
+          "assesstot": "448920.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "5.53000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720035.00000000",
+          "tract2010": "10601",
+          "xcoord": "995319",
+          "ycoord": "215366",
+          "latitude": "40.7577994",
+          "longitude": "-73.9600455",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.960087816763,
+                40.757909225375
+              ],
+              [
+                -73.959911205008,
+                40.757835459779
+              ],
+              [
+                -73.959940876944,
+                40.757794553808
+              ],
+              [
+                -73.96011738608,
+                40.757868276461
+              ],
+              [
+                -73.960087816763,
+                40.757909225375
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720036",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "36",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "21 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "A7",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "MARGARETTA J TAYLOR",
+          "lotarea": "890",
+          "bldgarea": "4046",
+          "comarea": "0",
+          "resarea": "4046",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "17.4200000",
+          "lotdepth": "51.0800000",
+          "bldgfront": "17.4200000",
+          "bldgdepth": "49.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "1",
+          "assessland": "272580.00000",
+          "assesstot": "370620.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "4.55000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720036.00000000",
+          "tract2010": "10601",
+          "xcoord": "995328",
+          "ycoord": "215382",
+          "latitude": "40.7578433",
+          "longitude": "-73.9600130",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959800728053,
+                40.757789315884
+              ],
+              [
+                -73.959891695262,
+                40.757663906839
+              ],
+              [
+                -73.959950950878,
+                40.757688656687
+              ],
+              [
+                -73.95985998467,
+                40.75781406578
+              ],
+              [
+                -73.959800728053,
+                40.757789315884
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720037",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "37",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "4 SUTTON SQUARE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "A4",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "ROCKWELL AMADEUS, LLC",
+          "lotarea": "891",
+          "bldgarea": "3570",
+          "comarea": "0",
+          "resarea": "2771",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.5000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "17.1700000",
+          "lotdepth": "51.9200000",
+          "bldgfront": "17.2000000",
+          "bldgdepth": "47.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "244500.00000",
+          "assesstot": "353760.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "2022",
+          "yearalter2": "0",
+          "builtfar": "4.01000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720037.00000000",
+          "tract2010": "10601",
+          "xcoord": "995366",
+          "ycoord": "215340",
+          "latitude": "40.7577280",
+          "longitude": "-73.9598759",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959800728053,
+                40.757789315884
+              ],
+              [
+                -73.959721444924,
+                40.757756200879
+              ],
+              [
+                -73.959776984401,
+                40.757679314009
+              ],
+              [
+                -73.959750566892,
+                40.757668280128
+              ],
+              [
+                -73.959785703739,
+                40.757619637064
+              ],
+              [
+                -73.959891695262,
+                40.757663906839
+              ],
+              [
+                -73.959800728053,
+                40.757789315884
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720038",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "38",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "6 SUTTON SQUARE",
+          "zonedist1": "R8B",
+          "zonedist2": "R10",
+          "splitzone": true,
+          "bldgclass": "A7",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "THE YUE-SAI KAN RESIDENCE TRUST U/I/D 6/ 9/1997",
+          "lotarea": "1465",
+          "bldgarea": "6841",
+          "comarea": "0",
+          "resarea": "5483",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "5.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "25.0000000",
+          "lotdepth": "51.9200000",
+          "bldgfront": "25.0000000",
+          "bldgdepth": "70.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "567000.00000",
+          "assesstot": "851040.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "2013",
+          "yearalter2": "0",
+          "builtfar": "4.67000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720038.00000000",
+          "tract2010": "10601",
+          "xcoord": "995386",
+          "ycoord": "215327",
+          "latitude": "40.7576923",
+          "longitude": "-73.9598038",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "appbbl": "1013720039.00000000",
+          "appdate": "2007-05-11T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959721444924,
+                40.757756200879
+              ],
+              [
+                -73.959593153329,
+                40.757702616466
+              ],
+              [
+                -73.959683805789,
+                40.757577076076
+              ],
+              [
+                -73.959785703739,
+                40.757619637064
+              ],
+              [
+                -73.959750566892,
+                40.757668280128
+              ],
+              [
+                -73.959776984401,
+                40.757679314009
+              ],
+              [
+                -73.959721444924,
+                40.757756200879
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720039",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "39",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "8 SUTTON SQUARE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "A7",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "BONNARD HOLDINGS, LLC",
+          "lotarea": "2007",
+          "bldgarea": "8060",
+          "comarea": "0",
+          "resarea": "8060",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "41.7500000",
+          "lotdepth": "51.9200000",
+          "bldgfront": "41.0000000",
+          "bldgdepth": "33.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "2",
+          "assessland": "561600.00000",
+          "assesstot": "1278180.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1920",
+          "yearalter1": "2009",
+          "yearalter2": "2009",
+          "builtfar": "4.02000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720039.00000000",
+          "tract2010": "10601",
+          "xcoord": "995416",
+          "ycoord": "215315",
+          "latitude": "40.7576593",
+          "longitude": "-73.9596955",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "appbbl": "1013720039.00000000",
+          "appdate": "2007-05-11T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959683805789,
+                40.757577076076
+              ],
+              [
+                -73.959593153329,
+                40.757702616466
+              ],
+              [
+                -73.959537440672,
+                40.757679346766
+              ],
+              [
+                -73.959628408227,
+                40.757553937926
+              ],
+              [
+                -73.959683805789,
+                40.757577076076
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720042",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "42",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "14 SUTTON SQUARE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "A4",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "PHEASANT SUTTON SQUARE, LLC",
+          "lotarea": "884",
+          "bldgarea": "3875",
+          "comarea": "0",
+          "resarea": "3100",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "16.6700000",
+          "lotdepth": "51.9200000",
+          "bldgfront": "16.7000000",
+          "bldgdepth": "47.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "246480.00000",
+          "assesstot": "378480.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "4.38000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720042.00000000",
+          "tract2010": "10601",
+          "xcoord": "995439",
+          "ycoord": "215300",
+          "latitude": "40.7576181",
+          "longitude": "-73.9596125",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959394128594,
+                40.757619487768
+              ],
+              [
+                -73.959390964988,
+                40.757618166364
+              ],
+              [
+                -73.959489144029,
+                40.757495769646
+              ],
+              [
+                -73.959564818311,
+                40.757527377054
+              ],
+              [
+                -73.959592907952,
+                40.757488651655
+              ],
+              [
+                -73.959650476414,
+                40.757512697007
+              ],
+              [
+                -73.959656498766,
+                40.757515212513
+              ],
+              [
+                -73.959654735132,
+                40.757517643959
+              ],
+              [
+                -73.959628408227,
+                40.757553937926
+              ],
+              [
+                -73.959537440672,
+                40.757679346766
+              ],
+              [
+                -73.959525035657,
+                40.757674165248
+              ],
+              [
+                -73.959497044932,
+                40.757662474476
+              ],
+              [
+                -73.959394128594,
+                40.757619487768
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720043",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "43",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6002",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "16 SUTTON SQUARE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "1",
+          "ownername": "VILLA CAPOBIANCO LLC",
+          "lotarea": "2568",
+          "bldgarea": "4000",
+          "comarea": "0",
+          "resarea": "4000",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "48.3300000",
+          "lotdepth": "70.0000000",
+          "bldgfront": "20.0000000",
+          "bldgdepth": "48.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": true,
+          "lottype": "2",
+          "bsmtcode": "1",
+          "assessland": "187620.00000",
+          "assesstot": "298020.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "1.56000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720043.00000000",
+          "tract2010": "10601",
+          "xcoord": "995464",
+          "ycoord": "215282",
+          "latitude": "40.7575687",
+          "longitude": "-73.9595223",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "pfirm15_flag": "1",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.95926751569,
+                40.757744831125
+              ],
+              [
+                -73.959390964988,
+                40.757618166364
+              ],
+              [
+                -73.959394128594,
+                40.757619487768
+              ],
+              [
+                -73.959270679299,
+                40.757746152532
+              ],
+              [
+                -73.95926751569,
+                40.757744831125
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720047",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "47",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6003",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "SUTTON SQUARE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "T2",
+          "landuse": "7",
+          "easements": "0",
+          "ownertype": "C",
+          "ownername": "NYC DEPARTMENT OF SMALL BUSINESS SERVICES",
+          "lotarea": "60",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "60.2500000",
+          "lotdepth": "1.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "2",
+          "bsmtcode": "0",
+          "assessland": "20070.00000",
+          "assesstot": "20070.00000",
+          "exempttot": "20070.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720047.00000000",
+          "tract2010": "10601",
+          "xcoord": "995517",
+          "ycoord": "215320",
+          "latitude": "40.7576729",
+          "longitude": "-73.9593309",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "firm07_flag": "1",
+          "pfirm15_flag": "1",
+          "dcpedited": "t",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016000",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959410716604,
+                40.757804643163
+              ],
+              [
+                -73.95937997789,
+                40.757847211806
+              ],
+              [
+                -73.959310957865,
+                40.757817935227
+              ],
+              [
+                -73.95932286597,
+                40.757809136572
+              ],
+              [
+                -73.959337082995,
+                40.757796264036
+              ],
+              [
+                -73.9593569772,
+                40.757782197582
+              ],
+              [
+                -73.959410716604,
+                40.757804643163
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720049",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "49",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6000",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "Q1",
+          "landuse": "9",
+          "easements": "1",
+          "ownername": "THE ZHUN SQUARE LLC",
+          "lotarea": "350",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "17.0000000",
+          "lotdepth": "18.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "33881.00000",
+          "assesstot": "33881.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720049.00000000",
+          "tract2010": "10601",
+          "xcoord": "995508",
+          "ycoord": "215368",
+          "latitude": "40.7578047",
+          "longitude": "-73.9593633",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959266308618,
+                40.757857079807
+              ],
+              [
+                -73.959271294276,
+                40.757853424954
+              ],
+              [
+                -73.959280618952,
+                40.757844275468
+              ],
+              [
+                -73.959288384534,
+                40.757836987466
+              ],
+              [
+                -73.959294397913,
+                40.757833043482
+              ],
+              [
+                -73.959310957865,
+                40.757817935227
+              ],
+              [
+                -73.95937997789,
+                40.757847211806
+              ],
+              [
+                -73.959348577879,
+                40.757890695766
+              ],
+              [
+                -73.959266308618,
+                40.757857079807
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720050",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "50",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "Q1",
+          "landuse": "9",
+          "easements": "0",
+          "ownertype": "C",
+          "ownername": "NYC DEPARTMENT OF CITYWIDE ADMINISTRATIVE SERVICES",
+          "lotarea": "425",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "16.6700000",
+          "lotdepth": "24.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "5",
+          "assessland": "42966.00000",
+          "assesstot": "42966.00000",
+          "exempttot": "42966.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720050.00000000",
+          "tract2010": "10601",
+          "xcoord": "995518",
+          "ycoord": "215382",
+          "latitude": "40.7578431",
+          "longitude": "-73.9593272",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "dcpedited": "t",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959223871007,
+                40.757894018817
+              ],
+              [
+                -73.959226360472,
+                40.75789240851
+              ],
+              [
+                -73.959233186185,
+                40.757888330609
+              ],
+              [
+                -73.959238531777,
+                40.757883902965
+              ],
+              [
+                -73.959243634342,
+                40.757879474531
+              ],
+              [
+                -73.959247279335,
+                40.757875599274
+              ],
+              [
+                -73.959250437935,
+                40.757872278239
+              ],
+              [
+                -73.959254303172,
+                40.757866369577
+              ],
+              [
+                -73.959266308618,
+                40.757857079807
+              ],
+              [
+                -73.959348577879,
+                40.757890695766
+              ],
+              [
+                -73.959317500595,
+                40.757933733646
+              ],
+              [
+                -73.959223871007,
+                40.757894018817
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720051",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "51",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "Q1",
+          "landuse": "9",
+          "easements": "0",
+          "ownertype": "C",
+          "ownername": "NYC DEPARTMENT OF CITYWIDE ADMINISTRATIVE SERVICES",
+          "lotarea": "500",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "16.6700000",
+          "lotdepth": "27.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "5",
+          "assessland": "49500.00000",
+          "assesstot": "49500.00000",
+          "exempttot": "49500.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720051.00000000",
+          "tract2010": "10601",
+          "xcoord": "995528",
+          "ycoord": "215397",
+          "latitude": "40.7578843",
+          "longitude": "-73.9592911",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "dcpedited": "t",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959317500595,
+                40.757933733646
+              ],
+              [
+                -73.959288425546,
+                40.757973997441
+              ],
+              [
+                -73.959183821959,
+                40.757929568103
+              ],
+              [
+                -73.959185954777,
+                40.757927897243
+              ],
+              [
+                -73.959196184052,
+                40.757917358936
+              ],
+              [
+                -73.959206401117,
+                40.757910155424
+              ],
+              [
+                -73.959216618048,
+                40.75790165762
+              ],
+              [
+                -73.959223871007,
+                40.757894018817
+              ],
+              [
+                -73.959317500595,
+                40.757933733646
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720052",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "52",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6000",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "Q1",
+          "landuse": "9",
+          "easements": "1",
+          "ownername": "WILLECHE GROUP LLC",
+          "lotarea": "550",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "16.6700000",
+          "lotdepth": "32.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "0",
+          "assessland": "54450.00000",
+          "assesstot": "54450.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720052.00000000",
+          "tract2010": "10601",
+          "xcoord": "995538",
+          "ycoord": "215411",
+          "latitude": "40.7579227",
+          "longitude": "-73.9592550",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959143294862,
+                40.757964048467
+              ],
+              [
+                -73.959144527345,
+                40.757962878984
+              ],
+              [
+                -73.959148687102,
+                40.757960421168
+              ],
+              [
+                -73.959152386041,
+                40.757957495922
+              ],
+              [
+                -73.959155929883,
+                40.757954335934
+              ],
+              [
+                -73.959166605208,
+                40.75794726539
+              ],
+              [
+                -73.95916995145,
+                40.757943861511
+              ],
+              [
+                -73.959183821959,
+                40.757929568103
+              ],
+              [
+                -73.959288425546,
+                40.757973997441
+              ],
+              [
+                -73.959259914614,
+                40.758013480778
+              ],
+              [
+                -73.959143294862,
+                40.757964048467
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720053",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "53",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6000",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "Q1",
+          "landuse": "9",
+          "easements": "1",
+          "ownername": "SHELWOL LLC",
+          "lotarea": "600",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "16.6700000",
+          "lotdepth": "35.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "0",
+          "assessland": "59850.00000",
+          "assesstot": "59850.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720053.00000000",
+          "tract2010": "10601",
+          "xcoord": "995548",
+          "ycoord": "215425",
+          "latitude": "40.7579611",
+          "longitude": "-73.9592188",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "pfirm15_flag": "1",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959099366361,
+                40.75800139655
+              ],
+              [
+                -73.95910641184,
+                40.75799610525
+              ],
+              [
+                -73.959115912802,
+                40.75798887198
+              ],
+              [
+                -73.959123687054,
+                40.757984075606
+              ],
+              [
+                -73.959131219655,
+                40.757978540656
+              ],
+              [
+                -73.959143294862,
+                40.757964048467
+              ],
+              [
+                -73.959259914614,
+                40.758013480778
+              ],
+              [
+                -73.959228950046,
+                40.758056361981
+              ],
+              [
+                -73.959099366361,
+                40.75800139655
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720054",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "54",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6000",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "splitzone": false,
+          "bldgclass": "Q1",
+          "landuse": "9",
+          "easements": "1",
+          "ownername": "EOR ONE/MANHATTAN, INC",
+          "lotarea": "675",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "16.6700000",
+          "lotdepth": "38.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "0",
+          "assessland": "66150.00000",
+          "assesstot": "66150.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720054.00000000",
+          "tract2010": "10601",
+          "xcoord": "995558",
+          "ycoord": "215439",
+          "latitude": "40.7579995",
+          "longitude": "-73.9591827",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "firm07_flag": "1",
+          "pfirm15_flag": "1",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959317828783,
+                40.758087821745
+              ],
+              [
+                -73.95934592631,
+                40.758048911614
+              ],
+              [
+                -73.95959376203,
+                40.75815242678
+              ],
+              [
+                -73.95956533018,
+                40.75819119843
+              ],
+              [
+                -73.959317828783,
+                40.758087821745
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720056",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "56",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "6 RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "zonedist2": "R10",
+          "splitzone": true,
+          "bldgclass": "A7",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "LERNER  WILLIAM",
+          "lotarea": "1250",
+          "bldgarea": "4097",
+          "comarea": "0",
+          "resarea": "4097",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "16.6700000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "40.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "1",
+          "assessland": "196560.00000",
+          "assesstot": "392460.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "3.28000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720056.00000000",
+          "tract2010": "10601",
+          "xcoord": "995482",
+          "ycoord": "215479",
+          "latitude": "40.7581094",
+          "longitude": "-73.9594570",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.95934592631,
+                40.758048911614
+              ],
+              [
+                -73.959375360194,
+                40.758008150452
+              ],
+              [
+                -73.959623545937,
+                40.75811181183
+              ],
+              [
+                -73.95959376203,
+                40.75815242678
+              ],
+              [
+                -73.95934592631,
+                40.758048911614
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720057",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "57",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "5 RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "zonedist2": "R10",
+          "splitzone": true,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "GENE PULLO",
+          "lotarea": "1250",
+          "bldgarea": "4392",
+          "comarea": "0",
+          "resarea": "3252",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "16.6700000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "40.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "1",
+          "assessland": "211140.00000",
+          "assesstot": "338520.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "3.51000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720057.00000000",
+          "tract2010": "10601",
+          "xcoord": "995474",
+          "ycoord": "215465",
+          "latitude": "40.7580710",
+          "longitude": "-73.9594859",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959375360194,
+                40.758008150452
+              ],
+              [
+                -73.959401928899,
+                40.757971356867
+              ],
+              [
+                -73.959650430495,
+                40.758075149695
+              ],
+              [
+                -73.959623545937,
+                40.75811181183
+              ],
+              [
+                -73.959375360194,
+                40.758008150452
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720058",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "58",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "4 RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "zonedist2": "R10",
+          "splitzone": true,
+          "bldgclass": "A5",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "WILLECHE GROUP LLC",
+          "lotarea": "1250",
+          "bldgarea": "3935",
+          "comarea": "0",
+          "resarea": "3268",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.7500000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "16.6700000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "52.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "1",
+          "assessland": "150120.00000",
+          "assesstot": "350040.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "2009",
+          "yearalter2": "0",
+          "builtfar": "3.15000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720058.00000000",
+          "tract2010": "10601",
+          "xcoord": "995466",
+          "ycoord": "215451",
+          "latitude": "40.7580326",
+          "longitude": "-73.9595148",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959401928899,
+                40.757971356867
+              ],
+              [
+                -73.959433704397,
+                40.757927352357
+              ],
+              [
+                -73.959682583721,
+                40.758031303347
+              ],
+              [
+                -73.959650430495,
+                40.758075149695
+              ],
+              [
+                -73.959401928899,
+                40.757971356867
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720059",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "59",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "3 RIVERVIEW TERRACE",
+          "zonedist1": "R8B",
+          "zonedist2": "R10",
+          "splitzone": true,
+          "bldgclass": "A4",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "3 RIVERVIEW TERRACE, LLC, A COLORADO LLC",
+          "lotarea": "1250",
+          "bldgarea": "4274",
+          "comarea": "0",
+          "resarea": "4274",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "4.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "16.6700000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "40.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "1",
+          "assessland": "208260.00000",
+          "assesstot": "339120.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "1999",
+          "yearalter2": "2023",
+          "builtfar": "3.42000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720059.00000000",
+          "tract2010": "10601",
+          "xcoord": "995458",
+          "ycoord": "215436",
+          "latitude": "40.7579914",
+          "longitude": "-73.9595437",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959433704397,
+                40.757927352357
+              ],
+              [
+                -73.959496452511,
+                40.757840453926
+              ],
+              [
+                -73.959746078981,
+                40.757944717724
+              ],
+              [
+                -73.959682583721,
+                40.758031303347
+              ],
+              [
+                -73.959433704397,
+                40.757927352357
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720060",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "60",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "7 SUTTON SQUARE",
+          "zonedist1": "R8B",
+          "zonedist2": "R10",
+          "splitzone": true,
+          "bldgclass": "A7",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "THE ZHUN SQUARE LLC",
+          "lotarea": "1250",
+          "bldgarea": "8779",
+          "comarea": "0",
+          "resarea": "7739",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "2",
+          "numfloors": "3.0000000",
+          "unitsres": "1",
+          "unitstotal": "1",
+          "lotfront": "16.6700000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "65.0000000",
+          "ext": "N",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "2",
+          "bsmtcode": "1",
+          "assessland": "472500.00000",
+          "assesstot": "1113540.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "2000",
+          "yearalter2": "2009",
+          "builtfar": "7.02000000000",
+          "residfar": "4.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "4.00000000000",
+          "affresfar": "4.80000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720060.00000000",
+          "tract2010": "10601",
+          "xcoord": "995445",
+          "ycoord": "215412",
+          "latitude": "40.7579255",
+          "longitude": "-73.9595907",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "appbbl": "1013720060.00000000",
+          "appdate": "2000-12-28T00:00:00.000",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959623545937,
+                40.75811181183
+              ],
+              [
+                -73.959650430495,
+                40.758075149695
+              ],
+              [
+                -73.959682583721,
+                40.758031303347
+              ],
+              [
+                -73.959746078981,
+                40.757944717724
+              ],
+              [
+                -73.959988941987,
+                40.758046154661
+              ],
+              [
+                -73.959867849611,
+                40.758213850997
+              ],
+              [
+                -73.959623545937,
+                40.75811181183
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720062",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "62",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "25 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "D4",
+          "landuse": "3",
+          "easements": "0",
+          "ownername": "25 TENANTS CORP",
+          "lotarea": "5031",
+          "bldgarea": "63000",
+          "comarea": "0",
+          "resarea": "63000",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "14.0000000",
+          "unitsres": "14",
+          "unitstotal": "14",
+          "lotfront": "67.0800000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "58.0000000",
+          "bldgdepth": "75.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "715500.00000",
+          "assesstot": "7698600.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1928",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "12.52000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720062.00000000",
+          "tract2010": "10601",
+          "xcoord": "995385",
+          "ycoord": "215464",
+          "latitude": "40.7580683",
+          "longitude": "-73.9598071",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.95959376203,
+                40.75815242678
+              ],
+              [
+                -73.959623545937,
+                40.75811181183
+              ],
+              [
+                -73.959867849611,
+                40.758213850997
+              ],
+              [
+                -73.959838415938,
+                40.758254612283
+              ],
+              [
+                -73.95959376203,
+                40.75815242678
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720066",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "66",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "31 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "31 SUTTON PLACE LLC",
+          "lotarea": "1250",
+          "bldgarea": "2880",
+          "comarea": "0",
+          "resarea": "2080",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "16.6700000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "40.0000000",
+          "ext": "E",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "91800.00000",
+          "assesstot": "243480.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "2.30000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720066.00000000",
+          "tract2010": "10601",
+          "xcoord": "995406",
+          "ycoord": "215502",
+          "latitude": "40.7581726",
+          "longitude": "-73.9597313",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.95956533018,
+                40.75819119843
+              ],
+              [
+                -73.95959376203,
+                40.75815242678
+              ],
+              [
+                -73.959838415938,
+                40.758254612283
+              ],
+              [
+                -73.959810319536,
+                40.758293523236
+              ],
+              [
+                -73.95956533018,
+                40.75819119843
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720067",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "67",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "33 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "B1",
+          "landuse": "1",
+          "easements": "0",
+          "ownername": "WONG THOMAS W",
+          "lotarea": "1250",
+          "bldgarea": "3200",
+          "comarea": "0",
+          "resarea": "2400",
+          "officearea": "0",
+          "retailarea": "0",
+          "garagearea": "0",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "3.0000000",
+          "unitsres": "2",
+          "unitstotal": "2",
+          "lotfront": "16.6700000",
+          "lotdepth": "75.0000000",
+          "bldgfront": "16.6700000",
+          "bldgdepth": "40.0000000",
+          "ext": "E",
+          "proxcode": "3",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "1",
+          "assessland": "40200.00000",
+          "assesstot": "253860.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "1899",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "2.56000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720067.00000000",
+          "tract2010": "10601",
+          "xcoord": "995414",
+          "ycoord": "215517",
+          "latitude": "40.7582138",
+          "longitude": "-73.9597024",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.959141368793,
+                40.758332190412
+              ],
+              [
+                -73.959317828783,
+                40.758087821745
+              ],
+              [
+                -73.95956533018,
+                40.75819119843
+              ],
+              [
+                -73.959810319536,
+                40.758293523236
+              ],
+              [
+                -73.959633859883,
+                40.758537893353
+              ],
+              [
+                -73.959141368793,
+                40.758332190412
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720073",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "73",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6001",
+          "schooldist": "2",
+          "council": "5",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "35 SUTTON PLACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "D4",
+          "landuse": "3",
+          "easements": "0",
+          "ownername": "SUTTON OWNERS CORP",
+          "lotarea": "15050",
+          "bldgarea": "247000",
+          "comarea": "15000",
+          "resarea": "232000",
+          "officearea": "5000",
+          "retailarea": "0",
+          "garagearea": "10000",
+          "strgearea": "0",
+          "factryarea": "0",
+          "otherarea": "0",
+          "areasource": "2",
+          "numbldgs": "1",
+          "numfloors": "20.0000000",
+          "unitsres": "127",
+          "unitstotal": "130",
+          "lotfront": "100.3300000",
+          "lotdepth": "150.0000000",
+          "bldgfront": "100.0000000",
+          "bldgdepth": "150.0000000",
+          "ext": "N",
+          "proxcode": "2",
+          "irrlotcode": false,
+          "lottype": "3",
+          "bsmtcode": "2",
+          "assessland": "4815000.00000",
+          "assesstot": "32120100.00000",
+          "exempttot": "187384.00000",
+          "yearbuilt": "1960",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "16.41000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720073.00000000",
+          "tract2010": "10601",
+          "xcoord": "995477",
+          "ycoord": "215550",
+          "latitude": "40.7583043",
+          "longitude": "-73.9594749",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016003",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.958944147427,
+                40.758249815533
+              ],
+              [
+                -73.958944710344,
+                40.758248047854
+              ],
+              [
+                -73.958945910007,
+                40.758246169383
+              ],
+              [
+                -73.95894860923,
+                40.758243095527
+              ],
+              [
+                -73.958950557802,
+                40.75824053364
+              ],
+              [
+                -73.958953110923,
+                40.758237623451
+              ],
+              [
+                -73.958956258852,
+                40.75823517582
+              ],
+              [
+                -73.958960230083,
+                40.758232786101
+              ],
+              [
+                -73.95896435204,
+                40.758230224987
+              ],
+              [
+                -73.958968453256,
+                40.758226833328
+              ],
+              [
+                -73.958976801431,
+                40.7582219662
+              ],
+              [
+                -73.958983638457,
+                40.758217604446
+              ],
+              [
+                -73.958987263877,
+                40.75821555539
+              ],
+              [
+                -73.958990552861,
+                40.7582136348
+              ],
+              [
+                -73.958998239826,
+                40.758209588136
+              ],
+              [
+                -73.959004564229,
+                40.75820484817
+              ],
+              [
+                -73.959010477116,
+                40.758200612563
+              ],
+              [
+                -73.959016473221,
+                40.758197789321
+              ],
+              [
+                -73.959022804917,
+                40.758194710432
+              ],
+              [
+                -73.95902686119,
+                40.758192266636
+              ],
+              [
+                -73.959030571542,
+                40.758190346195
+              ],
+              [
+                -73.959034961459,
+                40.758186302572
+              ],
+              [
+                -73.959039009113,
+                40.758182844842
+              ],
+              [
+                -73.959042128991,
+                40.758180923488
+              ],
+              [
+                -73.959046941728,
+                40.758177526457
+              ],
+              [
+                -73.959050398927,
+                40.758175541281
+              ],
+              [
+                -73.959054359793,
+                40.758173465641
+              ],
+              [
+                -73.95905977575,
+                40.758167368523
+              ],
+              [
+                -73.959063662607,
+                40.758163924787
+              ],
+              [
+                -73.959069275402,
+                40.758160809805
+              ],
+              [
+                -73.959077480767,
+                40.758155235046
+              ],
+              [
+                -73.959084191345,
+                40.758150611151
+              ],
+              [
+                -73.959091548633,
+                40.758143188107
+              ],
+              [
+                -73.95909824326,
+                40.758137449092
+              ],
+              [
+                -73.959101050714,
+                40.758134168691
+              ],
+              [
+                -73.959101699384,
+                40.758132692643
+              ],
+              [
+                -73.959102132732,
+                40.758129740242
+              ],
+              [
+                -73.959101918316,
+                40.758126786908
+              ],
+              [
+                -73.959101704823,
+                40.758123834276
+              ],
+              [
+                -73.959100842139,
+                40.758121701413
+              ],
+              [
+                -73.959098037909,
+                40.758119731579
+              ],
+              [
+                -73.959095017853,
+                40.758117106091
+              ],
+              [
+                -73.959092213423,
+                40.758115464396
+              ],
+              [
+                -73.959089624297,
+                40.75811382348
+              ],
+              [
+                -73.95908638813,
+                40.758112510474
+              ],
+              [
+                -73.959082719405,
+                40.758111360331
+              ],
+              [
+                -73.959079482113,
+                40.758110374762
+              ],
+              [
+                -73.959061090566,
+                40.758105915504
+              ],
+              [
+                -73.959048573876,
+                40.758103450359
+              ],
+              [
+                -73.959041884711,
+                40.758101807282
+              ],
+              [
+                -73.95903735332,
+                40.758100001253
+              ],
+              [
+                -73.959033901531,
+                40.75809770375
+              ],
+              [
+                -73.959031097607,
+                40.758095242056
+              ],
+              [
+                -73.959029803189,
+                40.758093436475
+              ],
+              [
+                -73.959031269954,
+                40.75808696133
+              ],
+              [
+                -73.95903520518,
+                40.758079990989
+              ],
+              [
+                -73.959044398385,
+                40.75806534812
+              ],
+              [
+                -73.959050954233,
+                40.75805837871
+              ],
+              [
+                -73.959057510595,
+                40.758052072605
+              ],
+              [
+                -73.95906450647,
+                40.758038795618
+              ],
+              [
+                -73.959072372732,
+                40.75803315469
+              ],
+              [
+                -73.959084270183,
+                40.758017744075
+              ],
+              [
+                -73.959099366361,
+                40.75800139655
+              ],
+              [
+                -73.959228950046,
+                40.758056361981
+              ],
+              [
+                -73.959055630595,
+                40.758296380089
+              ],
+              [
+                -73.958944147427,
+                40.758249815533
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720086",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "86",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6000",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10022",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "RIVERVIEW TERRACE",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "U7",
+          "landuse": "7",
+          "easements": "0",
+          "ownertype": "X",
+          "ownername": "NYS DEPARTMENT OF TRANSPORTATION",
+          "lotarea": "3209",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "100.4200000",
+          "lotdepth": "37.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": false,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "0.00000",
+          "assesstot": "0.00000",
+          "exempttot": "0.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720086.00000000",
+          "tract2010": "10601",
+          "xcoord": "995582",
+          "ycoord": "215488",
+          "latitude": "40.7581340",
+          "longitude": "-73.9590960",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "firm07_flag": "1",
+          "pfirm15_flag": "1",
+          "dcpedited": "t",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016002",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.958853533517,
+                40.758211966325
+              ],
+              [
+                -73.95885669714,
+                40.758213287743
+              ],
+              [
+                -73.958797446846,
+                40.758276197736
+              ],
+              [
+                -73.9587947904,
+                40.758274337561
+              ],
+              [
+                -73.958853533517,
+                40.758211966325
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720088",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "88",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6003",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10065",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "EAST 59 STREET",
+          "zonedist1": "R10",
+          "splitzone": false,
+          "bldgclass": "T2",
+          "landuse": "7",
+          "easements": "0",
+          "ownertype": "C",
+          "ownername": "NYC DEPARTMENT OF SMALL BUSINESS SERVICES",
+          "lotarea": "60",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "30.0800000",
+          "lotdepth": "2.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "5",
+          "bsmtcode": "0",
+          "assessland": "16731.00000",
+          "assesstot": "16731.00000",
+          "exempttot": "16731.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720088.00000000",
+          "tract2010": "10601",
+          "xcoord": "995657",
+          "ycoord": "215525",
+          "latitude": "40.7582354",
+          "longitude": "-73.9588252",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "firm07_flag": "1",
+          "pfirm15_flag": "1",
+          "dcpedited": "t",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016000",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.95885669714,
+                40.758213287743
+              ],
+              [
+                -73.958853533517,
+                40.758211966325
+              ],
+              [
+                -73.95926751569,
+                40.757744831125
+              ],
+              [
+                -73.959270679299,
+                40.757746152532
+              ],
+              [
+                -73.9593569772,
+                40.757782197582
+              ],
+              [
+                -73.959337082995,
+                40.757796264036
+              ],
+              [
+                -73.95932286597,
+                40.757809136572
+              ],
+              [
+                -73.959310957865,
+                40.757817935227
+              ],
+              [
+                -73.959294397913,
+                40.757833043482
+              ],
+              [
+                -73.959288384534,
+                40.757836987466
+              ],
+              [
+                -73.959280618952,
+                40.757844275468
+              ],
+              [
+                -73.959271294276,
+                40.757853424954
+              ],
+              [
+                -73.959266308618,
+                40.757857079807
+              ],
+              [
+                -73.959254303172,
+                40.757866369577
+              ],
+              [
+                -73.959250437935,
+                40.757872278239
+              ],
+              [
+                -73.959247279335,
+                40.757875599274
+              ],
+              [
+                -73.959243634342,
+                40.757879474531
+              ],
+              [
+                -73.959238531777,
+                40.757883902965
+              ],
+              [
+                -73.959233186185,
+                40.757888330609
+              ],
+              [
+                -73.959226360472,
+                40.75789240851
+              ],
+              [
+                -73.959223871007,
+                40.757894018817
+              ],
+              [
+                -73.959216618048,
+                40.75790165762
+              ],
+              [
+                -73.959206401117,
+                40.757910155424
+              ],
+              [
+                -73.959196184052,
+                40.757917358936
+              ],
+              [
+                -73.959185954777,
+                40.757927897243
+              ],
+              [
+                -73.959183821959,
+                40.757929568103
+              ],
+              [
+                -73.95916995145,
+                40.757943861511
+              ],
+              [
+                -73.959166605208,
+                40.75794726539
+              ],
+              [
+                -73.959155929883,
+                40.757954335934
+              ],
+              [
+                -73.959152386041,
+                40.757957495922
+              ],
+              [
+                -73.959148687102,
+                40.757960421168
+              ],
+              [
+                -73.959144527345,
+                40.757962878984
+              ],
+              [
+                -73.959143294862,
+                40.757964048467
+              ],
+              [
+                -73.959131219655,
+                40.757978540656
+              ],
+              [
+                -73.959123687054,
+                40.757984075606
+              ],
+              [
+                -73.959115912802,
+                40.75798887198
+              ],
+              [
+                -73.95910641184,
+                40.75799610525
+              ],
+              [
+                -73.959099366361,
+                40.75800139655
+              ],
+              [
+                -73.959084270183,
+                40.758017744075
+              ],
+              [
+                -73.959072372732,
+                40.75803315469
+              ],
+              [
+                -73.95906450647,
+                40.758038795618
+              ],
+              [
+                -73.959057510595,
+                40.758052072605
+              ],
+              [
+                -73.959050954233,
+                40.75805837871
+              ],
+              [
+                -73.959044398385,
+                40.75806534812
+              ],
+              [
+                -73.95903520518,
+                40.758079990989
+              ],
+              [
+                -73.959031269954,
+                40.75808696133
+              ],
+              [
+                -73.959029803189,
+                40.758093436475
+              ],
+              [
+                -73.959031097607,
+                40.758095242056
+              ],
+              [
+                -73.959033901531,
+                40.75809770375
+              ],
+              [
+                -73.95903735332,
+                40.758100001253
+              ],
+              [
+                -73.959041884711,
+                40.758101807282
+              ],
+              [
+                -73.959048573876,
+                40.758103450359
+              ],
+              [
+                -73.959061090566,
+                40.758105915504
+              ],
+              [
+                -73.959079482113,
+                40.758110374762
+              ],
+              [
+                -73.959082719405,
+                40.758111360331
+              ],
+              [
+                -73.95908638813,
+                40.758112510474
+              ],
+              [
+                -73.959089624297,
+                40.75811382348
+              ],
+              [
+                -73.959092213423,
+                40.758115464396
+              ],
+              [
+                -73.959095017853,
+                40.758117106091
+              ],
+              [
+                -73.959098037909,
+                40.758119731579
+              ],
+              [
+                -73.959100842139,
+                40.758121701413
+              ],
+              [
+                -73.959101704823,
+                40.758123834276
+              ],
+              [
+                -73.959101918316,
+                40.758126786908
+              ],
+              [
+                -73.959102132732,
+                40.758129740242
+              ],
+              [
+                -73.959101699384,
+                40.758132692643
+              ],
+              [
+                -73.959101050714,
+                40.758134168691
+              ],
+              [
+                -73.95909824326,
+                40.758137449092
+              ],
+              [
+                -73.959091548633,
+                40.758143188107
+              ],
+              [
+                -73.959084191345,
+                40.758150611151
+              ],
+              [
+                -73.959077480767,
+                40.758155235046
+              ],
+              [
+                -73.959069275402,
+                40.758160809805
+              ],
+              [
+                -73.959063662607,
+                40.758163924787
+              ],
+              [
+                -73.95905977575,
+                40.758167368523
+              ],
+              [
+                -73.959054359793,
+                40.758173465641
+              ],
+              [
+                -73.959050398927,
+                40.758175541281
+              ],
+              [
+                -73.959046941728,
+                40.758177526457
+              ],
+              [
+                -73.959042128991,
+                40.758180923488
+              ],
+              [
+                -73.959039009113,
+                40.758182844842
+              ],
+              [
+                -73.959034961459,
+                40.758186302572
+              ],
+              [
+                -73.959030571542,
+                40.758190346195
+              ],
+              [
+                -73.95902686119,
+                40.758192266636
+              ],
+              [
+                -73.959022804917,
+                40.758194710432
+              ],
+              [
+                -73.959016473221,
+                40.758197789321
+              ],
+              [
+                -73.959010477116,
+                40.758200612563
+              ],
+              [
+                -73.959004564229,
+                40.75820484817
+              ],
+              [
+                -73.958998239826,
+                40.758209588136
+              ],
+              [
+                -73.958990552861,
+                40.7582136348
+              ],
+              [
+                -73.958987263877,
+                40.75821555539
+              ],
+              [
+                -73.958983638457,
+                40.758217604446
+              ],
+              [
+                -73.958976801431,
+                40.7582219662
+              ],
+              [
+                -73.958968453256,
+                40.758226833328
+              ],
+              [
+                -73.95896435204,
+                40.758230224987
+              ],
+              [
+                -73.958960230083,
+                40.758232786101
+              ],
+              [
+                -73.958956258852,
+                40.75823517582
+              ],
+              [
+                -73.958953110923,
+                40.758237623451
+              ],
+              [
+                -73.958950557802,
+                40.75824053364
+              ],
+              [
+                -73.95894860923,
+                40.758243095527
+              ],
+              [
+                -73.958945910007,
+                40.758246169383
+              ],
+              [
+                -73.958944710344,
+                40.758248047854
+              ],
+              [
+                -73.958944147427,
+                40.758249815533
+              ],
+              [
+                -73.95885669714,
+                40.758213287743
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bbl": "1013720090",
+        "pluto": {
+          "borough": "MN",
+          "block": "1372",
+          "lot": "90",
+          "cd": "106",
+          "ct2010": "106.01",
+          "cb2010": "6003",
+          "schooldist": "2",
+          "council": "4",
+          "zipcode": "10065",
+          "firecomp": "E008",
+          "policeprct": "17",
+          "healtharea": "4900",
+          "sanitboro": "1",
+          "sanitsub": "3B",
+          "address": "EAST 59 STREET",
+          "zonedist1": "R10",
+          "zonedist2": "R8B",
+          "splitzone": true,
+          "bldgclass": "T2",
+          "landuse": "7",
+          "easements": "0",
+          "ownertype": "C",
+          "ownername": "NYC DEPARTMENT OF SMALL BUSINESS SERVICES",
+          "lotarea": "4400",
+          "bldgarea": "0",
+          "areasource": "7",
+          "numbldgs": "0",
+          "unitsres": "0",
+          "unitstotal": "0",
+          "lotfront": "201.8300000",
+          "lotdepth": "27.0000000",
+          "bldgfront": "0.0000000",
+          "bldgdepth": "0.0000000",
+          "ext": "N",
+          "proxcode": "0",
+          "irrlotcode": true,
+          "lottype": "2",
+          "bsmtcode": "0",
+          "assessland": "47250.00000",
+          "assesstot": "47250.00000",
+          "exempttot": "47250.00000",
+          "yearbuilt": "0",
+          "yearalter1": "0",
+          "yearalter2": "0",
+          "builtfar": "0.00000000000",
+          "residfar": "10.00000000000",
+          "commfar": "0.00000000000",
+          "facilfar": "10.00000000000",
+          "affresfar": "12.00000000000",
+          "mnffar": "0.00000000000",
+          "borocode": "1",
+          "bbl": "1013720090.00000000",
+          "tract2010": "10601",
+          "xcoord": "995623",
+          "ycoord": "215524",
+          "latitude": "40.7582327",
+          "longitude": "-73.9589480",
+          "zonemap": "8d",
+          "sanborn": "106E069",
+          "taxmap": "10507",
+          "plutomapid": "1",
+          "version": "26v2",
+          "sanitdistrict": "6",
+          "healthcenterdistrict": "13",
+          "firm07_flag": "1",
+          "pfirm15_flag": "1",
+          "dcpedited": "t",
+          "bct2020": "1010601",
+          "bctcb2020": "10106016001",
+          "transitzone": "Manhattan Core and Long Island City Parking Areas"
+        },
+        "stratum": "relative_middle",
+        "role": "untouched_geographic_validation_v6",
+        "zoning_lot_status": "UNVERIFIED",
+        "capacity_eligible": false
+      }
+    }
+  ]
+}

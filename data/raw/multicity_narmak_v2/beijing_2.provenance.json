@@ -1,0 +1,35 @@
+{
+  "file": "beijing_2.parquet",
+  "release": "2026-10-21.0",
+  "command": [
+    "C:\\Program Files\\Python314\\python.exe",
+    "-m",
+    "overturemaps",
+    "download",
+    "--bbox=116.45411202063619,39.935467850102484,116.4658872119494,39.94453185964004",
+    "-f",
+    "geoparquet",
+    "--type",
+    "building",
+    "--release",
+    "2026-10-21.0",
+    "--connect_timeout",
+    "10",
+    "--request_timeout",
+    "30",
+    "-o",
+    "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\beijing_2.parquet"
+  ],
+  "bbox_wgs84": [
+    116.45411202063619,
+    39.935467850102484,
+    116.4658872119494,
+    39.94453185964004
+  ],
+  "retrieved_utc": "2026-10-22T15:50:40.942846+00:00",
+  "client_version": "1.0.2",
+  "sha256": "badcf75d7a93ad2b6ffc0b3e232687a5af809fb84fd5617f2d4e8fce32c45056",
+  "bytes": 88494,
+  "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+  "license": "ODbL"
+}

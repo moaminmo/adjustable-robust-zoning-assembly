@@ -1,0 +1,35 @@
+{
+  "file": "london_3.parquet",
+  "release": "2026-10-21.0",
+  "command": [
+    "C:\\Program Files\\Python314\\python.exe",
+    "-m",
+    "overturemaps",
+    "download",
+    "--bbox=-0.08738550943596976,51.48538873072228,-0.07261305215638689,51.494610852303154",
+    "-f",
+    "geoparquet",
+    "--type",
+    "building",
+    "--release",
+    "2026-10-21.0",
+    "--connect_timeout",
+    "10",
+    "--request_timeout",
+    "30",
+    "-o",
+    "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\london_3.parquet"
+  ],
+  "bbox_wgs84": [
+    -0.08738550943596976,
+    51.48538873072228,
+    -0.07261305215638689,
+    51.494610852303154
+  ],
+  "retrieved_utc": "2026-10-22T15:50:05.684969+00:00",
+  "client_version": "1.0.2",
+  "sha256": "4057ba110cd944aa32d675deaa7313a418cbdbe25d24a315eb93a613c42670b6",
+  "bytes": 165887,
+  "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+  "license": "ODbL"
+}
