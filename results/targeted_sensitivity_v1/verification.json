@@ -1,0 +1,280 @@
+{
+  "status": "PASS",
+  "cells": 30,
+  "seconds": 118.57702250000148,
+  "reports": [
+    {
+      "capacity": 149,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "reference",
+      "budget": 10
+    },
+    {
+      "capacity": 148,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "Q5",
+      "budget": 10
+    },
+    {
+      "capacity": 149,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "Q15",
+      "budget": 10
+    },
+    {
+      "capacity": 148,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "K2",
+      "budget": 10
+    },
+    {
+      "capacity": 149,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "K6",
+      "budget": 10
+    },
+    {
+      "capacity": 176,
+      "policies_checked": 1024,
+      "events_on_incumbent": 438,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "n15",
+      "budget": 10
+    },
+    {
+      "capacity": 153,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "dwelling90",
+      "budget": 10
+    },
+    {
+      "capacity": 144,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "dwelling110",
+      "budget": 10
+    },
+    {
+      "capacity": 216,
+      "policies_checked": 1024,
+      "events_on_incumbent": 6,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "no_unavailable",
+      "budget": 10
+    },
+    {
+      "capacity": 114,
+      "policies_checked": 1024,
+      "events_on_incumbent": 7062,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "two_unavailable",
+      "budget": 10
+    },
+    {
+      "capacity": 149,
+      "policies_checked": 903,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "FAR_weight2",
+      "budget": 10
+    },
+    {
+      "capacity": 149,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "FAR_weight2",
+      "budget": 15
+    },
+    {
+      "capacity": 149,
+      "policies_checked": 903,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "clearance_weight2",
+      "budget": 10
+    },
+    {
+      "capacity": 149,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "clearance_weight2",
+      "budget": 15
+    },
+    {
+      "capacity": 101,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "reference",
+      "budget": 10
+    },
+    {
+      "capacity": 101,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "Q5",
+      "budget": 10
+    },
+    {
+      "capacity": 101,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "Q15",
+      "budget": 10
+    },
+    {
+      "capacity": 91,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "K2",
+      "budget": 10
+    },
+    {
+      "capacity": 102,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "K6",
+      "budget": 10
+    },
+    {
+      "capacity": 150,
+      "policies_checked": 1024,
+      "events_on_incumbent": 432,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "n15",
+      "budget": 10
+    },
+    {
+      "capacity": 107,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "dwelling90",
+      "budget": 10
+    },
+    {
+      "capacity": 97,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "dwelling110",
+      "budget": 10
+    },
+    {
+      "capacity": 139,
+      "policies_checked": 1024,
+      "events_on_incumbent": 6,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "no_unavailable",
+      "budget": 10
+    },
+    {
+      "capacity": 64,
+      "policies_checked": 1024,
+      "events_on_incumbent": 7356,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "two_unavailable",
+      "budget": 10
+    },
+    {
+      "capacity": 101,
+      "policies_checked": 903,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "FAR_weight2",
+      "budget": 10
+    },
+    {
+      "capacity": 101,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "FAR_weight2",
+      "budget": 15
+    },
+    {
+      "capacity": 101,
+      "policies_checked": 903,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "clearance_weight2",
+      "budget": 10
+    },
+    {
+      "capacity": 101,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "clearance_weight2",
+      "budget": 15
+    },
+    {
+      "capacity": 135,
+      "policies_checked": 1024,
+      "events_on_incumbent": 294,
+      "status": "PASS",
+      "group": "relative_small",
+      "variant": "equal_local_caps",
+      "budget": 10
+    },
+    {
+      "capacity": 74,
+      "policies_checked": 1024,
+      "events_on_incumbent": 300,
+      "status": "PASS",
+      "group": "relative_middle",
+      "variant": "equal_local_caps",
+      "budget": 10
+    }
+  ],
+  "source_sha256": "a86afa7271e76f37c27b26630b242f914465b703497cb85f604b0d50141a9eb3",
+  "results_sha256": "4b5a7543a240244736329c9a27b41fa1685c48f38246baaa0111515bc86afd21",
+  "allocation_sha256": "8d267a8e61418afb2debe621b2d5d86873382035cd7e15e1511eaec590096c86"
+}

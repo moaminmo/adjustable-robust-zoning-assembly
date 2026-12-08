@@ -1,0 +1,276 @@
+{
+  "scope": "Coverage supplement and illustrative map; not cadastral data or legal capacity",
+  "protocol": {
+    "version": "2.0",
+    "registered_date": "2026-10-22",
+    "purpose": "Improve source coverage and map readability, preserving original Tehran pilot windows",
+    "source": "Overture Maps buildings",
+    "release": "2026-10-21.0",
+    "source_license": "ODbL; retain feature-level sources and attribution",
+    "epsg": 32639,
+    "window_side_m": 1000,
+    "sites": [
+      {
+        "id": "tehran_1",
+        "centre": [
+          51.405,
+          35.693
+        ],
+        "role": "original pilot site 1"
+      },
+      {
+        "id": "tehran_2",
+        "centre": [
+          51.42,
+          35.727
+        ],
+        "role": "original pilot site 2"
+      },
+      {
+        "id": "tehran_3",
+        "centre": [
+          51.3,
+          35.746
+        ],
+        "role": "original pilot site 3"
+      },
+      {
+        "id": "narmak",
+        "centre": [
+          51.49,
+          35.735
+        ],
+        "role": "additional purposive illustrative residential-grid site; not part of original five-city sample"
+      }
+    ],
+    "selection_note": "Keep first three sites unchanged. Narmak added for an interpretable grid example before inspecting Overture counts or policy outcomes. No claim of representative Tehran sampling.",
+    "qa": "No invented or auto-completed footprints; keep raw source, reject invalid geometry, report source composition and numeric checks; no cadastral/policy inference"
+  },
+  "sites": [
+    {
+      "id": "tehran_1",
+      "centre": [
+        51.405,
+        35.693
+      ],
+      "role": "original pilot site 1",
+      "source_release": "2026-10-21.0",
+      "raw_bbox_rows": 834,
+      "accepted_centroid_inside": 795,
+      "original_osm_closed_way_count": 122,
+      "rejected": [],
+      "duplicate_ids": [],
+      "offset_failures": [],
+      "source_feature_memberships": {
+        "Microsoft ML Buildings": 672,
+        "OpenStreetMap": 123
+      },
+      "provenance": {
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=51.39945130913086,35.68847319243083,51.41054931279455,35.69752655663364",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\tehran_v2\\tehran_1.parquet"
+        ],
+        "bbox_wgs84": [
+          51.39945130913086,
+          35.68847319243083,
+          51.41054931279455,
+          35.69752655663364
+        ],
+        "release": "2026-10-21.0",
+        "client_version": "1.0.2",
+        "retrieved_utc": "2026-10-22T15:42:04.104029+00:00",
+        "sha256": "2fcbbc3fe8c49e4aa6251ccaf93eece47bb07ca2a02d4665b8c171e04e65dc2b",
+        "bytes": 154663,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL",
+        "feature_provenance": "sources column retained in raw Parquet and processed GeoJSON",
+        "file": "tehran_1.parquet"
+      },
+      "source_independence": "Not independent: Overture includes OSM; counts do not establish accuracy or completeness"
+    },
+    {
+      "id": "tehran_2",
+      "centre": [
+        51.42,
+        35.727
+      ],
+      "role": "original pilot site 2",
+      "source_release": "2026-10-21.0",
+      "raw_bbox_rows": 970,
+      "accepted_centroid_inside": 894,
+      "original_osm_closed_way_count": 320,
+      "rejected": [],
+      "duplicate_ids": [],
+      "offset_failures": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 320,
+        "Microsoft ML Buildings": 574
+      },
+      "provenance": {
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=51.414448099065424,35.72247252202905,51.4255525238978,35.73152722694872",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\tehran_v2\\tehran_2.parquet"
+        ],
+        "bbox_wgs84": [
+          51.414448099065424,
+          35.72247252202905,
+          51.4255525238978,
+          35.73152722694872
+        ],
+        "release": "2026-10-21.0",
+        "client_version": "1.0.2",
+        "retrieved_utc": "2026-10-22T15:42:31.870869+00:00",
+        "sha256": "23e9403804bc9f68197a16e1af7f33558238f39776bef58f3cc28ca4e9afb2bd",
+        "bytes": 190124,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL",
+        "feature_provenance": "sources column retained in raw Parquet and processed GeoJSON",
+        "file": "tehran_2.parquet"
+      },
+      "source_independence": "Not independent: Overture includes OSM; counts do not establish accuracy or completeness"
+    },
+    {
+      "id": "tehran_3",
+      "centre": [
+        51.3,
+        35.746
+      ],
+      "role": "original pilot site 3",
+      "source_release": "2026-10-21.0",
+      "raw_bbox_rows": 758,
+      "accepted_centroid_inside": 721,
+      "original_osm_closed_way_count": 31,
+      "rejected": [],
+      "duplicate_ids": [],
+      "offset_failures": [],
+      "source_feature_memberships": {
+        "Microsoft ML Buildings": 687,
+        "OpenStreetMap": 34
+      },
+      "provenance": {
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=51.294453462378534,35.741477982730814,51.305547161200856,35.750521764247026",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\tehran_v2\\tehran_3.parquet"
+        ],
+        "bbox_wgs84": [
+          51.294453462378534,
+          35.741477982730814,
+          51.305547161200856,
+          35.750521764247026
+        ],
+        "release": "2026-10-21.0",
+        "client_version": "1.0.2",
+        "retrieved_utc": "2026-10-22T15:42:49.004282+00:00",
+        "sha256": "5d056cf7534caa354e32843552260c8d71edefc4de3120d23381bc621bbd8e71",
+        "bytes": 141551,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL",
+        "feature_provenance": "sources column retained in raw Parquet and processed GeoJSON",
+        "file": "tehran_3.parquet"
+      },
+      "source_independence": "Not independent: Overture includes OSM; counts do not establish accuracy or completeness"
+    },
+    {
+      "id": "narmak",
+      "centre": [
+        51.49,
+        35.735
+      ],
+      "role": "additional purposive illustrative residential-grid site; not part of original five-city sample",
+      "source_release": "2026-10-21.0",
+      "raw_bbox_rows": 550,
+      "accepted_centroid_inside": 533,
+      "original_osm_closed_way_count": null,
+      "rejected": [],
+      "duplicate_ids": [],
+      "offset_failures": [],
+      "source_feature_memberships": {
+        "Microsoft ML Buildings": 522,
+        "OpenStreetMap": 11
+      },
+      "provenance": {
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=51.4844436479273,35.730469352034724,51.4955569752573,35.73953039793345",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\tehran_v2\\narmak.parquet"
+        ],
+        "bbox_wgs84": [
+          51.4844436479273,
+          35.730469352034724,
+          51.4955569752573,
+          35.73953039793345
+        ],
+        "release": "2026-10-21.0",
+        "client_version": "1.0.2",
+        "retrieved_utc": "2026-10-22T15:43:15.560824+00:00",
+        "sha256": "4c1b98007a8cde6c41620ddad49daf9a120ea652fc770b07bb869938bb6a77f8",
+        "bytes": 110465,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL",
+        "feature_provenance": "sources column retained in raw Parquet and processed GeoJSON",
+        "file": "narmak.parquet"
+      },
+      "source_independence": "Not independent: Overture includes OSM; counts do not establish accuracy or completeness"
+    }
+  ],
+  "total_accepted": 2943
+}

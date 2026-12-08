@@ -1,0 +1,70 @@
+{
+  "version": "targeted_sensitivity_v1",
+  "role": "One-factor-at-a-time structural sensitivity analysis on Small-lot and Mid-lot cohorts",
+  "groups": [
+    "relative_small",
+    "relative_middle"
+  ],
+  "variants": [
+    {
+      "name": "reference"
+    },
+    {
+      "name": "Q5",
+      "q": 5
+    },
+    {
+      "name": "Q15",
+      "q": 15
+    },
+    {
+      "name": "K2",
+      "k": 2
+    },
+    {
+      "name": "K6",
+      "k": 6
+    },
+    {
+      "name": "n15",
+      "n": 15
+    },
+    {
+      "name": "dwelling90",
+      "dwelling": 90
+    },
+    {
+      "name": "dwelling110",
+      "dwelling": 110
+    },
+    {
+      "name": "no_unavailable",
+      "blocked": 0
+    },
+    {
+      "name": "two_unavailable",
+      "blocked": 2
+    },
+    {
+      "name": "FAR_weight2",
+      "costs": [
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "clearance_weight2",
+      "costs": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "exposure_cap": 20,
+  "target_rule": "Retain fixed baseline targets 160 and 107 across sensitivity perturbations",
+  "budgets": "B=10, plus complete-menu B=15 under alternative credit weights"
+}
