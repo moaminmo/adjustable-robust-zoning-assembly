@@ -1,0 +1,18 @@
+{
+  "version": "2.0",
+  "registered_date": "2026-10-22",
+  "purpose": "Improve source coverage and map readability, preserving original Tehran pilot windows",
+  "source": "Overture Maps buildings",
+  "release": "2026-10-21.0",
+  "source_license": "ODbL; retain feature-level sources and attribution",
+  "epsg": 32639,
+  "window_side_m": 1000,
+  "sites": [
+    {"id": "tehran_1", "centre": [51.405, 35.693], "role": "original pilot site 1"},
+    {"id": "tehran_2", "centre": [51.420, 35.727], "role": "original pilot site 2"},
+    {"id": "tehran_3", "centre": [51.300, 35.746], "role": "original pilot site 3"},
+    {"id": "narmak", "centre": [51.490, 35.735], "role": "additional purposive illustrative residential-grid site; not part of original five-city sample"}
+  ],
+  "selection_note": "Keep first three sites unchanged. Narmak added for an interpretable grid example before inspecting Overture counts or policy outcomes. No claim of representative Tehran sampling.",
+  "qa": "No invented or auto-completed footprints; keep raw source, reject invalid geometry, report source composition and numeric checks; no cadastral/policy inference"
+}

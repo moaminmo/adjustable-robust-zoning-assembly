@@ -1,0 +1,18 @@
+{
+  "groups": [
+    "development",
+    "relative_small",
+    "relative_middle",
+    "relative_large"
+  ],
+  "exposure_caps": [
+    20,
+    null
+  ],
+  "gamma_typology": 1,
+  "gamma_unavailability": 1,
+  "target": "Same 25%-above-attribute-informed baseline targets as availability_v1; no target reselection.",
+  "role": "Prespecified factorial interaction on previously seen geography, not untouched geographic validation.",
+  "scenario": "80 to 100 sqm/unit in at most one area; zero or any one unavailable physical parcel; their Cartesian product.",
+  "claim": "Conditional reform model with observed stock/FAR and assumed pooling; no consent prediction or legal capacity claim."
+}

@@ -1,0 +1,13 @@
+{
+  "role": "Exploratory applicability audit and exclusions sensitivity after observing the original study; not statutory capacity validation",
+  "groups": ["development", "relative_small", "relative_middle", "relative_large"],
+  "source_sections": ["23-21", "23-22", "23-361"],
+  "screening_tiers": {
+    "public_service": ["public_ownership_code", "public_service_land_use"],
+    "plus_designations": ["public_ownership_code", "public_service_land_use", "historic_or_landmark", "special_district"],
+    "plus_split_and_easements": ["public_ownership_code", "public_service_land_use", "historic_or_landmark", "special_district", "split_zone", "recorded_easement", "missing_landuse"]
+  },
+  "fixed_comparison": {"reform_budget": 10, "coordination": 10, "exposure_cap": 20, "per_cell_seconds": 60},
+  "scenario_set": "Exclude flagged parcels permanently, then retain zero-or-one additional parcel unavailability crossed with zero-or-one dwelling-area stress",
+  "interpretation": "Exclusions are analyst-defined conservative scenarios, not legal prohibitions. Empty owner codes do not establish private ownership; X is flagged for review, not equated to public ownership. Unknown zoning-lot status is never converted to verified."
+}

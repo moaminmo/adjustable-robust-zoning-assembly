@@ -1,0 +1,182 @@
+{
+  "version": "lazy_fine_v4",
+  "max_parcels": 10,
+  "max_assembly": 4,
+  "selection": "First development block per NYC borough, first previously sampled section per Paris commune; largest physical component then BFS from smallest parcel ID; at most 10 units",
+  "clearances_m": [
+    2,
+    1
+  ],
+  "policy_costs": [
+    [
+      0,
+      1
+    ]
+  ],
+  "policy_budget": 1,
+  "coordination_budget": 4,
+  "adjacency_min_shared_m": 1.0,
+  "overlap_area_tolerance_sqm": 0.001,
+  "templates": {
+    "widths": [
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "depths": [
+      9,
+      12,
+      18,
+      24,
+      36
+    ],
+    "angles": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165
+    ],
+    "fractions": [
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      0.875
+    ],
+    "upper_length_tolerance_m": 0.001,
+    "upper_area_tolerance_sqm": 1.0
+  },
+  "objective": "sum of largest feasible finite-catalogue rectangle areas, sqm",
+  "scope": "Geometric design benchmark only. Uniform clearances and costs are illustrative experiment parameters, not regulations or monetary estimates.",
+  "timing": "Lean full evaluation does not compute upper bounds on its timed path. Bounds independently audited afterwards. Lazy includes bound preparation and all master calls. Input data loading/projection excluded equally.",
+  "development_cases": [
+    {
+      "city": "new_york",
+      "key": "MN_592",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\MN_592.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "BX_3712",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\BX_3712.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "BK_8797",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\BK_8797.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "QN_793",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\QN_793.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "SI_3711",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\SI_3711.geojson",
+      "section": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75103_AI",
+      "epsg": 2154,
+      "path": "data\\processed\\multicity_v1\\paris_75103.parcelles.geojson",
+      "section": "AI"
+    },
+    {
+      "city": "paris",
+      "key": "paris_75114_DO",
+      "epsg": 2154,
+      "path": "data\\processed\\multicity_v1\\paris_75114.parcelles.geojson",
+      "section": "DO"
+    },
+    {
+      "city": "paris",
+      "key": "paris_75118_CC",
+      "epsg": 2154,
+      "path": "data\\processed\\multicity_v1\\paris_75118.parcelles.geojson",
+      "section": "CC"
+    }
+  ],
+  "validation_cases": [
+    {
+      "city": "new_york",
+      "key": "MN_437",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\MN_437.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "BX_4510",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\BX_4510.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "BK_5511",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\BK_5511.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "QN_9520",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\QN_9520.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "SI_5481",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\SI_5481.geojson",
+      "section": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75103_AN",
+      "epsg": 2154,
+      "path": "data\\processed\\multicity_v1\\paris_75103.parcelles.geojson",
+      "section": "AN"
+    },
+    {
+      "city": "paris",
+      "key": "paris_75114_DR",
+      "epsg": 2154,
+      "path": "data\\processed\\multicity_v1\\paris_75114.parcelles.geojson",
+      "section": "DR"
+    },
+    {
+      "city": "paris",
+      "key": "paris_75118_BV",
+      "epsg": 2154,
+      "path": "data\\processed\\multicity_v1\\paris_75118.parcelles.geojson",
+      "section": "BV"
+    }
+  ],
+  "extra_batch": 16,
+  "repetitions": 3,
+  "interpretation": "Development-informed engineering change; eight separate heldout geometric samples. No novelty, city-regulation, large-scale or statistical-generalization claim. Fine catalogue contains the standard catalogue; increase is actual placement resolution, not simulated delay. Extra batch fixed at 16 before holdout.",
+  "resolution": "fine"
+}

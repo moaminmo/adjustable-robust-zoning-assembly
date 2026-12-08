@@ -1,0 +1,618 @@
+{
+  "version": "policy_holdout_v1",
+  "registered_utc": "2026-10-26T18:49:45.158714+00:00",
+  "selection": "Outcome-blind SHA256 ranking within the retained borough/relative-size screening frame; all selected blocks excluded from all discovered prior case/download keys",
+  "cases": [
+    {
+      "city": "new_york",
+      "key": "MN_468",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/MN_468.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "MN_2120",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/MN_2120.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "MN_1235",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/MN_1235.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    },
+    {
+      "city": "new_york",
+      "key": "BX_2656",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/BX_2656.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "BX_3381",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/BX_3381.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "BX_4417",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/BX_4417.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    },
+    {
+      "city": "new_york",
+      "key": "BK_7361",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/BK_7361.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "BK_4748",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/BK_4748.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "BK_2027",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/BK_2027.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    },
+    {
+      "city": "new_york",
+      "key": "QN_3532",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/QN_3532.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "QN_9456",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/QN_9456.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "QN_16264",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/QN_16264.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    },
+    {
+      "city": "new_york",
+      "key": "SI_5674",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/SI_5674.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "SI_387",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/SI_387.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "SI_7939",
+      "epsg": 32618,
+      "path": "data/processed/policy_holdout_v1/SI_7939.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    }
+  ],
+  "downloads": [
+    {
+      "case": {
+        "city": "new_york",
+        "key": "MN_468",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/MN_468.geojson",
+        "section": null,
+        "stratum": "relative_small"
+      },
+      "borough": "MN",
+      "code": "1",
+      "block": 468,
+      "selection_hash": "0017027dc13acf3edad8b1a3215aaee6bb874fb10a815a92627fc7a2513b4986",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27MN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_MN_a776bed6e2e342c349d5.json",
+        "retrieved_utc": "2026-10-22T15:15:37.249076+00:00",
+        "sha256": "06be75303cde9d42a635fd31624b68ff7cf990de68322a66f6bf3f812416abeb",
+        "bytes": 89994,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNWUGExTXR5N0ItRDJ0cmVfVDNvVkNvRzVKWW8---gziqnnLlNz7A6N1AWWjaexMIcYBTXbw--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "MN_2120",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/MN_2120.geojson",
+        "section": null,
+        "stratum": "relative_middle"
+      },
+      "borough": "MN",
+      "code": "1",
+      "block": 2120,
+      "selection_hash": "002ccb457e4f3768ba15a84e41a99951b98d39d3ff9ad2b8dfb2d038a5323f9c",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27MN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_MN_a776bed6e2e342c349d5.json",
+        "retrieved_utc": "2026-10-22T15:15:37.249076+00:00",
+        "sha256": "06be75303cde9d42a635fd31624b68ff7cf990de68322a66f6bf3f812416abeb",
+        "bytes": 89994,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNWUGExTXR5N0ItRDJ0cmVfVDNvVkNvRzVKWW8---gziqnnLlNz7A6N1AWWjaexMIcYBTXbw--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "MN_1235",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/MN_1235.geojson",
+        "section": null,
+        "stratum": "relative_large"
+      },
+      "borough": "MN",
+      "code": "1",
+      "block": 1235,
+      "selection_hash": "0036d9ba38c454d8266d1f47603812c7b4bdad85fe81aee2abe55ed697dc8cc1",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27MN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_MN_a776bed6e2e342c349d5.json",
+        "retrieved_utc": "2026-10-22T15:15:37.249076+00:00",
+        "sha256": "06be75303cde9d42a635fd31624b68ff7cf990de68322a66f6bf3f812416abeb",
+        "bytes": 89994,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNWUGExTXR5N0ItRDJ0cmVfVDNvVkNvRzVKWW8---gziqnnLlNz7A6N1AWWjaexMIcYBTXbw--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "BX_2656",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/BX_2656.geojson",
+        "section": null,
+        "stratum": "relative_small"
+      },
+      "borough": "BX",
+      "code": "2",
+      "block": 2656,
+      "selection_hash": "007a1bb9e383d003ab3ffec059dc14a9e594dfe788b2f9dd74f628dd6e0c2998",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BX%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_BX_19b39afb1396acae6a14.json",
+        "retrieved_utc": "2026-10-22T15:15:43.450542+00:00",
+        "sha256": "937373f3d7f1f0f9276c227a0b2d41ebcfbd0568a62b417d3258c8c94291a680",
+        "bytes": 282412,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNnZ0NKNFhnODVnb1VCN0dvOXFEdl9zRG5tSUU---gziowBWya_p4sWLld-ijFLN4Yz5x6TA--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "BX_3381",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/BX_3381.geojson",
+        "section": null,
+        "stratum": "relative_middle"
+      },
+      "borough": "BX",
+      "code": "2",
+      "block": 3381,
+      "selection_hash": "01381c9c8b86e0f27a29fb842cb856ca45664fb6332556e896ff0c192adf2c96",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BX%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_BX_19b39afb1396acae6a14.json",
+        "retrieved_utc": "2026-10-22T15:15:43.450542+00:00",
+        "sha256": "937373f3d7f1f0f9276c227a0b2d41ebcfbd0568a62b417d3258c8c94291a680",
+        "bytes": 282412,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNnZ0NKNFhnODVnb1VCN0dvOXFEdl9zRG5tSUU---gziowBWya_p4sWLld-ijFLN4Yz5x6TA--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "BX_4417",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/BX_4417.geojson",
+        "section": null,
+        "stratum": "relative_large"
+      },
+      "borough": "BX",
+      "code": "2",
+      "block": 4417,
+      "selection_hash": "00e4701a7707f763eedf2f7c7665463b1e0ceb9564b027e70292ff621f98416d",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BX%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_BX_19b39afb1396acae6a14.json",
+        "retrieved_utc": "2026-10-22T15:15:43.450542+00:00",
+        "sha256": "937373f3d7f1f0f9276c227a0b2d41ebcfbd0568a62b417d3258c8c94291a680",
+        "bytes": 282412,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNnZ0NKNFhnODVnb1VCN0dvOXFEdl9zRG5tSUU---gziowBWya_p4sWLld-ijFLN4Yz5x6TA--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "BK_7361",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/BK_7361.geojson",
+        "section": null,
+        "stratum": "relative_small"
+      },
+      "borough": "BK",
+      "code": "3",
+      "block": 7361,
+      "selection_hash": "0014aaf0fa631c06bd0895e64aa810faf058d83094e142717afe2e125f513cfb",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BK%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_BK_99267c63df0d3acb1c93.json",
+        "retrieved_utc": "2026-10-22T15:15:38.667960+00:00",
+        "sha256": "9c2b987f50890f023737825966e23b301d42ca4fdff09256140ea40236277c0d",
+        "bytes": 799749,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTMtYVdKcEx2M3lubWUyMGs3ckU3MUtNU0k3aDQ---gzioVylK-0azxrEwrq9Bwz7OhaUxrZg--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "BK_4748",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/BK_4748.geojson",
+        "section": null,
+        "stratum": "relative_middle"
+      },
+      "borough": "BK",
+      "code": "3",
+      "block": 4748,
+      "selection_hash": "00286f52878f3485a440f707f09ed0969fa581727ca9678123ee07912e5174c8",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BK%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_BK_99267c63df0d3acb1c93.json",
+        "retrieved_utc": "2026-10-22T15:15:38.667960+00:00",
+        "sha256": "9c2b987f50890f023737825966e23b301d42ca4fdff09256140ea40236277c0d",
+        "bytes": 799749,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTMtYVdKcEx2M3lubWUyMGs3ckU3MUtNU0k3aDQ---gzioVylK-0azxrEwrq9Bwz7OhaUxrZg--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "BK_2027",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/BK_2027.geojson",
+        "section": null,
+        "stratum": "relative_large"
+      },
+      "borough": "BK",
+      "code": "3",
+      "block": 2027,
+      "selection_hash": "001e5dac4fb5f1fc1f129fe30e6b9686f033c5c39d8e3c37211b3d8e534bd8e5",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BK%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_BK_99267c63df0d3acb1c93.json",
+        "retrieved_utc": "2026-10-22T15:15:38.667960+00:00",
+        "sha256": "9c2b987f50890f023737825966e23b301d42ca4fdff09256140ea40236277c0d",
+        "bytes": 799749,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTMtYVdKcEx2M3lubWUyMGs3ckU3MUtNU0k3aDQ---gzioVylK-0azxrEwrq9Bwz7OhaUxrZg--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "QN_3532",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/QN_3532.geojson",
+        "section": null,
+        "stratum": "relative_small"
+      },
+      "borough": "QN",
+      "code": "4",
+      "block": 3532,
+      "selection_hash": "00121cbd62ed296d163fde186333e6427ac61af571d9297b1a5ffce0dc8bc490",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27QN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_QN_aba335c9cca16f7a708c.json",
+        "retrieved_utc": "2026-10-22T15:15:42.604623+00:00",
+        "sha256": "bad2b8d84e43643c29155787324f39a4827ad72645ec286650ee4ab8a0045212",
+        "bytes": 1323375,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNXcncyUF9ER2QzdV9oZjdGQU5BWVlGYlFvcHM---gzio27n35Ljz5hffR6IIM-TUiqWjSTw--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "QN_9456",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/QN_9456.geojson",
+        "section": null,
+        "stratum": "relative_middle"
+      },
+      "borough": "QN",
+      "code": "4",
+      "block": 9456,
+      "selection_hash": "000bbaaa82d7af72219d2a1b055ece9327bb9da76f86c6483d2e35f01f7b1a31",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27QN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_QN_aba335c9cca16f7a708c.json",
+        "retrieved_utc": "2026-10-22T15:15:42.604623+00:00",
+        "sha256": "bad2b8d84e43643c29155787324f39a4827ad72645ec286650ee4ab8a0045212",
+        "bytes": 1323375,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNXcncyUF9ER2QzdV9oZjdGQU5BWVlGYlFvcHM---gzio27n35Ljz5hffR6IIM-TUiqWjSTw--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "QN_16264",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/QN_16264.geojson",
+        "section": null,
+        "stratum": "relative_large"
+      },
+      "borough": "QN",
+      "code": "4",
+      "block": 16264,
+      "selection_hash": "001c0c9de0a8fd358bbd76b655ffbcb1d70d4811d3a7978f7ceba84e8ef8d37a",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27QN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_QN_aba335c9cca16f7a708c.json",
+        "retrieved_utc": "2026-10-22T15:15:42.604623+00:00",
+        "sha256": "bad2b8d84e43643c29155787324f39a4827ad72645ec286650ee4ab8a0045212",
+        "bytes": 1323375,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNXcncyUF9ER2QzdV9oZjdGQU5BWVlGYlFvcHM---gzio27n35Ljz5hffR6IIM-TUiqWjSTw--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "SI_5674",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/SI_5674.geojson",
+        "section": null,
+        "stratum": "relative_small"
+      },
+      "borough": "SI",
+      "code": "5",
+      "block": 5674,
+      "selection_hash": "0074f24cdf007743880d9f1a39e27a4bb6bd8789fbbda27918cf9d7a824b1c66",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27SI%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_SI_4edda3490cd3248366be.json",
+        "retrieved_utc": "2026-10-22T15:15:47.988602+00:00",
+        "sha256": "120aa0eba8a002cff51607b4b8fa0202fb88f80eba979ea15302ddb12b5bc5ff",
+        "bytes": 414794,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTM2S080SU04enNldzVTYThvZ2pHYThPbTdPbkk---gzirzU9nY_OSO66i_qjMNTAvnwkNUxg--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "SI_387",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/SI_387.geojson",
+        "section": null,
+        "stratum": "relative_middle"
+      },
+      "borough": "SI",
+      "code": "5",
+      "block": 387,
+      "selection_hash": "0017bca6a96add869d175df927c21add3410b23e324a24e62282b2970a03dafd",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27SI%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_SI_4edda3490cd3248366be.json",
+        "retrieved_utc": "2026-10-22T15:15:47.988602+00:00",
+        "sha256": "120aa0eba8a002cff51607b4b8fa0202fb88f80eba979ea15302ddb12b5bc5ff",
+        "bytes": 414794,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTM2S080SU04enNldzVTYThvZ2pHYThPbTdPbkk---gzirzU9nY_OSO66i_qjMNTAvnwkNUxg--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    },
+    {
+      "case": {
+        "city": "new_york",
+        "key": "SI_7939",
+        "epsg": 32618,
+        "path": "data/processed/policy_holdout_v1/SI_7939.geojson",
+        "section": null,
+        "stratum": "relative_large"
+      },
+      "borough": "SI",
+      "code": "5",
+      "block": 7939,
+      "selection_hash": "0021128abd723d458842baec783900e72a6f5691d2b5130dc800fbc20b561144",
+      "frame_source": {
+        "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27SI%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+        "file": "screen_SI_4edda3490cd3248366be.json",
+        "retrieved_utc": "2026-10-22T15:15:47.988602+00:00",
+        "sha256": "120aa0eba8a002cff51607b4b8fa0202fb88f80eba979ea15302ddb12b5bc5ff",
+        "bytes": 414794,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTM2S080SU04enNldzVTYThvZ2pHYThPbTdPbkk---gzirzU9nY_OSO66i_qjMNTAvnwkNUxg--gzip--gzip\"",
+          "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+        }
+      }
+    }
+  ],
+  "prior_seen_keys": [
+    "BK_1298",
+    "BK_3533",
+    "BK_3811",
+    "BK_3954",
+    "BK_4958",
+    "BK_5511",
+    "BK_6495",
+    "BK_6798",
+    "BK_7867",
+    "BK_8113",
+    "BK_816",
+    "BK_8260",
+    "BK_8797",
+    "BX_2406",
+    "BX_2880",
+    "BX_2986",
+    "BX_3712",
+    "BX_3773",
+    "BX_4062",
+    "BX_4394",
+    "BX_4510",
+    "BX_4553",
+    "BX_4785",
+    "BX_5385",
+    "BX_5735",
+    "BX_5807",
+    "MN_1372",
+    "MN_1844",
+    "MN_1942",
+    "MN_1990",
+    "MN_2011",
+    "MN_2045",
+    "MN_2125",
+    "MN_2136",
+    "MN_355",
+    "MN_437",
+    "MN_519",
+    "MN_592",
+    "MN_612",
+    "QN_12918",
+    "QN_13769",
+    "QN_15625",
+    "QN_16133",
+    "QN_3387",
+    "QN_4955",
+    "QN_5343",
+    "QN_6007",
+    "QN_6950",
+    "QN_7368",
+    "QN_793",
+    "QN_9452",
+    "QN_9520",
+    "SI_1264",
+    "SI_1577",
+    "SI_20",
+    "SI_3076",
+    "SI_3711",
+    "SI_440",
+    "SI_5329",
+    "SI_5481",
+    "SI_5528",
+    "SI_6279",
+    "SI_6821",
+    "SI_814",
+    "SI_870"
+  ],
+  "analysis": {
+    "max_parcels_per_area": 10,
+    "max_assembly": 4,
+    "coordination": 10,
+    "budgets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "exposure_definitions": [
+      "absolute20",
+      "ten_percent_floor"
+    ],
+    "scenario_set": "same joint uncertainty as resilient_frontier_v1",
+    "modes": [
+      "conditional_baseline",
+      "public_service_screen"
+    ],
+    "fixed_target": "ceil(1.25 * nominal zero-reform baseline on the same unscreened cohort), minimum one-unit uplift",
+    "numeric_rules": "Existing conditional geometry/attribute model; new regulatory subset audit is separate and cannot establish legal feasibility",
+    "failures": "Keep unavailable data, exclusions, empty cohorts and unresolved optimization; no outcome-based replacement"
+  },
+  "design_scope": "Three new five-borough policy cohorts; purposive stratified sampling, not random population inference. Source screening frame previously available, block outcomes newly held out.",
+  "authoring_source_sha256": "9f34916b3a7a14a272b5691a030c75e5533e20acbe72b1fcf371c019c51db8c7"
+}

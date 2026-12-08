@@ -1,0 +1,546 @@
+{
+  "version": "implicit_pricing_v6_holdout",
+  "development_cases": [
+    {
+      "city": "new_york",
+      "key": "MN_592",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\MN_592.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "BX_3712",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\BX_3712.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "BK_8797",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\BK_8797.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "QN_793",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\QN_793.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "SI_3711",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\SI_3711.geojson",
+      "section": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75103_AI",
+      "epsg": 2154,
+      "path": "data\\processed\\multicity_v1\\paris_75103.parcelles.geojson",
+      "section": "AI"
+    },
+    {
+      "city": "paris",
+      "key": "paris_75114_DO",
+      "epsg": 2154,
+      "path": "data\\processed\\multicity_v1\\paris_75114.parcelles.geojson",
+      "section": "DO"
+    },
+    {
+      "city": "paris",
+      "key": "paris_75118_CC",
+      "epsg": 2154,
+      "path": "data\\processed\\multicity_v1\\paris_75118.parcelles.geojson",
+      "section": "CC"
+    }
+  ],
+  "validation_cases": [
+    {
+      "city": "new_york",
+      "key": "MN_1942",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/MN_1942.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "MN_1372",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/MN_1372.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "MN_1990",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/MN_1990.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    },
+    {
+      "city": "new_york",
+      "key": "BX_2986",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/BX_2986.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "BX_2406",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/BX_2406.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "BX_5385",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/BX_5385.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    },
+    {
+      "city": "new_york",
+      "key": "BK_4958",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/BK_4958.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "BK_3954",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/BK_3954.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "BK_1298",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/BK_1298.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    },
+    {
+      "city": "new_york",
+      "key": "QN_6950",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/QN_6950.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "QN_7368",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/QN_7368.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "QN_6007",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/QN_6007.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    },
+    {
+      "city": "new_york",
+      "key": "SI_5528",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/SI_5528.geojson",
+      "section": null,
+      "stratum": "relative_small"
+    },
+    {
+      "city": "new_york",
+      "key": "SI_6279",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/SI_6279.geojson",
+      "section": null,
+      "stratum": "relative_middle"
+    },
+    {
+      "city": "new_york",
+      "key": "SI_20",
+      "epsg": 32618,
+      "path": "data/processed/frontier_validation_v6/SI_20.geojson",
+      "section": null,
+      "stratum": "relative_large"
+    },
+    {
+      "city": "paris",
+      "key": "paris_75103_AQ",
+      "epsg": 2154,
+      "path": "data/processed/multicity_v1/paris_75103.parcelles.geojson",
+      "section": "AQ",
+      "stratum": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75103_AM",
+      "epsg": 2154,
+      "path": "data/processed/multicity_v1/paris_75103.parcelles.geojson",
+      "section": "AM",
+      "stratum": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75103_AD",
+      "epsg": 2154,
+      "path": "data/processed/multicity_v1/paris_75103.parcelles.geojson",
+      "section": "AD",
+      "stratum": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75114_CR",
+      "epsg": 2154,
+      "path": "data/processed/multicity_v1/paris_75114.parcelles.geojson",
+      "section": "CR",
+      "stratum": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75114_DM",
+      "epsg": 2154,
+      "path": "data/processed/multicity_v1/paris_75114.parcelles.geojson",
+      "section": "DM",
+      "stratum": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75114_DK",
+      "epsg": 2154,
+      "path": "data/processed/multicity_v1/paris_75114.parcelles.geojson",
+      "section": "DK",
+      "stratum": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75118_BG",
+      "epsg": 2154,
+      "path": "data/processed/multicity_v1/paris_75118.parcelles.geojson",
+      "section": "BG",
+      "stratum": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75118_BQ",
+      "epsg": 2154,
+      "path": "data/processed/multicity_v1/paris_75118.parcelles.geojson",
+      "section": "BQ",
+      "stratum": null
+    },
+    {
+      "city": "paris",
+      "key": "paris_75118_AI",
+      "epsg": 2154,
+      "path": "data/processed/multicity_v1/paris_75118.parcelles.geojson",
+      "section": "AI",
+      "stratum": null
+    }
+  ],
+  "adjacency_min_shared_m": 1.0,
+  "overlap_area_tolerance_sqm": 0.001,
+  "clearances_m": [
+    2,
+    1
+  ],
+  "development_scenarios": [
+    {
+      "cap": 10,
+      "k": 4,
+      "templates": {
+        "widths": [
+          6,
+          9,
+          12,
+          18,
+          24
+        ],
+        "depths": [
+          9,
+          12,
+          18,
+          24,
+          36
+        ],
+        "angles": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120,
+          135,
+          150,
+          165
+        ],
+        "fractions": [
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          0.875
+        ],
+        "upper_length_tolerance_m": 0.001,
+        "upper_area_tolerance_sqm": 1.0
+      }
+    },
+    {
+      "cap": 20,
+      "k": 6,
+      "templates": {
+        "widths": [
+          6,
+          9,
+          12,
+          18,
+          24,
+          36,
+          48
+        ],
+        "depths": [
+          9,
+          12,
+          18,
+          24,
+          36,
+          48,
+          72
+        ],
+        "angles": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120,
+          135,
+          150,
+          165
+        ],
+        "fractions": [
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          0.875
+        ],
+        "upper_length_tolerance_m": 0.001,
+        "upper_area_tolerance_sqm": 1.0
+      }
+    }
+  ],
+  "validation_scenarios": [
+    {
+      "cap": 15,
+      "k": 4,
+      "templates": {
+        "widths": [
+          6,
+          9,
+          12,
+          18,
+          24,
+          36,
+          48
+        ],
+        "depths": [
+          9,
+          12,
+          18,
+          24,
+          36,
+          48,
+          72
+        ],
+        "angles": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120,
+          135,
+          150,
+          165
+        ],
+        "fractions": [
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          0.875
+        ],
+        "upper_length_tolerance_m": 0.001,
+        "upper_area_tolerance_sqm": 1.0
+      }
+    },
+    {
+      "cap": 25,
+      "k": 6,
+      "templates": {
+        "widths": [
+          6,
+          9,
+          12,
+          18,
+          24,
+          36,
+          48
+        ],
+        "depths": [
+          9,
+          12,
+          18,
+          24,
+          36,
+          48,
+          72
+        ],
+        "angles": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120,
+          135,
+          150,
+          165
+        ],
+        "fractions": [
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          0.875
+        ],
+        "upper_length_tolerance_m": 0.001,
+        "upper_area_tolerance_sqm": 1.0
+      }
+    }
+  ],
+  "policy_budget": "floor(number of areas / 2)",
+  "coordination_budget": "2 * number of areas",
+  "development_repetitions": 1,
+  "validation_repetitions": 2,
+  "time_limit_seconds": 60,
+  "batch_size": 64,
+  "dual_scale": 1000000,
+  "selection": "SHA256 outcome-blind ranking within frozen borough/relative-size strata; all NYC blocks new downloads and Paris sections untouched. No outcome- or quality-based replacement.",
+  "timing": "Independent fresh process for every run. Identical kernel. Worker launch/imports/input transfer excluded equally; oracle/generation/bounds/geometry/LP/IP included. One solver worker, seed 0; paired alternating order, two repetitions. Shared workstation, not a dedicated timing server.",
+  "scope": "Finite rectangle area under experimental clearances and integer budgets. No zoning-lot legality, floor area, housing supply, or universal novelty claim.",
+  "prior_seen_keys": [
+    "BK_3533",
+    "BK_3811",
+    "BK_5511",
+    "BK_6495",
+    "BK_6798",
+    "BK_7867",
+    "BK_8113",
+    "BK_816",
+    "BK_8260",
+    "BK_8797",
+    "BX_2880",
+    "BX_3712",
+    "BX_3773",
+    "BX_4062",
+    "BX_4394",
+    "BX_4510",
+    "BX_4553",
+    "BX_4785",
+    "BX_5735",
+    "BX_5807",
+    "MN_1844",
+    "MN_2011",
+    "MN_2045",
+    "MN_2125",
+    "MN_2136",
+    "MN_355",
+    "MN_437",
+    "MN_519",
+    "MN_592",
+    "MN_612",
+    "QN_12918",
+    "QN_13769",
+    "QN_15625",
+    "QN_16133",
+    "QN_3387",
+    "QN_4955",
+    "QN_5343",
+    "QN_793",
+    "QN_9452",
+    "QN_9520",
+    "SI_1264",
+    "SI_1577",
+    "SI_3076",
+    "SI_3711",
+    "SI_440",
+    "SI_5329",
+    "SI_5481",
+    "SI_6821",
+    "SI_814",
+    "SI_870",
+    "paris_75103_AB",
+    "paris_75103_AC",
+    "paris_75103_AE",
+    "paris_75103_AG",
+    "paris_75103_AH",
+    "paris_75103_AI",
+    "paris_75103_AN",
+    "paris_75103_AO",
+    "paris_75103_AS",
+    "paris_75103_AU",
+    "paris_75114_AP",
+    "paris_75114_BH",
+    "paris_75114_BK",
+    "paris_75114_BL",
+    "paris_75114_BN",
+    "paris_75114_CG",
+    "paris_75114_CI",
+    "paris_75114_CL",
+    "paris_75114_DO",
+    "paris_75114_DR",
+    "paris_75118_AF",
+    "paris_75118_AL",
+    "paris_75118_AO",
+    "paris_75118_AR",
+    "paris_75118_BI",
+    "paris_75118_BM",
+    "paris_75118_BV",
+    "paris_75118_CC",
+    "paris_75118_CN",
+    "paris_75118_CU"
+  ],
+  "common_oracle": "CornerRectangleOracle: batched necessary vertex test, prepared GEOS, final full polygon containment. Same finite model and kernel in both competing solvers.",
+  "dates": "Frozen earlier screening frame; new official NYC geometry/attributes with separate immutable provenance. Not an atomic city snapshot.",
+  "validation_role": "Untouched geographic validation selected before v6 outcomes; all NYC blocks new, Paris sections not used by prior optimization.",
+  "method": "Anytime sliced frontier pricing; root/coordination dual repair and policy/resource area-support DP.",
+  "memory": "Whole worker RSS sampled at 50ms, baseline and peak recorded; sampled peak may miss brief spikes."
+}

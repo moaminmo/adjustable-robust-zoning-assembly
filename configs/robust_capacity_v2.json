@@ -1,0 +1,308 @@
+{
+  "version": "robust_capacity_v2",
+  "cases": [
+    {
+      "city": "new_york",
+      "key": "MN_592",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\MN_592.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "BX_3712",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\BX_3712.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "BK_8797",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\BK_8797.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "QN_793",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\QN_793.geojson",
+      "section": null
+    },
+    {
+      "city": "new_york",
+      "key": "SI_3711",
+      "epsg": 32618,
+      "path": "data\\processed\\multiarea_v1\\SI_3711.geojson",
+      "section": null
+    }
+  ],
+  "max_parcels": 10,
+  "max_assembly": 4,
+  "adjacency_min_shared_m": 1.0,
+  "overlap_area_tolerance_sqm": 0.001,
+  "templates": {
+    "widths": [
+      6,
+      9,
+      12,
+      18,
+      24,
+      36,
+      48
+    ],
+    "depths": [
+      9,
+      12,
+      18,
+      24,
+      36,
+      48,
+      72
+    ],
+    "angles": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165
+    ],
+    "fractions": [
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      0.875
+    ],
+    "upper_length_tolerance_m": 0.001,
+    "upper_area_tolerance_sqm": 1.0
+  },
+  "unit_sizes_sqm": [
+    60,
+    80,
+    100
+  ],
+  "usable_fraction_milli": 800,
+  "base_far_milli": 2000,
+  "reformed_far_milli": 3000,
+  "base_floors": 6,
+  "reformed_floors": 9,
+  "base_clearance_m": 2,
+  "reformed_clearance_m": 1,
+  "package_costs": [
+    0,
+    1,
+    1,
+    2
+  ],
+  "budget": "number of included areas",
+  "coordination": "0 (independent) or 2 * included areas (assembly)",
+  "time_limit_per_forward_seconds": 30,
+  "inverse_total_time_limit_seconds": 120,
+  "scope": "CONDITIONAL SCENARIOS, not law or construction forecast. Existing units exposed are observed stock, not resident counts or occupied homes. Common area/package decisions; projects may adapt after scenario disclosure. At most Gamma boroughs stressed; uncertainty budgets have no estimated probabilities.",
+  "selection": "Existing development samples only. Missing/fractional unitsres are excluded and IDs recorded; same retained frame in every policy cell. No missing stock imputation.",
+  "groups": [
+    {
+      "name": "development",
+      "cases": [
+        {
+          "city": "new_york",
+          "key": "MN_592",
+          "epsg": 32618,
+          "path": "data\\processed\\multiarea_v1\\MN_592.geojson",
+          "section": null
+        },
+        {
+          "city": "new_york",
+          "key": "BX_3712",
+          "epsg": 32618,
+          "path": "data\\processed\\multiarea_v1\\BX_3712.geojson",
+          "section": null
+        },
+        {
+          "city": "new_york",
+          "key": "BK_8797",
+          "epsg": 32618,
+          "path": "data\\processed\\multiarea_v1\\BK_8797.geojson",
+          "section": null
+        },
+        {
+          "city": "new_york",
+          "key": "QN_793",
+          "epsg": 32618,
+          "path": "data\\processed\\multiarea_v1\\QN_793.geojson",
+          "section": null
+        },
+        {
+          "city": "new_york",
+          "key": "SI_3711",
+          "epsg": 32618,
+          "path": "data\\processed\\multiarea_v1\\SI_3711.geojson",
+          "section": null
+        }
+      ]
+    },
+    {
+      "name": "relative_small",
+      "cases": [
+        {
+          "city": "new_york",
+          "key": "MN_355",
+          "epsg": 32618,
+          "path": "data/processed/area_validation_v3/MN_355.geojson",
+          "section": null,
+          "stratum": "relative_small"
+        },
+        {
+          "city": "new_york",
+          "key": "BX_3773",
+          "epsg": 32618,
+          "path": "data/processed/area_validation_v3/BX_3773.geojson",
+          "section": null,
+          "stratum": "relative_small"
+        },
+        {
+          "city": "new_york",
+          "key": "BK_6798",
+          "epsg": 32618,
+          "path": "data/processed/area_validation_v3/BK_6798.geojson",
+          "section": null,
+          "stratum": "relative_small"
+        },
+        {
+          "city": "new_york",
+          "key": "QN_4955",
+          "epsg": 32618,
+          "path": "data/processed/area_validation_v3/QN_4955.geojson",
+          "section": null,
+          "stratum": "relative_small"
+        },
+        {
+          "city": "new_york",
+          "key": "SI_814",
+          "epsg": 32618,
+          "path": "data/processed/area_validation_v3/SI_814.geojson",
+          "section": null,
+          "stratum": "relative_small"
+        }
+      ]
+    },
+    {
+      "name": "relative_middle",
+      "cases": [
+        {
+          "city": "new_york",
+          "key": "MN_2045",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/MN_2045.geojson",
+          "section": null,
+          "stratum": "relative_middle"
+        },
+        {
+          "city": "new_york",
+          "key": "BX_4394",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/BX_4394.geojson",
+          "section": null,
+          "stratum": "relative_middle"
+        },
+        {
+          "city": "new_york",
+          "key": "BK_816",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/BK_816.geojson",
+          "section": null,
+          "stratum": "relative_middle"
+        },
+        {
+          "city": "new_york",
+          "key": "QN_9452",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/QN_9452.geojson",
+          "section": null,
+          "stratum": "relative_middle"
+        },
+        {
+          "city": "new_york",
+          "key": "SI_6821",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/SI_6821.geojson",
+          "section": null,
+          "stratum": "relative_middle"
+        }
+      ]
+    },
+    {
+      "name": "relative_large",
+      "cases": [
+        {
+          "city": "new_york",
+          "key": "MN_2136",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/MN_2136.geojson",
+          "section": null,
+          "stratum": "relative_large"
+        },
+        {
+          "city": "new_york",
+          "key": "BX_5807",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/BX_5807.geojson",
+          "section": null,
+          "stratum": "relative_large"
+        },
+        {
+          "city": "new_york",
+          "key": "BK_8260",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/BK_8260.geojson",
+          "section": null,
+          "stratum": "relative_large"
+        },
+        {
+          "city": "new_york",
+          "key": "QN_15625",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/QN_15625.geojson",
+          "section": null,
+          "stratum": "relative_large"
+        },
+        {
+          "city": "new_york",
+          "key": "SI_870",
+          "epsg": 32618,
+          "path": "data/processed/multiarea_v1/SI_870.geojson",
+          "section": null,
+          "stratum": "relative_large"
+        }
+      ]
+    }
+  ],
+  "uncertainty_budgets": [
+    0,
+    1,
+    2
+  ],
+  "nominal_unit_area_sqm": 80,
+  "stressed_unit_area_sqm": 100,
+  "exposure_caps": [
+    0,
+    5,
+    20,
+    null
+  ],
+  "target_fraction_increases": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "coordination_budget": 10,
+  "validation_role": "Three morphology groups from v3 geography already seen in geometric benchmarks; new policy outcomes, not untouched external geographic validation."
+}

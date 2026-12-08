@@ -1,0 +1,17 @@
+{
+  "version": "attribute_far_sensitivity_v1",
+  "target_fraction": 0.25,
+  "exposure_caps": [
+    20,
+    null
+  ],
+  "gammas": [
+    0,
+    1,
+    2
+  ],
+  "baseline": "Per-parcel PLUTO residfar; exact Decimal parsing and arithmetic applied to projected polygon areas.",
+  "intervention": "Add 1 FAR in policies 1/3; floor caps 6/9, clearances 2/1m and usable fraction .8 remain experimental.",
+  "assembly": "Sum parcel area*FAR contributions, a declared pooling assumption; legal pooling/zoning-lot status unknown.",
+  "scope": "Attribute-informed scenario sensitivity. Does not establish local-law compliance or legal housing capacity."
+}

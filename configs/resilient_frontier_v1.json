@@ -1,0 +1,18 @@
+{
+  "version": "resilient_frontier_v1",
+  "role": "Development extension on previously used New York policy cohorts; not new geographic or regulatory validation",
+  "groups": ["development", "relative_small", "relative_middle", "relative_large"],
+  "budgets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "exposure_definitions": ["absolute20", "five_percent_floor", "ten_percent_floor", "uncapped"],
+  "coordination": 10,
+  "scenario_set": "80 to 100 sqm per dwelling in zero or one of five areas, crossed with zero or one unavailable parcel",
+  "primary_objective": "Maximum guaranteed net units under one common area-level policy and scenario-adaptive parcel-disjoint project portfolios",
+  "secondary_policy_selection": "No lexicographic minimum-cost tie-break is claimed; policies respect each budget ceiling",
+  "per_cell_seconds": 60,
+  "baseline": "Current complete finite geometry catalogue and attribute-informed capacity assumptions, including unverified pooling",
+  "primary_method": "Exact local packing frontiers, restricted-event CP-SAT capacity master and exhaustive-event resource-DP separation; cached across budgets and caps",
+  "verification": "Exhaustive policy certificate with safe early rejection using independently reconstructed gains and resource convolution; direct subset enumeration on synthetic instances",
+  "metrics": ["capacity_lower", "capacity_upper", "policy", "worst_event", "resource_feasible_witnesses", "seconds", "recourse_evaluations", "cache_hits", "master_iterations"],
+  "timing_scope": "Descriptive warm sequential study; not a fair cold speed comparison",
+  "reporting": "Retain bounded/time-limited cases, all cases and negative findings. Do not infer legal feasibility, owner consent, financial viability or construction."
+}

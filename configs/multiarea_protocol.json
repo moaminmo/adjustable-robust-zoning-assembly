@@ -1,0 +1,31 @@
+{
+  "protocol_version": "1.0",
+  "registered_date": "2026-10-22",
+  "purpose": "Outcome-blind multi-area data/topology cohort; not a citywide housing estimate",
+  "seed": "geopolicy-2026-10-22-v1",
+  "boroughs": {"MN": "1", "BX": "2", "BK": "3", "QN": "4", "SI": "5"},
+  "screening": {
+    "residential_landuse_codes": [1, 2, 3],
+    "positive_area_and_frontage_required": true,
+    "primary_zoning_prefix": "R",
+    "minimum_screening_lots_per_block": 12,
+    "maximum_screening_lots_per_block": 100,
+    "ranking": "mean lot area, then mean lot frontage, then numeric block; within each borough",
+    "strata": ["relative_small", "relative_middle", "relative_large"],
+    "stratum_assignment": "floor(3 * zero_based_rank / eligible_block_count)",
+    "selection": "lowest SHA256(seed:borough:stratum:block) ranks; 3 per nonempty stratum",
+    "blocks_per_stratum": 3,
+    "development_blocks_per_stratum": 2,
+    "excluded_previously_inspected_blocks": {"BK": [1800, 1801, 3000, 3001]}
+  },
+  "downloads": "All PLUTO and tax polygon rows in each selected block, including nonscreening lots; building footprints by spatial envelope",
+  "graph": {"minimum_shared_border_ft": [1, 5, 10], "overlap_area_tolerance_sqft": 0.01, "maximum_assembly_size": 4},
+  "restrictions": [
+    "No selection using policy gains, runtime, solver success or join quality",
+    "No silent replacement of failed or difficult blocks",
+    "Held-out role is for future method/policy outcomes; descriptive data QA is allowed",
+    "Boroughs are within one city and do not establish cross-city validity",
+    "Relative size strata are proxies, not established morphological classes",
+    "Every observation has unverified zoning-lot/legal eligibility until separately audited"
+  ]
+}

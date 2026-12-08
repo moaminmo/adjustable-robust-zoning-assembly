@@ -1,0 +1,22 @@
+{
+  "version": "availability_v1",
+  "groups": [
+    "development",
+    "relative_small",
+    "relative_middle",
+    "relative_large"
+  ],
+  "attribute_informed_far": true,
+  "target": "25 percent above certified attribute-informed nominal baseline",
+  "exposure_caps": [
+    20,
+    null
+  ],
+  "unit_area_sqm": 80,
+  "unavailable_physical_parcels": 1,
+  "common_policy": true,
+  "project_recourse": true,
+  "geometry": "Same verified finite catalogue, clearance/floor scenarios and declared FAR-pooling assumption.",
+  "scope": "Unavailable physical parcels, not owner counts, consent probabilities or market predictions. Conditional planning model; no legal capacity assertion.",
+  "selection_role": "Outcome-defined targets follow earlier registered baselines; new availability outcomes on previously seen geography, not a new untouched validation cohort."
+}

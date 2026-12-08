@@ -1,0 +1,142 @@
+{
+  "version": "multicity_narmak_v2",
+  "release": "2026-10-21.0",
+  "window_side_m": 1000,
+  "source": "Overture Maps buildings, ODbL",
+  "repetitions": 3,
+  "sites": [
+    {
+      "city": "tehran",
+      "site": "narmak",
+      "centre": [
+        51.49,
+        35.735
+      ],
+      "epsg": 32639,
+      "main_figure": true
+    },
+    {
+      "city": "paris",
+      "site": "1",
+      "centre": [
+        2.36,
+        48.861
+      ],
+      "epsg": 2154,
+      "main_figure": true
+    },
+    {
+      "city": "paris",
+      "site": "2",
+      "centre": [
+        2.355,
+        48.887
+      ],
+      "epsg": 2154,
+      "main_figure": false
+    },
+    {
+      "city": "paris",
+      "site": "3",
+      "centre": [
+        2.32,
+        48.844
+      ],
+      "epsg": 2154,
+      "main_figure": false
+    },
+    {
+      "city": "london",
+      "site": "1",
+      "centre": [
+        -0.14,
+        51.54
+      ],
+      "epsg": 27700,
+      "main_figure": true
+    },
+    {
+      "city": "london",
+      "site": "2",
+      "centre": [
+        -0.055,
+        51.55
+      ],
+      "epsg": 27700,
+      "main_figure": false
+    },
+    {
+      "city": "london",
+      "site": "3",
+      "centre": [
+        -0.08,
+        51.49
+      ],
+      "epsg": 27700,
+      "main_figure": false
+    },
+    {
+      "city": "beijing",
+      "site": "1",
+      "centre": [
+        116.39,
+        39.93
+      ],
+      "epsg": 32650,
+      "main_figure": true
+    },
+    {
+      "city": "beijing",
+      "site": "2",
+      "centre": [
+        116.46,
+        39.94
+      ],
+      "epsg": 32650,
+      "main_figure": false
+    },
+    {
+      "city": "beijing",
+      "site": "3",
+      "centre": [
+        116.32,
+        39.98
+      ],
+      "epsg": 32650,
+      "main_figure": false
+    },
+    {
+      "city": "new_york",
+      "site": "1",
+      "centre": [
+        -74.0,
+        40.731
+      ],
+      "epsg": 32618,
+      "main_figure": true
+    },
+    {
+      "city": "new_york",
+      "site": "2",
+      "centre": [
+        -73.93,
+        40.7
+      ],
+      "epsg": 32618,
+      "main_figure": false
+    },
+    {
+      "city": "new_york",
+      "site": "3",
+      "centre": [
+        -73.87,
+        40.735
+      ],
+      "epsg": 32618,
+      "main_figure": false
+    }
+  ],
+  "selection": "Narmak at explicit user request; other cities retain original three centres. Main figure uses first site of each city, not best-looking outcome.",
+  "scope": "Real-building geometry operations only; no parcel assembly or housing capacity inference",
+  "timing": "Three local repetitions of geometry kernel only; download, I/O and reprojection excluded"
+}

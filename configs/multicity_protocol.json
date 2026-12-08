@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "registered_date": "2026-10-22",
+  "stage": "Feasibility and geometry transfer pilot, no cross-city policy estimates",
+  "window_side_metres": 1000,
+  "selection": "Three fixed, purposive windows per requested city, recorded before footprint retrieval; not representative samples",
+  "osm_scope": "Closed ways with building tag, excluding building=no and relations; incomplete coverage must not be interpreted as absence of buildings",
+  "cities": {
+    "tehran": {"epsg": 32639, "centres_lon_lat": [[51.405,35.693],[51.420,35.727],[51.300,35.746]]},
+    "paris": {"epsg": 2154, "centres_lon_lat": [[2.360,48.861],[2.355,48.887],[2.320,48.844]], "cadastre_communes": [75103,75114,75118]},
+    "london": {"epsg": 27700, "centres_lon_lat": [[-0.140,51.540],[-0.055,51.550],[-0.080,51.490]], "inspire_authorities": ["London_Borough_of_Camden","London_Borough_of_Hackney","London_Borough_of_Southwark"]},
+    "beijing": {"epsg": 32650, "centres_lon_lat": [[116.390,39.930],[116.460,39.940],[116.320,39.980]]},
+    "new_york": {"epsg": 32618, "centres_lon_lat": [[-74.000,40.731],[-73.930,40.700],[-73.870,40.735]]}
+  },
+  "geometry_experiment": "Projected geometry validity, area and rectangularity; negative offsets at 0,1,2 metres as numerical stress tests ONLY; not urban setbacks",
+  "policy_gate": "City-specific audited parcel units and applicable dated regulations required before policy-capacity experiments",
+  "coordinate_warning": "Use source-declared CRS; do not mix WGS84 and Chinese GCJ-02/BD-09 map coordinates"
+}

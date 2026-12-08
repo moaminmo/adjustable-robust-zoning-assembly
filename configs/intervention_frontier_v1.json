@@ -1,0 +1,16 @@
+{
+  "version": "intervention_frontier_v1",
+  "role": "Post-development sensitivity; no untouched validation claim.",
+  "target_fraction": 0.25,
+  "exposure_caps": [
+    20,
+    null
+  ],
+  "gammas": [
+    0,
+    1,
+    2
+  ],
+  "objectives": "Complete nondominated counts of upzoned areas and setback-reformed areas, common across scenarios.",
+  "uncertainty_scope": "80 sqm nominal; 100 sqm in at most Gamma areas. Separate out-of-set all-area stress is diagnostic only."
+}
