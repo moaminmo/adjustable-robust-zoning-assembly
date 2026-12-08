@@ -1,0 +1,25 @@
+{
+  "registered_utc": "2026-10-23T09:06:18.134010+00:00",
+  "protocol": {
+    "groups": [
+      "development",
+      "relative_small",
+      "relative_middle",
+      "relative_large"
+    ],
+    "exposure_caps": [
+      20,
+      null
+    ],
+    "gamma_typology": 1,
+    "gamma_unavailability": 1,
+    "target": "Same 25%-above-attribute-informed baseline targets as availability_v1; no target reselection.",
+    "role": "Prespecified factorial interaction on previously seen geography, not untouched geographic validation.",
+    "scenario": "80 to 100 sqm/unit in at most one area; zero or any one unavailable physical parcel; their Cartesian product.",
+    "claim": "Conditional reform model with observed stock/FAR and assumed pooling; no consent prediction or legal capacity claim."
+  },
+  "source_sha256": {
+    "scripts\\joint_resilience_study.py": "89fccad128a39a175b273c422fe3c0f267e626cebe0f617196c2ee72b12cdb18",
+    "src\\geopolicy\\availability.py": "bba3f4b48b53c63182a56ad9360111d41b52522daa2a12cbc4cadaabc44d5eb7"
+  }
+}
