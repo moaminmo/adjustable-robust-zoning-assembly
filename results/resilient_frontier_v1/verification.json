@@ -1,0 +1,2463 @@
+{
+  "status": "PASS",
+  "cells_checked": 176,
+  "completed_utc": "2026-12-08T19:12:23.174195+00:00",
+  "seconds": 41.57788409999921,
+  "method": "All 1,024 policies per cap via local packing DP and resource convolution",
+  "reports": [
+    {
+      "group": "development",
+      "exposure_definition": "absolute20",
+      "exposure_cap": 20,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 2855,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 32,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 57,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 69,
+          "policy": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 76,
+          "policy": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 82,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 82,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 82,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 82,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 82,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 82,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 82,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "development_absolute20_policies.json"
+    },
+    {
+      "group": "development",
+      "exposure_definition": "five_percent_floor",
+      "exposure_cap": 11,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 3117,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 25,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 49,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 56,
+          "policy": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 59,
+          "policy": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 63,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 63,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 63,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 63,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 63,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 63,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 63,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "development_five_percent_floor_policies.json"
+    },
+    {
+      "group": "development",
+      "exposure_definition": "ten_percent_floor",
+      "exposure_cap": 22,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 3117,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 33,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 59,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 71,
+          "policy": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 78,
+          "policy": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 84,
+          "policy": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 85,
+          "policy": [
+            0,
+            0,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 85,
+          "policy": [
+            0,
+            0,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 85,
+          "policy": [
+            0,
+            0,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 85,
+          "policy": [
+            0,
+            0,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 85,
+          "policy": [
+            0,
+            0,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 85,
+          "policy": [
+            0,
+            0,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "development_ten_percent_floor_policies.json"
+    },
+    {
+      "group": "development",
+      "exposure_definition": "uncapped",
+      "exposure_cap": null,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 4317,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 34,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 64,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 77,
+          "policy": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 86,
+          "policy": [
+            0,
+            0,
+            0,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 94,
+          "policy": [
+            0,
+            1,
+            0,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 100,
+          "policy": [
+            0,
+            1,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 106,
+          "policy": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 107,
+          "policy": [
+            1,
+            1,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 108,
+          "policy": [
+            1,
+            3,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 108,
+          "policy": [
+            1,
+            3,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 108,
+          "policy": [
+            1,
+            3,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "development_uncapped_policies.json"
+    },
+    {
+      "group": "relative_small",
+      "exposure_definition": "absolute20",
+      "exposure_cap": 20,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 3957,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 69,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 95,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 112,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 121,
+          "policy": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 131,
+          "policy": [
+            0,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 139,
+          "policy": [
+            3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 149,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 149,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 149,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 149,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 149,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_small_absolute20_policies.json"
+    },
+    {
+      "group": "relative_small",
+      "exposure_definition": "five_percent_floor",
+      "exposure_cap": 15,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 3665,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 67,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 89,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 104,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 113,
+          "policy": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 123,
+          "policy": [
+            0,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 131,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 141,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 141,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 141,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 141,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 141,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_small_five_percent_floor_policies.json"
+    },
+    {
+      "group": "relative_small",
+      "exposure_definition": "ten_percent_floor",
+      "exposure_cap": 31,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 5128,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 70,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 100,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 119,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 132,
+          "policy": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 141,
+          "policy": [
+            0,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 150,
+          "policy": [
+            3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 159,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 160,
+          "policy": [
+            3,
+            1,
+            3,
+            2,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 162,
+          "policy": [
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 162,
+          "policy": [
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 162,
+          "policy": [
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_small_ten_percent_floor_policies.json"
+    },
+    {
+      "group": "relative_small",
+      "exposure_definition": "uncapped",
+      "exposure_cap": null,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 7769,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 70,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 100,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 119,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 136,
+          "policy": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 146,
+          "policy": [
+            3,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 162,
+          "policy": [
+            3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 171,
+          "policy": [
+            3,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 175,
+          "policy": [
+            3,
+            1,
+            3,
+            1,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 180,
+          "policy": [
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 181,
+          "policy": [
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 181,
+          "policy": [
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "all_events_recomputed": 294,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_small_uncapped_policies.json"
+    },
+    {
+      "group": "relative_middle",
+      "exposure_definition": "absolute20",
+      "exposure_cap": 20,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 4607,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 41,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 65,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 79,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 89,
+          "policy": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 94,
+          "policy": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 101,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 101,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 101,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 101,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 101,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 101,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_middle_absolute20_policies.json"
+    },
+    {
+      "group": "relative_middle",
+      "exposure_definition": "five_percent_floor",
+      "exposure_cap": 11,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 5212,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 29,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 46,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 56,
+          "policy": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 65,
+          "policy": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 66,
+          "policy": [
+            0,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 71,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 71,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 71,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 71,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 71,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 71,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_middle_five_percent_floor_policies.json"
+    },
+    {
+      "group": "relative_middle",
+      "exposure_definition": "ten_percent_floor",
+      "exposure_cap": 22,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 4239,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 44,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 69,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 84,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 94,
+          "policy": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 100,
+          "policy": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 107,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 107,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 107,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 107,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 107,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 107,
+          "policy": [
+            1,
+            1,
+            3,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_middle_ten_percent_floor_policies.json"
+    },
+    {
+      "group": "relative_middle",
+      "exposure_definition": "uncapped",
+      "exposure_cap": null,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 7320,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 51,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 88,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 116,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 135,
+          "policy": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 150,
+          "policy": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 169,
+          "policy": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 178,
+          "policy": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 181,
+          "policy": [
+            1,
+            3,
+            3,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 185,
+          "policy": [
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 186,
+          "policy": [
+            3,
+            3,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 186,
+          "policy": [
+            3,
+            3,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_middle_uncapped_policies.json"
+    },
+    {
+      "group": "relative_large",
+      "exposure_definition": "absolute20",
+      "exposure_cap": 20,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 4014,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 157,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 245,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 315,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 335,
+          "policy": [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 348,
+          "policy": [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 354,
+          "policy": [
+            3,
+            1,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_large_absolute20_policies.json"
+    },
+    {
+      "group": "relative_large",
+      "exposure_definition": "five_percent_floor",
+      "exposure_cap": 20,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 4014,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 157,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 245,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 315,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 335,
+          "policy": [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 348,
+          "policy": [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 354,
+          "policy": [
+            3,
+            1,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 360,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_large_five_percent_floor_policies.json"
+    },
+    {
+      "group": "relative_large",
+      "exposure_definition": "ten_percent_floor",
+      "exposure_cap": 41,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 4911,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 172,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 260,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 329,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 364,
+          "policy": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 384,
+          "policy": [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 397,
+          "policy": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 403,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 404,
+          "policy": [
+            3,
+            1,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 404,
+          "policy": [
+            3,
+            1,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 404,
+          "policy": [
+            3,
+            1,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 404,
+          "policy": [
+            3,
+            1,
+            1,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_large_ten_percent_floor_policies.json"
+    },
+    {
+      "group": "relative_large",
+      "exposure_definition": "uncapped",
+      "exposure_cap": null,
+      "policies_enumerated": 1024,
+      "recourse_evaluations": 6109,
+      "cells": [
+        {
+          "budget": 0,
+          "maximum_guaranteed_units": 177,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 1,
+          "maximum_guaranteed_units": 264,
+          "policy": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 2,
+          "maximum_guaranteed_units": 333,
+          "policy": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 3,
+          "maximum_guaranteed_units": 395,
+          "policy": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 4,
+          "maximum_guaranteed_units": 424,
+          "policy": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 5,
+          "maximum_guaranteed_units": 446,
+          "policy": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 6,
+          "maximum_guaranteed_units": 465,
+          "policy": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 7,
+          "maximum_guaranteed_units": 470,
+          "policy": [
+            3,
+            1,
+            3,
+            1,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 8,
+          "maximum_guaranteed_units": 472,
+          "policy": [
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 9,
+          "maximum_guaranteed_units": 472,
+          "policy": [
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        },
+        {
+          "budget": 10,
+          "maximum_guaranteed_units": 472,
+          "policy": [
+            3,
+            1,
+            3,
+            3,
+            1
+          ],
+          "all_events_recomputed": 300,
+          "status": "PASS"
+        }
+      ],
+      "policy_certificate_file": "relative_large_uncapped_policies.json"
+    }
+  ],
+  "evidence_sha256": "0cdd6f915d8998d29c853a45299a15ae57d968436813bc4e2d57023b20e83a0f",
+  "source_sha256": {
+    "scripts/verify_resilient_frontier.py": "973ebbc1ad09e43ccf248cd5f17fcc0bccce42f1f6ca4319d5ada9672ced5b00",
+    "scripts/verify_resilience.py": "cd1206e3c0af2bc81a4593c111a4a27bc23b92bb90da328ffa2dda1292e70341",
+    "src/geopolicy/local_frontiers.py": "6d383310143b0e8ce868b5deaa5b85ce810eba0eb9d77006623e3e3ce3599646"
+  }
+}

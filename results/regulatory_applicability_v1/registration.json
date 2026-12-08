@@ -1,0 +1,77 @@
+{
+  "registered_utc": "2026-10-26T18:47:02.110769+00:00",
+  "definition": {
+    "protocol": {
+      "role": "Exploratory applicability audit and exclusions sensitivity after observing the original study; not statutory capacity validation",
+      "groups": [
+        "development",
+        "relative_small",
+        "relative_middle",
+        "relative_large"
+      ],
+      "source_sections": [
+        "23-21",
+        "23-22",
+        "23-361"
+      ],
+      "screening_tiers": {
+        "public_service": [
+          "public_ownership_code",
+          "public_service_land_use"
+        ],
+        "plus_designations": [
+          "public_ownership_code",
+          "public_service_land_use",
+          "historic_or_landmark",
+          "special_district"
+        ],
+        "plus_split_and_easements": [
+          "public_ownership_code",
+          "public_service_land_use",
+          "historic_or_landmark",
+          "special_district",
+          "split_zone",
+          "recorded_easement",
+          "missing_landuse"
+        ]
+      },
+      "fixed_comparison": {
+        "reform_budget": 10,
+        "coordination": 10,
+        "exposure_cap": 20,
+        "per_cell_seconds": 60
+      },
+      "scenario_set": "Exclude flagged parcels permanently, then retain zero-or-one additional parcel unavailability crossed with zero-or-one dwelling-area stress",
+      "interpretation": "Exclusions are analyst-defined conservative scenarios, not legal prohibitions. Empty owner codes do not establish private ownership; X is flagged for review, not equated to public ownership. Unknown zoning-lot status is never converted to verified."
+    },
+    "source_sha256": {
+      "scripts/audit_regulatory_applicability.py": "41e75472ffd2eb9f64f868c4b13fb34982c05356ad7b6dc627c267835fa557d1",
+      "configs/regulatory_applicability_v1.json": "f9cce9d3a01e4486da9ff8e8c63a2dd6f62b407162cc957af23ddc90f089b0e9",
+      "src/geopolicy/regulatory_rules.py": "6b689dfd15f3efae7e3a5cda3c1dc5395236e0de5bc6e2827ade89e7485a8cd5",
+      "src/geopolicy/resilient_frontier.py": "81154e6f6f589b995b102993f2f88cca0544b134d12bd47de07deebcb28f56f9"
+    },
+    "sources": [
+      {
+        "url": "https://zr.planning.nyc.gov/article-ii/chapter-3/23-21",
+        "retrieved_utc": "2026-10-26T18:46:58.931464+00:00",
+        "sha256": "4bb8be4f9bd3f28a0c08c0bfda34fb5f79f84f289546224dc21920ea7430696a",
+        "file": "data/raw/regulatory_applicability_v1/23-21.html",
+        "bytes": 120191
+      },
+      {
+        "url": "https://zr.planning.nyc.gov/article-ii/chapter-3/23-22",
+        "retrieved_utc": "2026-10-26T18:47:00.396465+00:00",
+        "sha256": "a23cfb0ea326f00e0831e1c87ddb9cd48eba1ccf9596e53e900c112d04a47e80",
+        "file": "data/raw/regulatory_applicability_v1/23-22.html",
+        "bytes": 131722
+      },
+      {
+        "url": "https://zr.planning.nyc.gov/article-ii/chapter-3/23-361",
+        "retrieved_utc": "2026-10-26T18:47:02.063487+00:00",
+        "sha256": "ae13f8613e90c82c674d5e8e1f3df10eae59e142ca6cea5608eec3ccf4150869",
+        "file": "data/raw/regulatory_applicability_v1/23-361.html",
+        "bytes": 118871
+      }
+    ]
+  }
+}

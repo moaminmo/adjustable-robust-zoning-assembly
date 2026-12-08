@@ -1,0 +1,333 @@
+{
+  "status": "PASS",
+  "cells": 132,
+  "reports": [
+    {
+      "group": "relative_small",
+      "mode": "conditional_baseline",
+      "exposure_definition": "absolute20",
+      "capacities": [
+        44,
+        69,
+        90,
+        100,
+        102,
+        102,
+        102,
+        102,
+        102,
+        102,
+        102
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_small_conditional_baseline_absolute20.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "b674de98d08a2f0f01f7b12d9c7ee366ae1546fe90e0d87c2222cabcbff55efd",
+        "original_kernel_scores": 1016,
+        "positive_scores": 732
+      },
+      "recourse_evaluations": 4074
+    },
+    {
+      "group": "relative_small",
+      "mode": "conditional_baseline",
+      "exposure_definition": "ten_percent_floor",
+      "capacities": [
+        44,
+        71,
+        95,
+        111,
+        117,
+        119,
+        119,
+        119,
+        119,
+        119,
+        119
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_small_conditional_baseline_ten_percent_floor.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "b674de98d08a2f0f01f7b12d9c7ee366ae1546fe90e0d87c2222cabcbff55efd",
+        "original_kernel_scores": 1016,
+        "positive_scores": 732
+      },
+      "recourse_evaluations": 4684
+    },
+    {
+      "group": "relative_small",
+      "mode": "public_service_screen",
+      "exposure_definition": "absolute20",
+      "capacities": [
+        14,
+        34,
+        45,
+        51,
+        54,
+        54,
+        54,
+        54,
+        54,
+        54,
+        54
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_small_public_service_screen_absolute20.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "b674de98d08a2f0f01f7b12d9c7ee366ae1546fe90e0d87c2222cabcbff55efd",
+        "original_kernel_scores": 1016,
+        "positive_scores": 732
+      },
+      "recourse_evaluations": 3969
+    },
+    {
+      "group": "relative_small",
+      "mode": "public_service_screen",
+      "exposure_definition": "ten_percent_floor",
+      "capacities": [
+        14,
+        35,
+        48,
+        60,
+        67,
+        69,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_small_public_service_screen_ten_percent_floor.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "b674de98d08a2f0f01f7b12d9c7ee366ae1546fe90e0d87c2222cabcbff55efd",
+        "original_kernel_scores": 1016,
+        "positive_scores": 732
+      },
+      "recourse_evaluations": 5275
+    },
+    {
+      "group": "relative_middle",
+      "mode": "conditional_baseline",
+      "exposure_definition": "absolute20",
+      "capacities": [
+        36,
+        69,
+        86,
+        94,
+        97,
+        98,
+        100,
+        100,
+        101,
+        101,
+        101
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_middle_conditional_baseline_absolute20.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "ad05e0efdee7218cc177ee9ea4b86578b2b11be9f16e02dfa7b368fdad43f03d",
+        "original_kernel_scores": 912,
+        "positive_scores": 770
+      },
+      "recourse_evaluations": 4014
+    },
+    {
+      "group": "relative_middle",
+      "mode": "conditional_baseline",
+      "exposure_definition": "ten_percent_floor",
+      "capacities": [
+        32,
+        65,
+        79,
+        85,
+        88,
+        90,
+        92,
+        92,
+        92,
+        92,
+        92
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_middle_conditional_baseline_ten_percent_floor.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "ad05e0efdee7218cc177ee9ea4b86578b2b11be9f16e02dfa7b368fdad43f03d",
+        "original_kernel_scores": 912,
+        "positive_scores": 770
+      },
+      "recourse_evaluations": 3739
+    },
+    {
+      "group": "relative_middle",
+      "mode": "public_service_screen",
+      "exposure_definition": "absolute20",
+      "capacities": [
+        36,
+        69,
+        86,
+        94,
+        97,
+        98,
+        100,
+        100,
+        101,
+        101,
+        101
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_middle_public_service_screen_absolute20.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "ad05e0efdee7218cc177ee9ea4b86578b2b11be9f16e02dfa7b368fdad43f03d",
+        "original_kernel_scores": 912,
+        "positive_scores": 770
+      },
+      "recourse_evaluations": 4014
+    },
+    {
+      "group": "relative_middle",
+      "mode": "public_service_screen",
+      "exposure_definition": "ten_percent_floor",
+      "capacities": [
+        32,
+        65,
+        79,
+        85,
+        88,
+        90,
+        92,
+        92,
+        92,
+        92,
+        92
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_middle_public_service_screen_ten_percent_floor.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "ad05e0efdee7218cc177ee9ea4b86578b2b11be9f16e02dfa7b368fdad43f03d",
+        "original_kernel_scores": 912,
+        "positive_scores": 770
+      },
+      "recourse_evaluations": 3739
+    },
+    {
+      "group": "relative_large",
+      "mode": "conditional_baseline",
+      "exposure_definition": "absolute20",
+      "capacities": [
+        44,
+        80,
+        115,
+        122,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_large_conditional_baseline_absolute20.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "945d27cd8b027d444fcc289b42cf0ca68d6db99831a7cde97054e8e6861ffdbe",
+        "original_kernel_scores": 812,
+        "positive_scores": 760
+      },
+      "recourse_evaluations": 2664
+    },
+    {
+      "group": "relative_large",
+      "mode": "conditional_baseline",
+      "exposure_definition": "ten_percent_floor",
+      "capacities": [
+        61,
+        103,
+        144,
+        172,
+        176,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_large_conditional_baseline_ten_percent_floor.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "945d27cd8b027d444fcc289b42cf0ca68d6db99831a7cde97054e8e6861ffdbe",
+        "original_kernel_scores": 812,
+        "positive_scores": 760
+      },
+      "recourse_evaluations": 3323
+    },
+    {
+      "group": "relative_large",
+      "mode": "public_service_screen",
+      "exposure_definition": "absolute20",
+      "capacities": [
+        44,
+        80,
+        115,
+        122,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_large_public_service_screen_absolute20.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "945d27cd8b027d444fcc289b42cf0ca68d6db99831a7cde97054e8e6861ffdbe",
+        "original_kernel_scores": 812,
+        "positive_scores": 760
+      },
+      "recourse_evaluations": 2664
+    },
+    {
+      "group": "relative_large",
+      "mode": "public_service_screen",
+      "exposure_definition": "ten_percent_floor",
+      "capacities": [
+        61,
+        103,
+        144,
+        172,
+        176,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179
+      ],
+      "policies_enumerated": 1024,
+      "certificate": "relative_large_public_service_screen_ten_percent_floor.json",
+      "geometry": {
+        "status": "PASS",
+        "catalogue_sha256": "945d27cd8b027d444fcc289b42cf0ca68d6db99831a7cde97054e8e6861ffdbe",
+        "original_kernel_scores": 812,
+        "positive_scores": 760
+      },
+      "recourse_evaluations": 3323
+    }
+  ],
+  "completed_utc": "2026-12-08T19:13:05.062682+00:00",
+  "evidence_sha256": "93b8e58ec2f4d9cbe0d859ce91fd4c5f0c9e5f87926794e8d3ed5fe5576ef01e",
+  "verification_source_sha256": "ce87b37d8bc91c0bf9b8e22acb42c7bb79abe4de5cb5374405178ef5778ef6d4"
+}

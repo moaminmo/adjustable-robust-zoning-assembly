@@ -1,0 +1,75 @@
+{
+  "registered_utc": "2026-10-26T18:39:32.421141+00:00",
+  "protocol": {
+    "version": "resilient_frontier_v1",
+    "role": "Development extension on previously used New York policy cohorts; not new geographic or regulatory validation",
+    "groups": [
+      "development",
+      "relative_small",
+      "relative_middle",
+      "relative_large"
+    ],
+    "budgets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "exposure_definitions": [
+      "absolute20",
+      "five_percent_floor",
+      "ten_percent_floor",
+      "uncapped"
+    ],
+    "coordination": 10,
+    "scenario_set": "80 to 100 sqm per dwelling in zero or one of five areas, crossed with zero or one unavailable parcel",
+    "primary_objective": "Maximum guaranteed net units under one common area-level policy and scenario-adaptive parcel-disjoint project portfolios",
+    "secondary_policy_selection": "No lexicographic minimum-cost tie-break is claimed; policies respect each budget ceiling",
+    "per_cell_seconds": 60,
+    "baseline": "Current complete finite geometry catalogue and attribute-informed capacity assumptions, including unverified pooling",
+    "primary_method": "Exact local packing frontiers, restricted-event CP-SAT capacity master and exhaustive-event resource-DP separation; cached across budgets and caps",
+    "verification": "Exhaustive policy certificate with safe early rejection using independently reconstructed gains and resource convolution; direct subset enumeration on synthetic instances",
+    "metrics": [
+      "capacity_lower",
+      "capacity_upper",
+      "policy",
+      "worst_event",
+      "resource_feasible_witnesses",
+      "seconds",
+      "recourse_evaluations",
+      "cache_hits",
+      "master_iterations"
+    ],
+    "timing_scope": "Descriptive warm sequential study; not a fair cold speed comparison",
+    "reporting": "Retain bounded/time-limited cases, all cases and negative findings. Do not infer legal feasibility, owner consent, financial viability or construction."
+  },
+  "sha256": {
+    "scripts/resilient_frontier_study.py": "fc1983951762d8fddb7361a5dfffbeb5e32857c8d3217600bf360a52212be315",
+    "src/geopolicy/resilient_frontier.py": "81154e6f6f589b995b102993f2f88cca0544b134d12bd47de07deebcb28f56f9",
+    "configs/resilient_frontier_v1.json": "95f89a9f7157a238c944534df1c2197a05b75311099fef639573b830c40b19fc",
+    "src/geopolicy/local_frontiers.py": "5316765160d51ffdea5086fd61cddc6c417cfee7ccd140ed7744e7de7180ecb1",
+    "scripts/attribute_far_sensitivity.py": "c02b7d1bdbfe1282811935e7ca01cd5eac10806a9b9d456e9e0e24477c97efaa",
+    "results/robust_capacity_v2/development/catalogue.json": "31d3fc67834904072b83cb45a2cafdc465878334ca595130be1f3c4221dd8898",
+    "results/robust_capacity_v2/development/attribute_far_sensitivity.json": "a73560bfa50235f2f6e72f8de20440b4aab2d468061ec592784daba991865792",
+    "results/robust_capacity_v2/relative_small/catalogue.json": "0b1be529364de62a878ae9912474493957ee3f06912472136c02fc8957726734",
+    "results/robust_capacity_v2/relative_small/attribute_far_sensitivity.json": "8864ff75be884a1ce8eb320d473ae13dc5f6ec390eff0bc936b87e1968f8a11c",
+    "results/robust_capacity_v2/relative_middle/catalogue.json": "2c64b08160d08d26474851d6a9ae5e8a2a6cf926fdc3b5a55bf75c83ecee5d79",
+    "results/robust_capacity_v2/relative_middle/attribute_far_sensitivity.json": "6ac3063caea5a5fa065fb4e987ca15733ba87d797bf9b39e78987bbbf76d7b8a",
+    "results/robust_capacity_v2/relative_large/catalogue.json": "e99d8fa2aa189e32d354d847eec106a75eee4f360a419428f916d1c4d707d3e1",
+    "results/robust_capacity_v2/relative_large/attribute_far_sensitivity.json": "c11bf830337f78e80fd318d7611c8048d805d546b822e08e88250a8e4dc21e2e"
+  },
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "ortools": "9.15.6755",
+    "shapely": "2.2.0",
+    "numpy": "2.4.1"
+  }
+}

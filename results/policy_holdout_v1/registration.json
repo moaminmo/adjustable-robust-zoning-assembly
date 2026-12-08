@@ -1,0 +1,31 @@
+{
+  "registered_utc": "2026-10-27T06:16:38.510114+00:00",
+  "definition": {
+    "selection_sha256": "a5e4b178226d6cf128fa2b764605101caa79f00ccfbde3a6c98e4321c6b6ecf3",
+    "source_sha256": {
+      "scripts/policy_holdout_study.py": "25673507f74edd8a70ce3a9ac3999f737342c5b75b22316c9e2c7392ab894ace",
+      "configs/policy_holdout_v1.json": "a5e4b178226d6cf128fa2b764605101caa79f00ccfbde3a6c98e4321c6b6ecf3",
+      "configs/robust_capacity_v2.json": "b27ba6c4e71e8dd3c4bbce73703d75e0bd3ca7140d4892aac69ea7d1ae8b9cd1",
+      "scripts/robust_capacity_study.py": "7af3db3dc33816600d2b873d334335bc01b9f59504e4cc9017b82b1287d7290e",
+      "scripts/attribute_far_sensitivity.py": "c02b7d1bdbfe1282811935e7ca01cd5eac10806a9b9d456e9e0e24477c97efaa",
+      "src/geopolicy/resilient_frontier.py": "81154e6f6f589b995b102993f2f88cca0544b134d12bd47de07deebcb28f56f9",
+      "src/geopolicy/corner_geometry.py": "f94376977d45901f4b08773a4d7f809df47060a75e872f5f4c27d6c3e6b53fef",
+      "scripts/audit_regulatory_applicability.py": "41e75472ffd2eb9f64f868c4b13fb34982c05356ad7b6dc627c267835fa557d1",
+      "data/processed/policy_holdout_v1/MN_468.geojson": "abbbc26b4a9ed900d5ff127177f93c6c207dbd6dc47503521fd616e3223b7e71",
+      "data/processed/policy_holdout_v1/MN_2120.geojson": "349d343cab5130e5065f638096058f59c64ead3c89f70cf9261d0f48dc4f36f0",
+      "data/processed/policy_holdout_v1/MN_1235.geojson": "34366db03d8da4329b5062977bb2edd637845639a59223d21176dfc506360551",
+      "data/processed/policy_holdout_v1/BX_2656.geojson": "cb1774ae244954e9b748e3e89797abb0ed002aa0b89c27a32ed14033297a992f",
+      "data/processed/policy_holdout_v1/BX_3381.geojson": "e36fd15d912ec1de24ea7ec903372a8d926ce4e0b652370b460eb35987f50214",
+      "data/processed/policy_holdout_v1/BX_4417.geojson": "748370c6263b305a2362159effc72732b8aaa9cc0858b6e35cc264725bf25ba4",
+      "data/processed/policy_holdout_v1/BK_7361.geojson": "3ebd2fb00081636ce6061ff0d0616c22a3451b98fe19d041c4169e7779267422",
+      "data/processed/policy_holdout_v1/BK_4748.geojson": "fbcf548b9f153b440359b472daaa9ee4736eb6e81586eb04e22eb544bdd249c4",
+      "data/processed/policy_holdout_v1/BK_2027.geojson": "f66ea4d08abba6eb8df29ea6e05555a52f45b88b1765298c3265047f9bbac291",
+      "data/processed/policy_holdout_v1/QN_3532.geojson": "f105fe8707563b9245d035a559bd8f46643eaecdac56634dee919a8bde5aaa77",
+      "data/processed/policy_holdout_v1/QN_9456.geojson": "b04c26dde8e090772198c6266134db0caf621ee699ca99558bb7dbcbdf1b2d9d",
+      "data/processed/policy_holdout_v1/QN_16264.geojson": "e6be7166e85260eb2c4331afb458abce93423be79226b212d82c9d106344db9f",
+      "data/processed/policy_holdout_v1/SI_5674.geojson": "e808897949cb3deb8cc473b8a919ca8b92740ae712cd350d46f5f10eaa0ea9cc",
+      "data/processed/policy_holdout_v1/SI_387.geojson": "76bc04e381ff4244e9a92fa05d5b80c44013820e88f6be04dc75fe248b9bd3f5",
+      "data/processed/policy_holdout_v1/SI_7939.geojson": "a8618c9097d15c906dd1a1e8510c35bbbe1eb635688dedec04661bd65aaa345e"
+    }
+  }
+}

@@ -1,0 +1,2542 @@
+{
+  "protocol": {
+    "version": "attribute_far_sensitivity_v1",
+    "target_fraction": 0.25,
+    "exposure_caps": [
+      20,
+      null
+    ],
+    "gammas": [
+      0,
+      1,
+      2
+    ],
+    "baseline": "Per-parcel PLUTO residfar; exact Decimal parsing and arithmetic applied to projected polygon areas.",
+    "intervention": "Add 1 FAR in policies 1/3; floor caps 6/9, clearances 2/1m and usable fraction .8 remain experimental.",
+    "assembly": "Sum parcel area*FAR contributions, a declared pooling assumption; legal pooling/zoning-lot status unknown.",
+    "scope": "Attribute-informed scenario sensitivity. Does not establish local-law compliance or legal housing capacity."
+  },
+  "attributes": [
+    {
+      "id": "1020450024",
+      "area_sqm": "730.5224236632255",
+      "residfar": "6.02000000000",
+      "zonedist1": "R8"
+    },
+    {
+      "id": "1020450025",
+      "area_sqm": "186.88032557184607",
+      "residfar": "6.02000000000",
+      "zonedist1": "R8"
+    },
+    {
+      "id": "1020450037",
+      "area_sqm": "373.63760028601047",
+      "residfar": "6.02000000000",
+      "zonedist1": "R8"
+    },
+    {
+      "id": "1020450038",
+      "area_sqm": "521.3006636825143",
+      "residfar": "6.02000000000",
+      "zonedist1": "R8"
+    },
+    {
+      "id": "1020450127",
+      "area_sqm": "189.17875513039485",
+      "residfar": "6.02000000000",
+      "zonedist1": "R8"
+    },
+    {
+      "id": "1020450026",
+      "area_sqm": "185.07718885643538",
+      "residfar": "6.02000000000",
+      "zonedist1": "R8"
+    },
+    {
+      "id": "1020450029",
+      "area_sqm": "267.03293538058887",
+      "residfar": "3.44000000000",
+      "zonedist1": "R7-2"
+    },
+    {
+      "id": "1020450030",
+      "area_sqm": "246.23764378130798",
+      "residfar": "3.44000000000",
+      "zonedist1": "R7-2"
+    },
+    {
+      "id": "1020450031",
+      "area_sqm": "920.6861994118183",
+      "residfar": "3.44000000000",
+      "zonedist1": "R7-2"
+    },
+    {
+      "id": "2043940001",
+      "area_sqm": "319.78242801935835",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "2043940005",
+      "area_sqm": "501.5218997848649",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "2043940040",
+      "area_sqm": "217.6647584183366",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "2043940007",
+      "area_sqm": "471.57314888287846",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "2043940009",
+      "area_sqm": "449.0676172478137",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "2043940037",
+      "area_sqm": "232.38781117104173",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "2043940038",
+      "area_sqm": "232.06526646792017",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "2043940039",
+      "area_sqm": "234.7782681960423",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "2043940011",
+      "area_sqm": "233.77566950696396",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "2043940035",
+      "area_sqm": "247.74275221498755",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4-1"
+    },
+    {
+      "id": "3008160001",
+      "area_sqm": "1687.965698929843",
+      "residfar": "3.00000000000",
+      "zonedist1": "C4-3A"
+    },
+    {
+      "id": "3008160005",
+      "area_sqm": "206.34164250371433",
+      "residfar": "3.00000000000",
+      "zonedist1": "C4-3A"
+    },
+    {
+      "id": "3008160006",
+      "area_sqm": "194.7567032962771",
+      "residfar": "3.00000000000",
+      "zonedist1": "C4-3A"
+    },
+    {
+      "id": "3008160007",
+      "area_sqm": "185.17069821894816",
+      "residfar": "3.00000000000",
+      "zonedist1": "C4-3A"
+    },
+    {
+      "id": "3008160008",
+      "area_sqm": "198.9535180667945",
+      "residfar": "3.00000000000",
+      "zonedist1": "C4-3A"
+    },
+    {
+      "id": "3008160009",
+      "area_sqm": "271.10467108315686",
+      "residfar": "3.00000000000",
+      "zonedist1": "C4-3A"
+    },
+    {
+      "id": "3008160013",
+      "area_sqm": "196.27774927428882",
+      "residfar": "2.00000000000",
+      "zonedist1": "R6B"
+    },
+    {
+      "id": "3008160070",
+      "area_sqm": "196.058730053384",
+      "residfar": "2.00000000000",
+      "zonedist1": "R6B"
+    },
+    {
+      "id": "3008160014",
+      "area_sqm": "181.64997899600138",
+      "residfar": "2.00000000000",
+      "zonedist1": "R6B"
+    },
+    {
+      "id": "3008160069",
+      "area_sqm": "181.49473887986886",
+      "residfar": "2.00000000000",
+      "zonedist1": "R6B"
+    },
+    {
+      "id": "4094520001",
+      "area_sqm": "339.23110776582286",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "4094520007",
+      "area_sqm": "247.73905210638685",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "4094520008",
+      "area_sqm": "188.09139764027756",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "4094520044",
+      "area_sqm": "296.78620172768876",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "4094520010",
+      "area_sqm": "191.32858935283338",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "4094520042",
+      "area_sqm": "296.78473742526944",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "4094520110",
+      "area_sqm": "229.44137360983993",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "4094520011",
+      "area_sqm": "343.7979803297284",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "4094520040",
+      "area_sqm": "339.23103470818165",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "4094520013",
+      "area_sqm": "342.8720444981351",
+      "residfar": "1.00000000000",
+      "zonedist1": "R4A"
+    },
+    {
+      "id": "5068210001",
+      "area_sqm": "358.92306280616685",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    },
+    {
+      "id": "5068210003",
+      "area_sqm": "388.8367280927692",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    },
+    {
+      "id": "5068210005",
+      "area_sqm": "371.3521481575625",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    },
+    {
+      "id": "5068210063",
+      "area_sqm": "371.3548199595527",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    },
+    {
+      "id": "5068210007",
+      "area_sqm": "371.35501926384086",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    },
+    {
+      "id": "5068210012",
+      "area_sqm": "372.0466519123515",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    },
+    {
+      "id": "5068210061",
+      "area_sqm": "371.35212360199483",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    },
+    {
+      "id": "5068210009",
+      "area_sqm": "367.7360088903889",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    },
+    {
+      "id": "5068210014",
+      "area_sqm": "372.1154690930685",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    },
+    {
+      "id": "5068210059",
+      "area_sqm": "383.7286005073472",
+      "residfar": "0.75000000000",
+      "zonedist1": "R3X"
+    }
+  ],
+  "baseline": {
+    "status": "OPTIMAL",
+    "policy": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost": 0,
+    "objective": 85,
+    "bound": 85.0,
+    "witnesses": [
+      {
+        "scenario": "nominal",
+        "selected": [
+          "0:1:0",
+          "0:256:0",
+          "1:1:0",
+          "1:2:0",
+          "1:228:0",
+          "1:8:0",
+          "1:784:0",
+          "2:131:0",
+          "2:60:0",
+          "3:1:0",
+          "3:128:0",
+          "3:256:0",
+          "3:512:0",
+          "4:32:0",
+          "4:128:0",
+          "4:256:0",
+          "4:512:0"
+        ],
+        "gain": 85,
+        "exposed_units": 78,
+        "coordination": 10
+      }
+    ]
+  },
+  "target": 107,
+  "rows": [
+    {
+      "target": 107,
+      "exposure_cap": 20,
+      "gamma": 0,
+      "result": {
+        "status": "OPTIMAL",
+        "cost_lower": 2,
+        "cost_upper": 2,
+        "policy": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "1:3:0",
+              "2:3:1",
+              "4:39:1",
+              "4:144:1",
+              "4:320:1",
+              "4:512:1"
+            ],
+            "gain": 107,
+            "exposed_units": 20,
+            "coordination": 7
+          }
+        ],
+        "iterations": [
+          {
+            "active_scenarios": [
+              "nominal"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 2,
+            "candidate_cost": 2,
+            "added_scenario": null
+          }
+        ],
+        "seconds": 0.3859987000005276
+      },
+      "whole_packing_reference": {
+        "status": "OPTIMAL",
+        "local_frontier_options": 326,
+        "distinct_local_frontiers": 20,
+        "seconds": 0.2238600000000588,
+        "cost_lower": 2,
+        "cost_upper": 2,
+        "policy": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:8:1",
+              "1:197:1",
+              "1:816:1",
+              "2:3:1"
+            ],
+            "gain": 109,
+            "exposed_units": 16,
+            "coordination": 7
+          }
+        ]
+      }
+    },
+    {
+      "target": 107,
+      "exposure_cap": 20,
+      "gamma": 1,
+      "result": {
+        "status": "OPTIMAL",
+        "cost_lower": 2,
+        "cost_upper": 2,
+        "policy": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "1:39:1",
+              "1:792:1",
+              "2:3:1",
+              "4:840:0"
+            ],
+            "gain": 107,
+            "exposed_units": 20,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_0",
+            "selected": [
+              "0:1:0",
+              "1:75:1",
+              "1:132:1",
+              "1:816:1",
+              "2:7:1",
+              "4:512:0"
+            ],
+            "gain": 115,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_1",
+            "selected": [
+              "0:1:0",
+              "1:197:1",
+              "1:2:1",
+              "1:792:1",
+              "2:7:1",
+              "4:288:0"
+            ],
+            "gain": 107,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_2",
+            "selected": [
+              "0:1:0",
+              "1:197:1",
+              "1:786:1",
+              "1:8:1",
+              "2:7:1",
+              "4:288:0"
+            ],
+            "gain": 108,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_3",
+            "selected": [
+              "0:1:0",
+              "1:5:1",
+              "1:226:1",
+              "1:792:1",
+              "2:7:1",
+              "4:32:0"
+            ],
+            "gain": 120,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_4",
+            "selected": [
+              "0:1:0",
+              "1:39:1",
+              "1:792:1",
+              "1:192:1",
+              "2:7:1",
+              "4:128:0"
+            ],
+            "gain": 120,
+            "exposed_units": 20,
+            "coordination": 9
+          }
+        ],
+        "iterations": [
+          {
+            "active_scenarios": [
+              "nominal"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 2,
+            "candidate_cost": 2,
+            "added_scenario": "stress_2"
+          },
+          {
+            "active_scenarios": [
+              "nominal",
+              "stress_2"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 2,
+            "candidate_cost": 2,
+            "added_scenario": "stress_1"
+          },
+          {
+            "active_scenarios": [
+              "nominal",
+              "stress_2",
+              "stress_1"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 2,
+            "candidate_cost": 2,
+            "added_scenario": null
+          }
+        ],
+        "seconds": 3.3415162999999666
+      },
+      "whole_packing_reference": {
+        "status": "OPTIMAL",
+        "local_frontier_options": 1827,
+        "distinct_local_frontiers": 40,
+        "seconds": 0.7793142000000444,
+        "cost_lower": 2,
+        "cost_upper": 2,
+        "policy": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:197:1",
+              "1:568:1",
+              "2:3:1",
+              "4:32:0"
+            ],
+            "gain": 107,
+            "exposed_units": 16,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_0",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:8:1",
+              "1:197:1",
+              "1:816:1",
+              "2:7:1"
+            ],
+            "gain": 114,
+            "exposed_units": 19,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_1",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:197:1",
+              "1:312:1",
+              "2:7:1",
+              "4:288:0"
+            ],
+            "gain": 107,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_2",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:56:1",
+              "1:197:1",
+              "2:7:1",
+              "4:416:0"
+            ],
+            "gain": 107,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_3",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:5:1",
+              "1:8:1",
+              "1:192:1",
+              "1:816:1",
+              "2:3:1"
+            ],
+            "gain": 108,
+            "exposed_units": 16,
+            "coordination": 6
+          },
+          {
+            "scenario": "stress_4",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:5:1",
+              "1:8:1",
+              "1:192:1",
+              "1:816:1",
+              "2:3:1"
+            ],
+            "gain": 108,
+            "exposed_units": 16,
+            "coordination": 6
+          }
+        ]
+      }
+    },
+    {
+      "target": 107,
+      "exposure_cap": 20,
+      "gamma": 2,
+      "result": {
+        "status": "OPTIMAL",
+        "cost_lower": 3,
+        "cost_upper": 3,
+        "policy": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:1",
+              "1:2:1",
+              "1:228:1",
+              "2:7:1",
+              "4:184:0",
+              "4:256:0"
+            ],
+            "gain": 111,
+            "exposed_units": 19,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_0",
+            "selected": [
+              "0:1:1",
+              "1:75:1",
+              "1:132:1",
+              "1:816:1",
+              "2:7:1",
+              "4:512:0"
+            ],
+            "gain": 126,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_1",
+            "selected": [
+              "0:1:1",
+              "1:3:1",
+              "1:816:1",
+              "2:7:1",
+              "4:424:0"
+            ],
+            "gain": 109,
+            "exposed_units": 19,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_2",
+            "selected": [
+              "0:1:1",
+              "1:133:1",
+              "1:282:1",
+              "2:7:1",
+              "4:576:0",
+              "4:256:0"
+            ],
+            "gain": 114,
+            "exposed_units": 20,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_3",
+            "selected": [
+              "0:1:1",
+              "1:5:1",
+              "1:226:1",
+              "1:792:1",
+              "2:7:1",
+              "4:32:0"
+            ],
+            "gain": 133,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_4",
+            "selected": [
+              "0:1:1",
+              "1:39:1",
+              "1:792:1",
+              "1:192:1",
+              "2:7:1",
+              "4:128:0"
+            ],
+            "gain": 133,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_0_1",
+            "selected": [
+              "0:1:1",
+              "1:5:1",
+              "1:2:1",
+              "1:312:1",
+              "2:7:1",
+              "3:256:0",
+              "4:288:0"
+            ],
+            "gain": 108,
+            "exposed_units": 20,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_0_2",
+            "selected": [
+              "0:1:1",
+              "1:39:1",
+              "1:792:1",
+              "1:192:1",
+              "2:7:1",
+              "4:32:0"
+            ],
+            "gain": 116,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_0_3",
+            "selected": [
+              "0:1:1",
+              "1:5:1",
+              "1:226:1",
+              "1:792:1",
+              "2:7:1",
+              "4:32:0"
+            ],
+            "gain": 126,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_0_4",
+            "selected": [
+              "0:1:1",
+              "1:39:1",
+              "1:792:1",
+              "1:192:1",
+              "2:7:1",
+              "4:128:0"
+            ],
+            "gain": 126,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_1_2",
+            "selected": [
+              "0:1:1",
+              "1:197:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "2:7:1",
+              "4:32:0"
+            ],
+            "gain": 110,
+            "exposed_units": 20,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_1_3",
+            "selected": [
+              "0:1:1",
+              "1:15:1",
+              "1:816:1",
+              "1:192:1",
+              "2:7:1",
+              "4:32:0"
+            ],
+            "gain": 120,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_1_4",
+            "selected": [
+              "0:1:1",
+              "1:5:1",
+              "1:202:1",
+              "1:816:1",
+              "2:7:1",
+              "4:32:0"
+            ],
+            "gain": 120,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_2_3",
+            "selected": [
+              "0:1:1",
+              "1:5:1",
+              "1:226:1",
+              "1:792:1",
+              "2:7:1",
+              "4:32:0"
+            ],
+            "gain": 123,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_2_4",
+            "selected": [
+              "0:1:1",
+              "1:5:1",
+              "1:226:1",
+              "1:792:1",
+              "2:7:1",
+              "4:32:0"
+            ],
+            "gain": 123,
+            "exposed_units": 20,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_3_4",
+            "selected": [
+              "0:1:1",
+              "1:197:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "2:7:1",
+              "4:512:0"
+            ],
+            "gain": 133,
+            "exposed_units": 20,
+            "coordination": 8
+          }
+        ],
+        "iterations": [
+          {
+            "active_scenarios": [
+              "nominal"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 2,
+            "candidate_cost": 2,
+            "added_scenario": "stress_2"
+          },
+          {
+            "active_scenarios": [
+              "nominal",
+              "stress_2"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 2,
+            "candidate_cost": 2,
+            "added_scenario": "stress_1"
+          },
+          {
+            "active_scenarios": [
+              "nominal",
+              "stress_2",
+              "stress_1"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 2,
+            "candidate_cost": 2,
+            "added_scenario": "stress_0_1"
+          },
+          {
+            "active_scenarios": [
+              "nominal",
+              "stress_2",
+              "stress_1",
+              "stress_0_1"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 3,
+            "candidate_cost": 3,
+            "added_scenario": null
+          }
+        ],
+        "seconds": 6.670954199999869
+      },
+      "whole_packing_reference": {
+        "status": "OPTIMAL",
+        "local_frontier_options": 4571,
+        "distinct_local_frontiers": 40,
+        "seconds": 2.9069866000008915,
+        "cost_lower": 3,
+        "cost_upper": 3,
+        "policy": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:5:1",
+              "1:56:1",
+              "2:7:1",
+              "3:1:0",
+              "4:288:1"
+            ],
+            "gain": 116,
+            "exposed_units": 19,
+            "coordination": 6
+          },
+          {
+            "scenario": "stress_0",
+            "selected": [
+              "0:1:0",
+              "1:42:1",
+              "1:197:1",
+              "2:3:1",
+              "3:1:0",
+              "3:128:0",
+              "4:128:1",
+              "4:288:1"
+            ],
+            "gain": 108,
+            "exposed_units": 19,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_1",
+            "selected": [
+              "0:1:0",
+              "1:1:1",
+              "1:2:1",
+              "1:8:1",
+              "1:16:1",
+              "1:96:1",
+              "2:131:1",
+              "4:288:1"
+            ],
+            "gain": 108,
+            "exposed_units": 20,
+            "coordination": 4
+          },
+          {
+            "scenario": "stress_2",
+            "selected": [
+              "0:1:0",
+              "1:1:1",
+              "1:2:1",
+              "1:8:1",
+              "2:7:1",
+              "4:1:1",
+              "4:2:1",
+              "4:128:1",
+              "4:288:1",
+              "4:512:1"
+            ],
+            "gain": 107,
+            "exposed_units": 19,
+            "coordination": 3
+          },
+          {
+            "scenario": "stress_3",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "2:3:1",
+              "4:1:1",
+              "4:4:1",
+              "4:10:1",
+              "4:128:1",
+              "4:288:1",
+              "4:576:1"
+            ],
+            "gain": 111,
+            "exposed_units": 19,
+            "coordination": 4
+          },
+          {
+            "scenario": "stress_4",
+            "selected": [
+              "0:1:0",
+              "1:15:1",
+              "2:7:1",
+              "4:1:1",
+              "4:2:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 116,
+            "exposed_units": 20,
+            "coordination": 5
+          },
+          {
+            "scenario": "stress_0_1",
+            "selected": [
+              "0:1:0",
+              "1:15:1",
+              "1:16:1",
+              "1:224:1",
+              "2:7:1",
+              "4:128:1",
+              "4:288:1"
+            ],
+            "gain": 112,
+            "exposed_units": 20,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_0_2",
+            "selected": [
+              "0:1:0",
+              "1:15:1",
+              "2:7:1",
+              "4:1:1",
+              "4:2:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 107,
+            "exposed_units": 20,
+            "coordination": 5
+          },
+          {
+            "scenario": "stress_0_3",
+            "selected": [
+              "0:1:0",
+              "1:42:1",
+              "1:197:1",
+              "2:131:1",
+              "4:288:1"
+            ],
+            "gain": 115,
+            "exposed_units": 20,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_0_4",
+            "selected": [
+              "0:1:0",
+              "1:15:1",
+              "2:131:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 109,
+            "exposed_units": 19,
+            "coordination": 5
+          },
+          {
+            "scenario": "stress_1_2",
+            "selected": [
+              "0:1:0",
+              "1:11:1",
+              "1:16:1",
+              "2:3:1",
+              "4:3:1",
+              "4:128:1",
+              "4:288:1",
+              "4:576:1"
+            ],
+            "gain": 108,
+            "exposed_units": 20,
+            "coordination": 6
+          },
+          {
+            "scenario": "stress_1_3",
+            "selected": [
+              "0:1:0",
+              "1:1:1",
+              "1:2:1",
+              "1:8:1",
+              "1:16:1",
+              "1:96:1",
+              "2:131:1",
+              "4:288:1"
+            ],
+            "gain": 108,
+            "exposed_units": 20,
+            "coordination": 4
+          },
+          {
+            "scenario": "stress_1_4",
+            "selected": [
+              "0:1:0",
+              "1:15:1",
+              "1:16:1",
+              "2:7:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 109,
+            "exposed_units": 18,
+            "coordination": 5
+          },
+          {
+            "scenario": "stress_2_3",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:56:1",
+              "1:197:1",
+              "2:3:1",
+              "4:1:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 119,
+            "exposed_units": 20,
+            "coordination": 6
+          },
+          {
+            "scenario": "stress_2_4",
+            "selected": [
+              "0:1:0",
+              "1:2:1",
+              "1:8:1",
+              "1:197:1",
+              "1:816:1",
+              "2:3:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1"
+            ],
+            "gain": 114,
+            "exposed_units": 19,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_3_4",
+            "selected": [
+              "0:1:0",
+              "1:11:1",
+              "2:3:1",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 108,
+            "exposed_units": 20,
+            "coordination": 3
+          }
+        ]
+      }
+    },
+    {
+      "target": 107,
+      "exposure_cap": null,
+      "gamma": 0,
+      "result": {
+        "status": "OPTIMAL",
+        "cost_lower": 1,
+        "cost_upper": 1,
+        "policy": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:96:0",
+              "2:131:0",
+              "3:288:0",
+              "4:149:1",
+              "4:360:1",
+              "4:512:1"
+            ],
+            "gain": 107,
+            "exposed_units": 56,
+            "coordination": 10
+          }
+        ],
+        "iterations": [
+          {
+            "active_scenarios": [
+              "nominal"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 1,
+            "candidate_cost": 1,
+            "added_scenario": null
+          }
+        ],
+        "seconds": 0.26198589999967226
+      },
+      "whole_packing_reference": {
+        "status": "OPTIMAL",
+        "local_frontier_options": 326,
+        "distinct_local_frontiers": 40,
+        "seconds": 0.025200600000061968,
+        "cost_lower": 1,
+        "cost_upper": 1,
+        "policy": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:96:0",
+              "1:132:0",
+              "1:792:0",
+              "2:1:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:3:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:588:1"
+            ],
+            "gain": 107,
+            "exposed_units": 61,
+            "coordination": 10
+          }
+        ]
+      }
+    },
+    {
+      "target": 107,
+      "exposure_cap": null,
+      "gamma": 1,
+      "result": {
+        "status": "OPTIMAL",
+        "cost_lower": 1,
+        "cost_upper": 1,
+        "policy": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:96:0",
+              "2:131:0",
+              "3:288:0",
+              "4:149:1",
+              "4:360:1",
+              "4:512:1"
+            ],
+            "gain": 107,
+            "exposed_units": 56,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_0",
+            "selected": [
+              "0:1:0",
+              "1:1:0",
+              "1:2:0",
+              "1:228:0",
+              "1:8:0",
+              "1:784:0",
+              "2:131:0",
+              "2:60:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 119,
+            "exposed_units": 66,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_1",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:784:0",
+              "1:96:0",
+              "2:131:0",
+              "2:60:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:10:1",
+              "4:4:1",
+              "4:16:1",
+              "4:32:1",
+              "4:576:1",
+              "4:128:1",
+              "4:256:1"
+            ],
+            "gain": 118,
+            "exposed_units": 88,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_2",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:228:0",
+              "1:792:0",
+              "2:131:0",
+              "3:41:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 116,
+            "exposed_units": 74,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_3",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:228:0",
+              "1:8:0",
+              "1:784:0",
+              "2:131:0",
+              "2:60:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 121,
+            "exposed_units": 82,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_4",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:228:0",
+              "1:8:0",
+              "1:784:0",
+              "2:131:0",
+              "2:60:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 115,
+            "exposed_units": 90,
+            "coordination": 10
+          }
+        ],
+        "iterations": [
+          {
+            "active_scenarios": [
+              "nominal"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 1,
+            "candidate_cost": 1,
+            "added_scenario": null
+          }
+        ],
+        "seconds": 0.5334895999994842
+      },
+      "whole_packing_reference": {
+        "status": "OPTIMAL",
+        "local_frontier_options": 1827,
+        "distinct_local_frontiers": 40,
+        "seconds": 0.2149079000000711,
+        "cost_lower": 1,
+        "cost_upper": 1,
+        "policy": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:96:0",
+              "2:131:0",
+              "3:9:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:3:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:588:1"
+            ],
+            "gain": 119,
+            "exposed_units": 68,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_0",
+            "selected": [
+              "0:1:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "2:60:0",
+              "2:131:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:3:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:588:1"
+            ],
+            "gain": 115,
+            "exposed_units": 60,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_1",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:2:0",
+              "1:5:0",
+              "1:56:0",
+              "2:3:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:4:1",
+              "4:10:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:576:1"
+            ],
+            "gain": 107,
+            "exposed_units": 60,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_2",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:96:0",
+              "1:132:0",
+              "1:784:0",
+              "2:131:0",
+              "3:1:0",
+              "3:128:0",
+              "3:296:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 114,
+            "exposed_units": 74,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_3",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:228:0",
+              "2:3:0",
+              "4:1:1",
+              "4:4:1",
+              "4:10:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:576:1"
+            ],
+            "gain": 109,
+            "exposed_units": 54,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_4",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:228:0",
+              "2:131:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 107,
+            "exposed_units": 68,
+            "coordination": 5
+          }
+        ]
+      }
+    },
+    {
+      "target": 107,
+      "exposure_cap": null,
+      "gamma": 2,
+      "result": {
+        "status": "OPTIMAL",
+        "cost_lower": 2,
+        "cost_upper": 2,
+        "policy": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:39:1",
+              "2:7:0",
+              "4:584:0",
+              "4:416:0"
+            ],
+            "gain": 108,
+            "exposed_units": 43,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_0",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:5:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "1:192:1",
+              "2:131:0",
+              "2:60:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 128,
+            "exposed_units": 78,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_1",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:1:1",
+              "1:792:1",
+              "2:131:0",
+              "4:149:0",
+              "4:296:0"
+            ],
+            "gain": 107,
+            "exposed_units": 51,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_2",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:197:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "2:131:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:7:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 133,
+            "exposed_units": 64,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_3",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:5:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "1:192:1",
+              "2:131:0",
+              "2:60:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 138,
+            "exposed_units": 70,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_4",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:5:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "1:192:1",
+              "2:131:0",
+              "2:60:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 142,
+            "exposed_units": 78,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_0_1",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:133:1",
+              "1:2:1",
+              "1:8:1",
+              "1:784:1",
+              "1:96:1",
+              "2:131:0",
+              "2:60:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 115,
+            "exposed_units": 78,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_0_2",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:197:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "2:131:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:7:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 119,
+            "exposed_units": 64,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_0_3",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:5:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "1:192:1",
+              "2:131:0",
+              "2:60:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 124,
+            "exposed_units": 70,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_0_4",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:5:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "1:192:1",
+              "2:131:0",
+              "2:60:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 128,
+            "exposed_units": 78,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_1_2",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:5:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "1:192:1",
+              "2:131:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:149:0",
+              "4:32:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 120,
+            "exposed_units": 64,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_1_3",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:133:1",
+              "1:2:1",
+              "1:8:1",
+              "1:784:1",
+              "1:96:1",
+              "2:131:0",
+              "2:60:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 125,
+            "exposed_units": 70,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_1_4",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:133:1",
+              "1:2:1",
+              "1:8:1",
+              "1:784:1",
+              "1:96:1",
+              "2:131:0",
+              "2:60:0",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 129,
+            "exposed_units": 78,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_2_3",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:197:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "2:131:0",
+              "4:7:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 129,
+            "exposed_units": 56,
+            "coordination": 10
+          },
+          {
+            "scenario": "stress_2_4",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:197:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "3:1:0",
+              "3:288:0",
+              "3:640:0",
+              "4:32:0"
+            ],
+            "gain": 107,
+            "exposed_units": 48,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_3_4",
+            "selected": [
+              "0:1:1",
+              "0:256:1",
+              "1:5:1",
+              "1:2:1",
+              "1:8:1",
+              "1:816:1",
+              "1:192:1",
+              "2:131:0",
+              "2:60:0",
+              "4:32:0",
+              "4:128:0",
+              "4:256:0",
+              "4:512:0"
+            ],
+            "gain": 138,
+            "exposed_units": 70,
+            "coordination": 10
+          }
+        ],
+        "iterations": [
+          {
+            "active_scenarios": [
+              "nominal"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 1,
+            "candidate_cost": 1,
+            "added_scenario": "stress_2_4"
+          },
+          {
+            "active_scenarios": [
+              "nominal",
+              "stress_2_4"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 1,
+            "candidate_cost": 1,
+            "added_scenario": "stress_1"
+          },
+          {
+            "active_scenarios": [
+              "nominal",
+              "stress_2_4",
+              "stress_1"
+            ],
+            "master_status": "OPTIMAL",
+            "cost_lower": 2,
+            "candidate_cost": 2,
+            "added_scenario": null
+          }
+        ],
+        "seconds": 3.7964584999999715
+      },
+      "whole_packing_reference": {
+        "status": "OPTIMAL",
+        "local_frontier_options": 4571,
+        "distinct_local_frontiers": 40,
+        "seconds": 0.8949987999994846,
+        "cost_lower": 2,
+        "cost_upper": 2,
+        "policy": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "witnesses": [
+          {
+            "scenario": "nominal",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:228:0",
+              "2:3:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:3:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:588:1"
+            ],
+            "gain": 127,
+            "exposed_units": 62,
+            "coordination": 9
+          },
+          {
+            "scenario": "stress_0",
+            "selected": [
+              "0:1:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:228:0",
+              "2:48:1",
+              "2:131:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:576:1"
+            ],
+            "gain": 133,
+            "exposed_units": 55,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_1",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "2:3:1",
+              "3:1:0",
+              "3:128:0",
+              "3:296:0",
+              "3:512:0",
+              "4:3:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:588:1"
+            ],
+            "gain": 120,
+            "exposed_units": 62,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_2",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:96:0",
+              "2:3:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:3:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:588:1"
+            ],
+            "gain": 117,
+            "exposed_units": 60,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_3",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:96:0",
+              "1:132:0",
+              "2:56:1",
+              "2:131:1",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:576:1"
+            ],
+            "gain": 141,
+            "exposed_units": 77,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_4",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:96:0",
+              "1:132:0",
+              "2:3:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 112,
+            "exposed_units": 62,
+            "coordination": 3
+          },
+          {
+            "scenario": "stress_0_1",
+            "selected": [
+              "0:1:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "2:131:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:4:1",
+              "4:10:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:576:1"
+            ],
+            "gain": 125,
+            "exposed_units": 40,
+            "coordination": 5
+          },
+          {
+            "scenario": "stress_0_2",
+            "selected": [
+              "0:1:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "2:131:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 114,
+            "exposed_units": 40,
+            "coordination": 2
+          },
+          {
+            "scenario": "stress_0_3",
+            "selected": [
+              "0:1:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:96:0",
+              "2:3:1",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 110,
+            "exposed_units": 28,
+            "coordination": 2
+          },
+          {
+            "scenario": "stress_0_4",
+            "selected": [
+              "0:1:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:228:0",
+              "2:3:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:4:1",
+              "4:16:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:586:1"
+            ],
+            "gain": 108,
+            "exposed_units": 38,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_1_2",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:24:0",
+              "2:60:1",
+              "2:131:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:576:1"
+            ],
+            "gain": 126,
+            "exposed_units": 84,
+            "coordination": 8
+          },
+          {
+            "scenario": "stress_1_3",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "2:131:1",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:128:1",
+              "4:288:1",
+              "4:576:1"
+            ],
+            "gain": 126,
+            "exposed_units": 56,
+            "coordination": 4
+          },
+          {
+            "scenario": "stress_1_4",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "2:131:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 118,
+            "exposed_units": 64,
+            "coordination": 2
+          },
+          {
+            "scenario": "stress_2_3",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:96:0",
+              "1:132:0",
+              "1:784:0",
+              "2:131:1",
+              "4:1:1",
+              "4:2:1",
+              "4:4:1",
+              "4:8:1",
+              "4:16:1",
+              "4:32:1",
+              "4:64:1",
+              "4:128:1",
+              "4:256:1",
+              "4:512:1"
+            ],
+            "gain": 123,
+            "exposed_units": 62,
+            "coordination": 6
+          },
+          {
+            "scenario": "stress_2_4",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:228:0",
+              "2:3:1",
+              "3:1:0",
+              "3:128:0",
+              "3:256:0",
+              "3:512:0",
+              "4:1:1",
+              "4:4:1",
+              "4:16:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:586:1"
+            ],
+            "gain": 107,
+            "exposed_units": 62,
+            "coordination": 7
+          },
+          {
+            "scenario": "stress_3_4",
+            "selected": [
+              "0:1:0",
+              "0:256:0",
+              "1:1:0",
+              "1:2:0",
+              "1:8:0",
+              "1:16:0",
+              "1:96:0",
+              "1:132:0",
+              "2:56:1",
+              "2:131:1",
+              "4:1:1",
+              "4:4:1",
+              "4:16:1",
+              "4:32:1",
+              "4:128:1",
+              "4:256:1",
+              "4:586:1"
+            ],
+            "gain": 131,
+            "exposed_units": 77,
+            "coordination": 9
+          }
+        ]
+      }
+    }
+  ]
+}
