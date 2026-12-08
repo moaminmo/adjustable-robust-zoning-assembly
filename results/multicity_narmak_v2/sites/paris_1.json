@@ -1,0 +1,63 @@
+{
+  "city": "paris",
+  "site": "1",
+  "centre": [
+    2.36,
+    48.861
+  ],
+  "epsg": 2154,
+  "main_figure": true,
+  "accepted": 1886,
+  "raw_bbox_rows": 2003,
+  "rejected": [],
+  "duplicate_ids": [],
+  "source_feature_memberships": {
+    "OpenStreetMap": 1882,
+    "Microsoft ML Buildings": 21
+  },
+  "median_area_sqm": 206.26606543080203,
+  "median_rectangularity": 0.8167240863326046,
+  "empty_after_2m_numerical_offset": 103,
+  "kernel_seconds": [
+    0.9973764999958803,
+    1.0196372999998857,
+    1.0042329999996582
+  ],
+  "median_kernel_seconds": 1.0042329999996582,
+  "raw_path": "data\\raw\\multicity_narmak_v2\\paris_1.parquet",
+  "provenance": {
+    "file": "paris_1.parquet",
+    "release": "2026-10-21.0",
+    "command": [
+      "C:\\Program Files\\Python314\\python.exe",
+      "-m",
+      "overturemaps",
+      "download",
+      "--bbox=2.3531293976034418,48.85646691591072,2.36686942618826,48.86553268376078",
+      "-f",
+      "geoparquet",
+      "--type",
+      "building",
+      "--release",
+      "2026-10-21.0",
+      "--connect_timeout",
+      "10",
+      "--request_timeout",
+      "30",
+      "-o",
+      "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\paris_1.parquet"
+    ],
+    "bbox_wgs84": [
+      2.3531293976034418,
+      48.85646691591072,
+      2.36686942618826,
+      48.86553268376078
+    ],
+    "retrieved_utc": "2026-10-22T15:48:07.036571+00:00",
+    "client_version": "1.0.2",
+    "sha256": "c65f0efe696238bc1aebf2b2ad5fd1f65a7df5ae4d1b6dd2f7c7258f53c165a4",
+    "bytes": 587186,
+    "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+    "license": "ODbL"
+  }
+}

@@ -1,0 +1,993 @@
+{
+  "protocol": {
+    "version": "multicity_narmak_v2",
+    "release": "2026-10-21.0",
+    "window_side_m": 1000,
+    "source": "Overture Maps buildings, ODbL",
+    "repetitions": 3,
+    "sites": [
+      {
+        "city": "tehran",
+        "site": "narmak",
+        "centre": [
+          51.49,
+          35.735
+        ],
+        "epsg": 32639,
+        "main_figure": true
+      },
+      {
+        "city": "paris",
+        "site": "1",
+        "centre": [
+          2.36,
+          48.861
+        ],
+        "epsg": 2154,
+        "main_figure": true
+      },
+      {
+        "city": "paris",
+        "site": "2",
+        "centre": [
+          2.355,
+          48.887
+        ],
+        "epsg": 2154,
+        "main_figure": false
+      },
+      {
+        "city": "paris",
+        "site": "3",
+        "centre": [
+          2.32,
+          48.844
+        ],
+        "epsg": 2154,
+        "main_figure": false
+      },
+      {
+        "city": "london",
+        "site": "1",
+        "centre": [
+          -0.14,
+          51.54
+        ],
+        "epsg": 27700,
+        "main_figure": true
+      },
+      {
+        "city": "london",
+        "site": "2",
+        "centre": [
+          -0.055,
+          51.55
+        ],
+        "epsg": 27700,
+        "main_figure": false
+      },
+      {
+        "city": "london",
+        "site": "3",
+        "centre": [
+          -0.08,
+          51.49
+        ],
+        "epsg": 27700,
+        "main_figure": false
+      },
+      {
+        "city": "beijing",
+        "site": "1",
+        "centre": [
+          116.39,
+          39.93
+        ],
+        "epsg": 32650,
+        "main_figure": true
+      },
+      {
+        "city": "beijing",
+        "site": "2",
+        "centre": [
+          116.46,
+          39.94
+        ],
+        "epsg": 32650,
+        "main_figure": false
+      },
+      {
+        "city": "beijing",
+        "site": "3",
+        "centre": [
+          116.32,
+          39.98
+        ],
+        "epsg": 32650,
+        "main_figure": false
+      },
+      {
+        "city": "new_york",
+        "site": "1",
+        "centre": [
+          -74.0,
+          40.731
+        ],
+        "epsg": 32618,
+        "main_figure": true
+      },
+      {
+        "city": "new_york",
+        "site": "2",
+        "centre": [
+          -73.93,
+          40.7
+        ],
+        "epsg": 32618,
+        "main_figure": false
+      },
+      {
+        "city": "new_york",
+        "site": "3",
+        "centre": [
+          -73.87,
+          40.735
+        ],
+        "epsg": 32618,
+        "main_figure": false
+      }
+    ],
+    "selection": "Narmak at explicit user request; other cities retain original three centres. Main figure uses first site of each city, not best-looking outcome.",
+    "scope": "Real-building geometry operations only; no parcel assembly or housing capacity inference",
+    "timing": "Three local repetitions of geometry kernel only; download, I/O and reprojection excluded"
+  },
+  "city_summary": {
+    "tehran": {
+      "sites": 1,
+      "accepted": 533
+    },
+    "paris": {
+      "sites": 3,
+      "accepted": 5129
+    },
+    "london": {
+      "sites": 3,
+      "accepted": 4250
+    },
+    "beijing": {
+      "sites": 3,
+      "accepted": 2799
+    },
+    "new_york": {
+      "sites": 3,
+      "accepted": 5747
+    }
+  },
+  "sites": [
+    {
+      "city": "tehran",
+      "site": "narmak",
+      "centre": [
+        51.49,
+        35.735
+      ],
+      "epsg": 32639,
+      "main_figure": true,
+      "accepted": 533,
+      "raw_bbox_rows": 550,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "Microsoft ML Buildings": 522,
+        "OpenStreetMap": 11
+      },
+      "median_area_sqm": 330.3959778010759,
+      "median_rectangularity": 0.9368494153580383,
+      "empty_after_2m_numerical_offset": 20,
+      "kernel_seconds": [
+        0.15690319999703206,
+        0.1572502999988501,
+        0.15395369999896502
+      ],
+      "median_kernel_seconds": 0.15690319999703206,
+      "raw_path": "data\\raw\\tehran_v2\\narmak.parquet",
+      "provenance": {
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=51.4844436479273,35.730469352034724,51.4955569752573,35.73953039793345",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\tehran_v2\\narmak.parquet"
+        ],
+        "bbox_wgs84": [
+          51.4844436479273,
+          35.730469352034724,
+          51.4955569752573,
+          35.73953039793345
+        ],
+        "release": "2026-10-21.0",
+        "client_version": "1.0.2",
+        "retrieved_utc": "2026-10-22T15:43:15.560824+00:00",
+        "sha256": "4c1b98007a8cde6c41620ddad49daf9a120ea652fc770b07bb869938bb6a77f8",
+        "bytes": 110465,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL",
+        "feature_provenance": "sources column retained in raw Parquet and processed GeoJSON",
+        "file": "narmak.parquet"
+      }
+    },
+    {
+      "city": "paris",
+      "site": "1",
+      "centre": [
+        2.36,
+        48.861
+      ],
+      "epsg": 2154,
+      "main_figure": true,
+      "accepted": 1886,
+      "raw_bbox_rows": 2003,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 1882,
+        "Microsoft ML Buildings": 21
+      },
+      "median_area_sqm": 206.26606543080203,
+      "median_rectangularity": 0.8167240863326046,
+      "empty_after_2m_numerical_offset": 103,
+      "kernel_seconds": [
+        0.9973764999958803,
+        1.0196372999998857,
+        1.0042329999996582
+      ],
+      "median_kernel_seconds": 1.0042329999996582,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\paris_1.parquet",
+      "provenance": {
+        "file": "paris_1.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=2.3531293976034418,48.85646691591072,2.36686942618826,48.86553268376078",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\paris_1.parquet"
+        ],
+        "bbox_wgs84": [
+          2.3531293976034418,
+          48.85646691591072,
+          2.36686942618826,
+          48.86553268376078
+        ],
+        "retrieved_utc": "2026-10-22T15:48:07.036571+00:00",
+        "client_version": "1.0.2",
+        "sha256": "c65f0efe696238bc1aebf2b2ad5fd1f65a7df5ae4d1b6dd2f7c7258f53c165a4",
+        "bytes": 587186,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "paris",
+      "site": "2",
+      "centre": [
+        2.355,
+        48.887
+      ],
+      "epsg": 2154,
+      "main_figure": false,
+      "accepted": 1673,
+      "raw_bbox_rows": 1761,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 1667,
+        "Microsoft ML Buildings": 29
+      },
+      "median_area_sqm": 173.49572832842566,
+      "median_rectangularity": 0.8322218296053454,
+      "empty_after_2m_numerical_offset": 217,
+      "kernel_seconds": [
+        0.7495116999998572,
+        0.7297134000036749,
+        0.73635220000142
+      ],
+      "median_kernel_seconds": 0.73635220000142,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\paris_2.parquet",
+      "provenance": {
+        "file": "paris_2.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=2.3481255386281887,48.88246674015007,2.3618732839910974,48.89153285921783",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\paris_2.parquet"
+        ],
+        "bbox_wgs84": [
+          2.3481255386281887,
+          48.88246674015007,
+          2.3618732839910974,
+          48.89153285921783
+        ],
+        "retrieved_utc": "2026-10-22T15:48:53.607985+00:00",
+        "client_version": "1.0.2",
+        "sha256": "29eb759428bacec648b13747ad8b8ed6f4c62aade8b8572cb1947720cc9033ba",
+        "bytes": 477083,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "paris",
+      "site": "3",
+      "centre": [
+        2.32,
+        48.844
+      ],
+      "epsg": 2154,
+      "main_figure": false,
+      "accepted": 1570,
+      "raw_bbox_rows": 1649,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 1563,
+        "Microsoft ML Buildings": 42
+      },
+      "median_area_sqm": 168.47600067059756,
+      "median_rectangularity": 0.8266400151933437,
+      "empty_after_2m_numerical_offset": 306,
+      "kernel_seconds": [
+        0.6820378999982495,
+        0.6596375000008265,
+        0.6771403000020655
+      ],
+      "median_kernel_seconds": 0.6771403000020655,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\paris_3.parquet",
+      "provenance": {
+        "file": "paris_3.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=2.313128216722498,48.839464588163594,2.326870607856317,48.848535012111604",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\paris_3.parquet"
+        ],
+        "bbox_wgs84": [
+          2.313128216722498,
+          48.839464588163594,
+          2.326870607856317,
+          48.848535012111604
+        ],
+        "retrieved_utc": "2026-10-22T15:49:25.679368+00:00",
+        "client_version": "1.0.2",
+        "sha256": "ee3aaebed35331d8e6112884795c3757c048092f60c913eb75ce26dab2eebdbc",
+        "bytes": 437122,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "london",
+      "site": "1",
+      "centre": [
+        -0.14,
+        51.54
+      ],
+      "epsg": 27700,
+      "main_figure": true,
+      "accepted": 2015,
+      "raw_bbox_rows": 2153,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 1974,
+        "Microsoft ML Buildings": 232
+      },
+      "median_area_sqm": 66.54074365573531,
+      "median_rectangularity": 0.9537818945242661,
+      "empty_after_2m_numerical_offset": 85,
+      "kernel_seconds": [
+        0.6151936000023852,
+        0.604454699998314,
+        0.613341299998865
+      ],
+      "median_kernel_seconds": 0.613341299998865,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\london_1.parquet",
+      "provenance": {
+        "file": "london_1.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=-0.1473880702376059,51.53539221658055,-0.13261048707102058,51.54460736458255",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\london_1.parquet"
+        ],
+        "bbox_wgs84": [
+          -0.1473880702376059,
+          51.53539221658055,
+          -0.13261048707102058,
+          51.54460736458255
+        ],
+        "retrieved_utc": "2026-10-22T15:50:38.138361+00:00",
+        "client_version": "1.0.2",
+        "sha256": "5b326c9641c570e5d1f0f45bf6f3aaffebaeb13a9b0d0ec26e12b7d4eae27e76",
+        "bytes": 407247,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "london",
+      "site": "2",
+      "centre": [
+        -0.055,
+        51.55
+      ],
+      "epsg": 27700,
+      "main_figure": false,
+      "accepted": 1406,
+      "raw_bbox_rows": 1510,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "Microsoft ML Buildings": 327,
+        "OpenStreetMap": 1370
+      },
+      "median_area_sqm": 73.98201823445243,
+      "median_rectangularity": 0.9150855574638583,
+      "empty_after_2m_numerical_offset": 64,
+      "kernel_seconds": [
+        0.47198090000165394,
+        0.4763399000003119,
+        0.4674213999969652
+      ],
+      "median_kernel_seconds": 0.47198090000165394,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\london_2.parquet",
+      "provenance": {
+        "file": "london_2.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=-0.0623977328883836,51.545387210732855,-0.04760082379621675,51.55461237198374",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\london_2.parquet"
+        ],
+        "bbox_wgs84": [
+          -0.0623977328883836,
+          51.545387210732855,
+          -0.04760082379621675,
+          51.55461237198374
+        ],
+        "retrieved_utc": "2026-10-22T15:49:58.294002+00:00",
+        "client_version": "1.0.2",
+        "sha256": "d258328b4764491a40754ddaf5d73d766c53e52b22b77aac713e3b5afd5b1397",
+        "bytes": 310044,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "london",
+      "site": "3",
+      "centre": [
+        -0.08,
+        51.49
+      ],
+      "epsg": 27700,
+      "main_figure": false,
+      "accepted": 829,
+      "raw_bbox_rows": 899,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 794,
+        "Microsoft ML Buildings": 269
+      },
+      "median_area_sqm": 88.05631406166427,
+      "median_rectangularity": 0.9834006949035934,
+      "empty_after_2m_numerical_offset": 35,
+      "kernel_seconds": [
+        0.2183621000003768,
+        0.2258049999945797,
+        0.22794909999356605
+      ],
+      "median_kernel_seconds": 0.2258049999945797,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\london_3.parquet",
+      "provenance": {
+        "file": "london_3.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=-0.08738550943596976,51.48538873072228,-0.07261305215638689,51.494610852303154",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\london_3.parquet"
+        ],
+        "bbox_wgs84": [
+          -0.08738550943596976,
+          51.48538873072228,
+          -0.07261305215638689,
+          51.494610852303154
+        ],
+        "retrieved_utc": "2026-10-22T15:50:05.684969+00:00",
+        "client_version": "1.0.2",
+        "sha256": "4057ba110cd944aa32d675deaa7313a418cbdbe25d24a315eb93a613c42670b6",
+        "bytes": 165887,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "beijing",
+      "site": "1",
+      "centre": [
+        116.39,
+        39.93
+      ],
+      "epsg": 32650,
+      "main_figure": true,
+      "accepted": 1996,
+      "raw_bbox_rows": 2053,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 106,
+        "doi:10.5281/zenodo.8174931": 1890
+      },
+      "median_area_sqm": 53.77194648431845,
+      "median_rectangularity": 0.9986518746984757,
+      "empty_after_2m_numerical_offset": 457,
+      "kernel_seconds": [
+        0.4577643000011449,
+        0.4708678999959375,
+        0.4563276000044425
+      ],
+      "median_kernel_seconds": 0.4577643000011449,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\beijing_1.parquet",
+      "provenance": {
+        "file": "beijing_1.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=116.38410836852779,39.92546437144983,116.3958908644787,39.93453533952116",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\beijing_1.parquet"
+        ],
+        "bbox_wgs84": [
+          116.38410836852779,
+          39.92546437144983,
+          116.3958908644787,
+          39.93453533952116
+        ],
+        "retrieved_utc": "2026-10-22T15:50:22.472770+00:00",
+        "client_version": "1.0.2",
+        "sha256": "4a4e53fb96ddb55f0d51e831d010c487fad185f6ded1f9023ad052706ef213d7",
+        "bytes": 266683,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "beijing",
+      "site": "2",
+      "centre": [
+        116.46,
+        39.94
+      ],
+      "epsg": 32650,
+      "main_figure": false,
+      "accepted": 300,
+      "raw_bbox_rows": 338,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "doi:10.5281/zenodo.8174931": 183,
+        "OpenStreetMap": 117
+      },
+      "median_area_sqm": 368.32744768280327,
+      "median_rectangularity": 0.9925767551979987,
+      "empty_after_2m_numerical_offset": 27,
+      "kernel_seconds": [
+        0.08022929999424377,
+        0.07617869999376126,
+        0.07513530000142055
+      ],
+      "median_kernel_seconds": 0.07617869999376126,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\beijing_2.parquet",
+      "provenance": {
+        "file": "beijing_2.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=116.45411202063619,39.935467850102484,116.4658872119494,39.94453185964004",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\beijing_2.parquet"
+        ],
+        "bbox_wgs84": [
+          116.45411202063619,
+          39.935467850102484,
+          116.4658872119494,
+          39.94453185964004
+        ],
+        "retrieved_utc": "2026-10-22T15:50:40.942846+00:00",
+        "client_version": "1.0.2",
+        "sha256": "badcf75d7a93ad2b6ffc0b3e232687a5af809fb84fd5617f2d4e8fce32c45056",
+        "bytes": 88494,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "beijing",
+      "site": "3",
+      "centre": [
+        116.32,
+        39.98
+      ],
+      "epsg": 32650,
+      "main_figure": false,
+      "accepted": 503,
+      "raw_bbox_rows": 523,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "doi:10.5281/zenodo.8174931": 293,
+        "OpenStreetMap": 210
+      },
+      "median_area_sqm": 258.2296104795301,
+      "median_rectangularity": 0.9990790490511625,
+      "empty_after_2m_numerical_offset": 49,
+      "kernel_seconds": [
+        0.12052699999912875,
+        0.12120940000022529,
+        0.1272772000011173
+      ],
+      "median_kernel_seconds": 0.12120940000022529,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\beijing_3.parquet",
+      "provenance": {
+        "file": "beijing_3.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=116.3140995185492,39.97546090493347,116.32589971258115,39.98453880664951",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\beijing_3.parquet"
+        ],
+        "bbox_wgs84": [
+          116.3140995185492,
+          39.97546090493347,
+          116.32589971258115,
+          39.98453880664951
+        ],
+        "retrieved_utc": "2026-10-22T15:51:11.348187+00:00",
+        "client_version": "1.0.2",
+        "sha256": "7d5c7512962e4271757ea8e81034a2ddfd6ea7248d0d6732cee136ffd82fce1a",
+        "bytes": 95915,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "new_york",
+      "site": "1",
+      "centre": [
+        -74.0,
+        40.731
+      ],
+      "epsg": 32618,
+      "main_figure": true,
+      "accepted": 1919,
+      "raw_bbox_rows": 2038,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 1914,
+        "Microsoft ML Buildings": 7,
+        "USGS Lidar": 12
+      },
+      "median_area_sqm": 140.17580386741213,
+      "median_rectangularity": 0.9839373292730726,
+      "empty_after_2m_numerical_offset": 22,
+      "kernel_seconds": [
+        0.616617599996971,
+        0.6030723999938346,
+        0.5990111999999499
+      ],
+      "median_kernel_seconds": 0.6030723999938346,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\new_york_1.parquet",
+      "provenance": {
+        "file": "new_york_1.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=-74.00598731396619,40.72644491713017,-73.99401188795372,40.735554791858284",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\new_york_1.parquet"
+        ],
+        "bbox_wgs84": [
+          -74.00598731396619,
+          40.72644491713017,
+          -73.99401188795372,
+          40.735554791858284
+        ],
+        "retrieved_utc": "2026-10-22T15:51:02.577035+00:00",
+        "client_version": "1.0.2",
+        "sha256": "02014c1843e931ae18daf2bab2790de6f720b2836c38e49ecf320e2e490fb376",
+        "bytes": 384184,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "new_york",
+      "site": "2",
+      "centre": [
+        -73.93,
+        40.7
+      ],
+      "epsg": 32618,
+      "main_figure": false,
+      "accepted": 2075,
+      "raw_bbox_rows": 2204,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 2073,
+        "USGS Lidar": 12,
+        "Microsoft ML Buildings": 10
+      },
+      "median_area_sqm": 119.49630643940799,
+      "median_rectangularity": 0.9978577307819568,
+      "empty_after_2m_numerical_offset": 22,
+      "kernel_seconds": [
+        0.5807492000021739,
+        0.5644485000011628,
+        0.5623381999976118
+      ],
+      "median_kernel_seconds": 0.5644485000011628,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\new_york_2.parquet",
+      "provenance": {
+        "file": "new_york_2.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=-73.93598907906886,40.69544143720175,-73.92401012416255,40.704558273250846",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\new_york_2.parquet"
+        ],
+        "bbox_wgs84": [
+          -73.93598907906886,
+          40.69544143720175,
+          -73.92401012416255,
+          40.704558273250846
+        ],
+        "retrieved_utc": "2026-10-22T15:51:16.262260+00:00",
+        "client_version": "1.0.2",
+        "sha256": "07643e6e6749a695e732289dc651c068a05f7ee90febb006681b7bb9816a7a7e",
+        "bytes": 343097,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    },
+    {
+      "city": "new_york",
+      "site": "3",
+      "centre": [
+        -73.87,
+        40.735
+      ],
+      "epsg": 32618,
+      "main_figure": false,
+      "accepted": 1753,
+      "raw_bbox_rows": 1889,
+      "rejected": [],
+      "duplicate_ids": [],
+      "source_feature_memberships": {
+        "OpenStreetMap": 1748,
+        "USGS Lidar": 9,
+        "Microsoft ML Buildings": 10
+      },
+      "median_area_sqm": 86.39372747108847,
+      "median_rectangularity": 0.9990539414695876,
+      "empty_after_2m_numerical_offset": 199,
+      "kernel_seconds": [
+        0.4622142000007443,
+        0.46243679999315646,
+        0.448400400004175
+      ],
+      "median_kernel_seconds": 0.4622142000007443,
+      "raw_path": "data\\raw\\multicity_narmak_v2\\new_york_3.parquet",
+      "provenance": {
+        "file": "new_york_3.parquet",
+        "release": "2026-10-21.0",
+        "command": [
+          "C:\\Program Files\\Python314\\python.exe",
+          "-m",
+          "overturemaps",
+          "download",
+          "--bbox=-73.87599619375739,40.73043843952704,-73.86400300813693,40.7395612715399",
+          "-f",
+          "geoparquet",
+          "--type",
+          "building",
+          "--release",
+          "2026-10-21.0",
+          "--connect_timeout",
+          "10",
+          "--request_timeout",
+          "30",
+          "-o",
+          "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\new_york_3.parquet"
+        ],
+        "bbox_wgs84": [
+          -73.87599619375739,
+          40.73043843952704,
+          -73.86400300813693,
+          40.7395612715399
+        ],
+        "retrieved_utc": "2026-10-22T15:51:30.355908+00:00",
+        "client_version": "1.0.2",
+        "sha256": "fca3e2060fa2b2dbeba3581a1edbae4f7ea2e904803f30ce174d26d02b3da17a",
+        "bytes": 307496,
+        "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+        "license": "ODbL"
+      }
+    }
+  ],
+  "total_accepted": 18458,
+  "limitations": "Purposive unequal site counts; same source does not ensure equal completeness or accuracy. Numerical offsets are not zoning setbacks."
+}

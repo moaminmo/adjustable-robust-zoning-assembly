@@ -1,0 +1,105 @@
+{
+  "result": "PASS",
+  "method": "exhaustive policy enumeration and exact local packing/resource DP",
+  "rows": [
+    {
+      "group": "development",
+      "exposure_cap": 20,
+      "status": "OPTIMAL",
+      "minimum_cost": 1,
+      "policies_enumerated": 2,
+      "obstruction": null,
+      "recourse_values_recomputed": 300,
+      "minimum_blocking_certificate_checked": false
+    },
+    {
+      "group": "development",
+      "exposure_cap": null,
+      "status": "OPTIMAL",
+      "minimum_cost": 1,
+      "policies_enumerated": 2,
+      "obstruction": null,
+      "recourse_values_recomputed": 300,
+      "minimum_blocking_certificate_checked": false
+    },
+    {
+      "group": "relative_small",
+      "exposure_cap": 20,
+      "status": "INFEASIBLE",
+      "minimum_cost": null,
+      "policies_enumerated": 1024,
+      "obstruction": {
+        "stressed_area": 0,
+        "blocked": 1048576,
+        "unavailable_ids": [
+          "3067980005"
+        ],
+        "maximum_even_with_scenario_specific_policy": 154,
+        "target": 160
+      },
+      "recourse_values_recomputed": 0,
+      "minimum_blocking_certificate_checked": false
+    },
+    {
+      "group": "relative_small",
+      "exposure_cap": null,
+      "status": "OPTIMAL",
+      "minimum_cost": 5,
+      "policies_enumerated": 609,
+      "obstruction": null,
+      "recourse_values_recomputed": 294,
+      "minimum_blocking_certificate_checked": false
+    },
+    {
+      "group": "relative_middle",
+      "exposure_cap": 20,
+      "status": "INFEASIBLE",
+      "minimum_cost": null,
+      "policies_enumerated": 1024,
+      "obstruction": {
+        "stressed_area": 1,
+        "blocked": 524288,
+        "unavailable_ids": [
+          "3008160001"
+        ],
+        "maximum_even_with_scenario_specific_policy": 102,
+        "target": 107
+      },
+      "recourse_values_recomputed": 0,
+      "minimum_blocking_certificate_checked": false
+    },
+    {
+      "group": "relative_middle",
+      "exposure_cap": null,
+      "status": "OPTIMAL",
+      "minimum_cost": 2,
+      "policies_enumerated": 13,
+      "obstruction": null,
+      "recourse_values_recomputed": 300,
+      "minimum_blocking_certificate_checked": false
+    },
+    {
+      "group": "relative_large",
+      "exposure_cap": 20,
+      "status": "OPTIMAL",
+      "minimum_cost": 2,
+      "policies_enumerated": 27,
+      "obstruction": null,
+      "recourse_values_recomputed": 300,
+      "minimum_blocking_certificate_checked": false
+    },
+    {
+      "group": "relative_large",
+      "exposure_cap": null,
+      "status": "OPTIMAL",
+      "minimum_cost": 2,
+      "policies_enumerated": 13,
+      "obstruction": null,
+      "recourse_values_recomputed": 300,
+      "minimum_blocking_certificate_checked": false
+    }
+  ],
+  "geometry": "Previously independently verified original geometry scores, SHA-linked to research_extension receipt; not reexecuted here.",
+  "verification_source_sha256": "75479a55ae0976de73ac61096f5afc7cfee388096fa8aafb24017d6f4a839db4",
+  "evidence_sha256": "d1b63e16d2ee11504654b26f0c9a1f6aedeba01a7cb334aa481b53b274678b32"
+}

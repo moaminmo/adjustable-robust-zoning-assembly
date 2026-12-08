@@ -1,0 +1,64 @@
+{
+  "city": "new_york",
+  "site": "1",
+  "centre": [
+    -74.0,
+    40.731
+  ],
+  "epsg": 32618,
+  "main_figure": true,
+  "accepted": 1919,
+  "raw_bbox_rows": 2038,
+  "rejected": [],
+  "duplicate_ids": [],
+  "source_feature_memberships": {
+    "OpenStreetMap": 1914,
+    "Microsoft ML Buildings": 7,
+    "USGS Lidar": 12
+  },
+  "median_area_sqm": 140.17580386741213,
+  "median_rectangularity": 0.9839373292730726,
+  "empty_after_2m_numerical_offset": 22,
+  "kernel_seconds": [
+    0.616617599996971,
+    0.6030723999938346,
+    0.5990111999999499
+  ],
+  "median_kernel_seconds": 0.6030723999938346,
+  "raw_path": "data\\raw\\multicity_narmak_v2\\new_york_1.parquet",
+  "provenance": {
+    "file": "new_york_1.parquet",
+    "release": "2026-10-21.0",
+    "command": [
+      "C:\\Program Files\\Python314\\python.exe",
+      "-m",
+      "overturemaps",
+      "download",
+      "--bbox=-74.00598731396619,40.72644491713017,-73.99401188795372,40.735554791858284",
+      "-f",
+      "geoparquet",
+      "--type",
+      "building",
+      "--release",
+      "2026-10-21.0",
+      "--connect_timeout",
+      "10",
+      "--request_timeout",
+      "30",
+      "-o",
+      "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\new_york_1.parquet"
+    ],
+    "bbox_wgs84": [
+      -74.00598731396619,
+      40.72644491713017,
+      -73.99401188795372,
+      40.735554791858284
+    ],
+    "retrieved_utc": "2026-10-22T15:51:02.577035+00:00",
+    "client_version": "1.0.2",
+    "sha256": "02014c1843e931ae18daf2bab2790de6f720b2836c38e49ecf320e2e490fb376",
+    "bytes": 384184,
+    "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+    "license": "ODbL"
+  }
+}

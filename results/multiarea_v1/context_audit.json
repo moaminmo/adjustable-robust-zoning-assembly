@@ -1,0 +1,260 @@
+{
+  "scope": "Source context, buildings and MapPLUTO join evidence, no policy outcomes",
+  "mappluto_data_last_edit": {
+    "lastEditDate": 1788967824444,
+    "schemaLastEditDate": 1788967824444,
+    "dataLastEditDate": 1788967824444
+  },
+  "metadata_provenance": {
+    "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0?f=pjson",
+    "file": "mappluto_metadata_c1f3853c378f54edb6b7.json",
+    "retrieved_utc": "2026-10-22T15:16:42.296383+00:00",
+    "sha256": "eec4c216a9b69e26e89b0c723d0fd703e79ab5da011b36677479939f15967f0e",
+    "bytes": 42426,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+      "ETag": "-1676540828"
+    }
+  },
+  "boroughs": [
+    {
+      "borough": "MN",
+      "building_rows": 390,
+      "mappluto_features": 351,
+      "mappluto_versions": [
+        "26v2"
+      ],
+      "building_base_to_mappluto_links": 20,
+      "sources": [
+        {
+          "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cbin%2Cbase_bbl%2Cmappluto_bbl%2Cheight_roof%2Cconstruction_year%2Cfeature_code%2Cgeom_source%2Clast_edited_date&%24where=starts_with%28base_bbl%2C%27100592%27%29+OR+starts_with%28mappluto_bbl%2C%27100592%27%29+OR+starts_with%28base_bbl%2C%27100612%27%29+OR+starts_with%28mappluto_bbl%2C%27100612%27%29+OR+starts_with%28base_bbl%2C%27100437%27%29+OR+starts_with%28mappluto_bbl%2C%27100437%27%29+OR+starts_with%28base_bbl%2C%27102045%27%29+OR+starts_with%28mappluto_bbl%2C%27102045%27%29+OR+starts_with%28base_bbl%2C%27100519%27%29+OR+starts_with%28mappluto_bbl%2C%27100519%27%29+OR+starts_with%28base_bbl%2C%27102125%27%29+OR+starts_with%28mappluto_bbl%2C%27102125%27%29+OR+starts_with%28base_bbl%2C%27102136%27%29+OR+starts_with%28mappluto_bbl%2C%27102136%27%29+OR+starts_with%28base_bbl%2C%27101844%27%29+OR+starts_with%28mappluto_bbl%2C%27101844%27%29+OR+starts_with%28base_bbl%2C%27102011%27%29+OR+starts_with%28mappluto_bbl%2C%27102011%27%29&%24order=bin&%24limit=20000",
+          "file": "buildings_MN_7bab8c93508c79fd229a.json",
+          "retrieved_utc": "2026-10-22T15:16:49.175984+00:00",
+          "sha256": "ea31ea15d8ef21588d9d38dd613974f9f0a92f32988b82ea8105bbdb68e7a668",
+          "bytes": 351539,
+          "headers": {
+            "Content-Type": "application/json;charset=utf-8",
+            "ETag": "W/\"aW5kaWEuNjA3MjRfMl8xNjZpRUhRMXRZMThTMU1vNV9jZ0QybHBMbXlzM1k---gzirRxaFv-iYwF5JUGpC7HVVpm3GxWw--gzip--gzip\"",
+            "Last-Modified": "Mon, 19 Oct 2026 18:36:49 GMT"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27MN%27+AND+Block+in%28592%2C612%2C437%2C2045%2C519%2C2125%2C2136%2C1844%2C2011%29&outFields=BBL%2CBorough%2CBlock%2CLot%2CVersion%2CCondoNo%2CZoneDist1%2CLotArea&returnGeometry=true&outSR=4326&f=geojson&orderByFields=BBL&resultRecordCount=2000",
+          "file": "mappluto_MN_a26efec683c9497d197e.json",
+          "retrieved_utc": "2026-10-22T15:16:52.016454+00:00",
+          "sha256": "798b6cdff85feebc4cc016398cdfe1ecde268d35558c2f6f9c69c01aa12073dc",
+          "bytes": 164794,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27MN%27+AND+Block+in%28592%2C612%2C437%2C2045%2C519%2C2125%2C2136%2C1844%2C2011%29&returnCountOnly=true&f=json",
+          "file": "mappluto_count_MN_ffd0132a94deb6c20d93.json",
+          "retrieved_utc": "2026-10-22T15:16:53.139895+00:00",
+          "sha256": "765833c7f6fe2f0a3193359fc8344835e45e627b98402a84b88ab4004dfeff47",
+          "bytes": 15,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        }
+      ]
+    },
+    {
+      "borough": "BX",
+      "building_rows": 425,
+      "mappluto_features": 380,
+      "mappluto_versions": [
+        "26v2"
+      ],
+      "building_base_to_mappluto_links": 0,
+      "sources": [
+        {
+          "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cbin%2Cbase_bbl%2Cmappluto_bbl%2Cheight_roof%2Cconstruction_year%2Cfeature_code%2Cgeom_source%2Clast_edited_date&%24where=starts_with%28base_bbl%2C%27203712%27%29+OR+starts_with%28mappluto_bbl%2C%27203712%27%29+OR+starts_with%28base_bbl%2C%27204785%27%29+OR+starts_with%28mappluto_bbl%2C%27204785%27%29+OR+starts_with%28base_bbl%2C%27204510%27%29+OR+starts_with%28mappluto_bbl%2C%27204510%27%29+OR+starts_with%28base_bbl%2C%27204062%27%29+OR+starts_with%28mappluto_bbl%2C%27204062%27%29+OR+starts_with%28base_bbl%2C%27204394%27%29+OR+starts_with%28mappluto_bbl%2C%27204394%27%29+OR+starts_with%28base_bbl%2C%27204553%27%29+OR+starts_with%28mappluto_bbl%2C%27204553%27%29+OR+starts_with%28base_bbl%2C%27205735%27%29+OR+starts_with%28mappluto_bbl%2C%27205735%27%29+OR+starts_with%28base_bbl%2C%27205807%27%29+OR+starts_with%28mappluto_bbl%2C%27205807%27%29+OR+starts_with%28base_bbl%2C%27202880%27%29+OR+starts_with%28mappluto_bbl%2C%27202880%27%29&%24order=bin&%24limit=20000",
+          "file": "buildings_BX_ed35f0224fca050e19fc.json",
+          "retrieved_utc": "2026-10-22T15:16:49.083340+00:00",
+          "sha256": "67d431049d3e83c4a9e136c319afa0068093fe570051383a4f13b822f792d662",
+          "bytes": 279484,
+          "headers": {
+            "Content-Type": "application/json;charset=utf-8",
+            "ETag": "W/\"aW5kaWEuNjA3MjRfMl8xNjZZbU56MmgwaXBfV0ZGYWFIaFlodHVKR193aDQ---gziqEv8Z6DcnXFO1XqOX9lCHpbqDb5g--gzip--gzip\"",
+            "Last-Modified": "Mon, 19 Oct 2026 18:36:49 GMT"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27BX%27+AND+Block+in%283712%2C4785%2C4510%2C4062%2C4394%2C4553%2C5735%2C5807%2C2880%29&outFields=BBL%2CBorough%2CBlock%2CLot%2CVersion%2CCondoNo%2CZoneDist1%2CLotArea&returnGeometry=true&outSR=4326&f=geojson&orderByFields=BBL&resultRecordCount=2000",
+          "file": "mappluto_BX_5dcfb5e1a8385c153852.json",
+          "retrieved_utc": "2026-10-22T15:16:51.884661+00:00",
+          "sha256": "fccc4f67fc9ee9ede99c018e48464130373680ffcdab1ab976c0e690ef9acd82",
+          "bytes": 165666,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27BX%27+AND+Block+in%283712%2C4785%2C4510%2C4062%2C4394%2C4553%2C5735%2C5807%2C2880%29&returnCountOnly=true&f=json",
+          "file": "mappluto_count_BX_0d24f59dfd4fa79954d7.json",
+          "retrieved_utc": "2026-10-22T15:16:53.021423+00:00",
+          "sha256": "21b4350cceeb344b782f1a64548e99779da3be88242b96ef360e9f7985911b40",
+          "bytes": 15,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        }
+      ]
+    },
+    {
+      "borough": "BK",
+      "building_rows": 470,
+      "mappluto_features": 398,
+      "mappluto_versions": [
+        "26v2"
+      ],
+      "building_base_to_mappluto_links": 6,
+      "sources": [
+        {
+          "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cbin%2Cbase_bbl%2Cmappluto_bbl%2Cheight_roof%2Cconstruction_year%2Cfeature_code%2Cgeom_source%2Clast_edited_date&%24where=starts_with%28base_bbl%2C%27308797%27%29+OR+starts_with%28mappluto_bbl%2C%27308797%27%29+OR+starts_with%28base_bbl%2C%27303811%27%29+OR+starts_with%28mappluto_bbl%2C%27303811%27%29+OR+starts_with%28base_bbl%2C%27305511%27%29+OR+starts_with%28mappluto_bbl%2C%27305511%27%29+OR+starts_with%28base_bbl%2C%27300816%27%29+OR+starts_with%28mappluto_bbl%2C%27300816%27%29+OR+starts_with%28base_bbl%2C%27307867%27%29+OR+starts_with%28mappluto_bbl%2C%27307867%27%29+OR+starts_with%28base_bbl%2C%27308113%27%29+OR+starts_with%28mappluto_bbl%2C%27308113%27%29+OR+starts_with%28base_bbl%2C%27308260%27%29+OR+starts_with%28mappluto_bbl%2C%27308260%27%29+OR+starts_with%28base_bbl%2C%27303533%27%29+OR+starts_with%28mappluto_bbl%2C%27303533%27%29+OR+starts_with%28base_bbl%2C%27306495%27%29+OR+starts_with%28mappluto_bbl%2C%27306495%27%29&%24order=bin&%24limit=20000",
+          "file": "buildings_BK_d5c34737709f7bfc778c.json",
+          "retrieved_utc": "2026-10-22T15:16:49.033296+00:00",
+          "sha256": "2e2e2043f31ea5fef84a35d69c45194b52b249f9b2f0f133622f76c99299ba86",
+          "bytes": 263379,
+          "headers": {
+            "Content-Type": "application/json;charset=utf-8",
+            "ETag": "W/\"aW5kaWEuNjA3MjRfMl8xNjZCRDB3OWtoeXFVTkxtUUlGQ0ZISFJtMGg2dXc---gzirTWlJiqs4lJ31YMNgJthi-VhtuMQ--gzip--gzip\"",
+            "Last-Modified": "Mon, 19 Oct 2026 18:36:49 GMT"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27BK%27+AND+Block+in%288797%2C3811%2C5511%2C816%2C7867%2C8113%2C8260%2C3533%2C6495%29&outFields=BBL%2CBorough%2CBlock%2CLot%2CVersion%2CCondoNo%2CZoneDist1%2CLotArea&returnGeometry=true&outSR=4326&f=geojson&orderByFields=BBL&resultRecordCount=2000",
+          "file": "mappluto_BK_0fd9b98a03f434392da4.json",
+          "retrieved_utc": "2026-10-22T15:16:52.154141+00:00",
+          "sha256": "0417a743b64175502dbdba90796d2779c549a26df42630935bc482d15d48445b",
+          "bytes": 168547,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27BK%27+AND+Block+in%288797%2C3811%2C5511%2C816%2C7867%2C8113%2C8260%2C3533%2C6495%29&returnCountOnly=true&f=json",
+          "file": "mappluto_count_BK_622035619981033c53f9.json",
+          "retrieved_utc": "2026-10-22T15:16:53.608275+00:00",
+          "sha256": "91f1a903c49bf731d5a9902d52f42b81c9cfe0d877ebba84bad10199b1b2cd9d",
+          "bytes": 15,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        }
+      ]
+    },
+    {
+      "borough": "QN",
+      "building_rows": 360,
+      "mappluto_features": 258,
+      "mappluto_versions": [
+        "26v2"
+      ],
+      "building_base_to_mappluto_links": 0,
+      "sources": [
+        {
+          "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cbin%2Cbase_bbl%2Cmappluto_bbl%2Cheight_roof%2Cconstruction_year%2Cfeature_code%2Cgeom_source%2Clast_edited_date&%24where=starts_with%28base_bbl%2C%27400793%27%29+OR+starts_with%28mappluto_bbl%2C%27400793%27%29+OR+starts_with%28base_bbl%2C%27403387%27%29+OR+starts_with%28mappluto_bbl%2C%27403387%27%29+OR+starts_with%28base_bbl%2C%27409520%27%29+OR+starts_with%28mappluto_bbl%2C%27409520%27%29+OR+starts_with%28base_bbl%2C%27409452%27%29+OR+starts_with%28mappluto_bbl%2C%27409452%27%29+OR+starts_with%28base_bbl%2C%27412918%27%29+OR+starts_with%28mappluto_bbl%2C%27412918%27%29+OR+starts_with%28base_bbl%2C%27416133%27%29+OR+starts_with%28mappluto_bbl%2C%27416133%27%29+OR+starts_with%28base_bbl%2C%27415625%27%29+OR+starts_with%28mappluto_bbl%2C%27415625%27%29+OR+starts_with%28base_bbl%2C%27405343%27%29+OR+starts_with%28mappluto_bbl%2C%27405343%27%29+OR+starts_with%28base_bbl%2C%27413769%27%29+OR+starts_with%28mappluto_bbl%2C%27413769%27%29&%24order=bin&%24limit=20000",
+          "file": "buildings_QN_9f904c7ab6f091d21b9e.json",
+          "retrieved_utc": "2026-10-22T15:16:59.602207+00:00",
+          "sha256": "2f3bbcc36b8a6322de43adcc00eda497df87e70038a602d73df0a3e71ae0529e",
+          "bytes": 199502,
+          "headers": {
+            "Content-Type": "application/json;charset=utf-8",
+            "ETag": "W/\"aW5kaWEuNjA3MjRfMl8xNjZBS2xlUnJzbFVMeE01d09pZmJhRktBYlpoMkk---gzipPonYV0SjmGZtJc_Jqp8zDWdO7yQ--gzip--gzip\"",
+            "Last-Modified": "Mon, 19 Oct 2026 18:36:49 GMT"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27QN%27+AND+Block+in%28793%2C3387%2C9520%2C9452%2C12918%2C16133%2C15625%2C5343%2C13769%29&outFields=BBL%2CBorough%2CBlock%2CLot%2CVersion%2CCondoNo%2CZoneDist1%2CLotArea&returnGeometry=true&outSR=4326&f=geojson&orderByFields=BBL&resultRecordCount=2000",
+          "file": "mappluto_QN_f4746f9263f124f6c316.json",
+          "retrieved_utc": "2026-10-22T15:17:04.486107+00:00",
+          "sha256": "8c839b8a9c77a42e8df825c03f9ab236ca66711e28922e679967e820c5f18d26",
+          "bytes": 152467,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27QN%27+AND+Block+in%28793%2C3387%2C9520%2C9452%2C12918%2C16133%2C15625%2C5343%2C13769%29&returnCountOnly=true&f=json",
+          "file": "mappluto_count_QN_509dfab4b472f9c4e619.json",
+          "retrieved_utc": "2026-10-22T15:17:06.749888+00:00",
+          "sha256": "6420de8335d0d44e0c678267cd4d3656b713edc352cf3f3096915bcbf368d115",
+          "bytes": 15,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        }
+      ]
+    },
+    {
+      "borough": "SI",
+      "building_rows": 301,
+      "mappluto_features": 283,
+      "mappluto_versions": [
+        "26v2"
+      ],
+      "building_base_to_mappluto_links": 0,
+      "sources": [
+        {
+          "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cbin%2Cbase_bbl%2Cmappluto_bbl%2Cheight_roof%2Cconstruction_year%2Cfeature_code%2Cgeom_source%2Clast_edited_date&%24where=starts_with%28base_bbl%2C%27503711%27%29+OR+starts_with%28mappluto_bbl%2C%27503711%27%29+OR+starts_with%28base_bbl%2C%27500440%27%29+OR+starts_with%28mappluto_bbl%2C%27500440%27%29+OR+starts_with%28base_bbl%2C%27505481%27%29+OR+starts_with%28mappluto_bbl%2C%27505481%27%29+OR+starts_with%28base_bbl%2C%27506821%27%29+OR+starts_with%28mappluto_bbl%2C%27506821%27%29+OR+starts_with%28base_bbl%2C%27501264%27%29+OR+starts_with%28mappluto_bbl%2C%27501264%27%29+OR+starts_with%28base_bbl%2C%27501577%27%29+OR+starts_with%28mappluto_bbl%2C%27501577%27%29+OR+starts_with%28base_bbl%2C%27503076%27%29+OR+starts_with%28mappluto_bbl%2C%27503076%27%29+OR+starts_with%28base_bbl%2C%27500870%27%29+OR+starts_with%28mappluto_bbl%2C%27500870%27%29+OR+starts_with%28base_bbl%2C%27505329%27%29+OR+starts_with%28mappluto_bbl%2C%27505329%27%29&%24order=bin&%24limit=20000",
+          "file": "buildings_SI_e1e4fc986038685ce66b.json",
+          "retrieved_utc": "2026-10-22T15:16:58.938023+00:00",
+          "sha256": "02af27efa183e65bda2f812631c5eb72bf14762fe3332f4052ba00869b01598d",
+          "bytes": 194025,
+          "headers": {
+            "Content-Type": "application/json;charset=utf-8",
+            "ETag": "W/\"aW5kaWEuNjA3MjRfMl8xNjZtVWZiZWw2TU1SZ2l3UlpobVhZTG1UUGltaEk---gziq08Sq5t9Do7a_rSeqQorl9BR3g7w--gzip--gzip\"",
+            "Last-Modified": "Mon, 19 Oct 2026 18:36:49 GMT"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27SI%27+AND+Block+in%283711%2C440%2C5481%2C6821%2C1264%2C1577%2C3076%2C870%2C5329%29&outFields=BBL%2CBorough%2CBlock%2CLot%2CVersion%2CCondoNo%2CZoneDist1%2CLotArea&returnGeometry=true&outSR=4326&f=geojson&orderByFields=BBL&resultRecordCount=2000",
+          "file": "mappluto_SI_1a7c74143540d2c432d1.json",
+          "retrieved_utc": "2026-10-22T15:17:03.447577+00:00",
+          "sha256": "4e34f981c8a4e6cab6091b8c389ee0e15eeb2ecf012c28031e6ab0bdd287da0f",
+          "bytes": 130880,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        },
+        {
+          "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/MAPPLUTO/FeatureServer/0/query?where=Borough%3D%27SI%27+AND+Block+in%283711%2C440%2C5481%2C6821%2C1264%2C1577%2C3076%2C870%2C5329%29&returnCountOnly=true&f=json",
+          "file": "mappluto_count_SI_402ac2a27b449c3adf19.json",
+          "retrieved_utc": "2026-10-22T15:17:06.142387+00:00",
+          "sha256": "f9977421bf8dc1bec60ca1625bac4c2ae8a3d17df2cf6f8cb896162e6379b11d",
+          "bytes": 15,
+          "headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Last-Modified": "Wed, 09 Sep 2026 15:30:24 GMT",
+            "ETag": "sd14210_1279420743"
+          }
+        }
+      ]
+    }
+  ],
+  "total_buildings": 1946,
+  "total_mappluto_features": 1670,
+  "limitations": "Building source BBL attributes can be missing or stale. MapPLUTO is a separate snapshot; zoning lots remain unverified."
+}

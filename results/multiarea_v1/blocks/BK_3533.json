@@ -1,0 +1,63 @@
+{
+  "block_key": "BK_3533",
+  "borough": "BK",
+  "block": "3533",
+  "n": "24",
+  "mean_lotarea": "3335.5000000000000000",
+  "mean_front": "37.0816666666666667",
+  "mean_floors": "2.5416666666666667",
+  "stratum": "relative_large",
+  "selection_hash": "003d52b95faca65565df7517ca669445b361b59dec604a8e259d66fd93cfff79",
+  "role": "development",
+  "pluto_rows": 25,
+  "polygon_rows": 25,
+  "unique_matched_bbl": 25,
+  "duplicate_pluto_bbl": [],
+  "duplicate_polygon_bbl": [],
+  "pluto_without_polygon": [],
+  "polygon_without_pluto": [],
+  "valid_geometry": 25,
+  "rejected": [],
+  "flags": {
+    "commercial_overlay": 6
+  },
+  "pluto_versions": [
+    "26v2"
+  ],
+  "median_polygon_area_sqft": 2673.1259661023496,
+  "median_rectangularity": 0.9770719879250178,
+  "topology_by_border_ft": {
+    "1": {
+      "edges": 46,
+      "connected_sets_by_size": {
+        "1": 25,
+        "2": 46,
+        "3": 89,
+        "4": 170
+      }
+    },
+    "5": {
+      "edges": 44,
+      "connected_sets_by_size": {
+        "1": 25,
+        "2": 44,
+        "3": 83,
+        "4": 155
+      }
+    },
+    "10": {
+      "edges": 40,
+      "connected_sets_by_size": {
+        "1": 25,
+        "2": 40,
+        "3": 74,
+        "4": 134
+      }
+    }
+  },
+  "enumeration_seconds": 0.007844299998396309,
+  "overlap_pairs": [],
+  "near_gap_pairs": [],
+  "unverified_zoning_lots": 25,
+  "capacity_eligible_count": 0
+}

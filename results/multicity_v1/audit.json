@@ -1,0 +1,586 @@
+{
+  "scope": "Real-data geometry feasibility; OSM buildings are not cadastral parcels or policy evidence",
+  "protocol_sha256": "7d9fb4d033232e11db1188ec7a72b1c3ff4c45267cb6f11b6b350c5f9d962172",
+  "city_summary": {
+    "tehran": {
+      "sites_ok": 3,
+      "valid_osm_buildings": 473
+    },
+    "paris": {
+      "sites_ok": 3,
+      "valid_osm_buildings": 4289
+    },
+    "london": {
+      "sites_ok": 3,
+      "valid_osm_buildings": 4139
+    },
+    "beijing": {
+      "sites_ok": 3,
+      "valid_osm_buildings": 427
+    },
+    "new_york": {
+      "sites_ok": 3,
+      "valid_osm_buildings": 5720
+    }
+  },
+  "sites": [
+    {
+      "city": "tehran",
+      "site": 1,
+      "centre_lon_lat": [
+        51.405,
+        35.693
+      ],
+      "projected_epsg": 32639,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 131,
+      "valid_buildings_centroid_inside": 122,
+      "rejected": [],
+      "median_area_sqm": 427.35774760172023,
+      "median_rectangularity": 0.9598437054516897,
+      "empty_after_2m_numerical_offset": 2,
+      "geometry_seconds": 0.08595109999805572,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=51.39945130913086%2C35.68847319243083%2C51.41054931279455%2C35.69752655663364",
+        "file": "osm_tehran_1_48f69b24933d42737533.json",
+        "retrieved_utc": "2026-10-22T15:23:19.113055+00:00",
+        "sha256": "6d8f6705cffa09e868ce98099c6951528f6ff0ead5e07d1b3d87f25664186451",
+        "bytes": 574023,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "tehran",
+      "site": 2,
+      "centre_lon_lat": [
+        51.42,
+        35.727
+      ],
+      "projected_epsg": 32639,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 365,
+      "valid_buildings_centroid_inside": 320,
+      "rejected": [],
+      "median_area_sqm": 330.77146812192376,
+      "median_rectangularity": 0.9834030254264721,
+      "empty_after_2m_numerical_offset": 0,
+      "geometry_seconds": 0.10789270000168472,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=51.414448099065424%2C35.72247252202905%2C51.4255525238978%2C35.73152722694872",
+        "file": "osm_tehran_2_569149be2cc73e0af992.json",
+        "retrieved_utc": "2026-10-22T15:23:19.866532+00:00",
+        "sha256": "1b9a8750edd05ed9f249c04d8f323cae6d4f338e9012ad2dd4038be638e392ba",
+        "bytes": 996823,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "tehran",
+      "site": 3,
+      "centre_lon_lat": [
+        51.3,
+        35.746
+      ],
+      "projected_epsg": 32639,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 36,
+      "valid_buildings_centroid_inside": 31,
+      "rejected": [],
+      "median_area_sqm": 290.06866496992245,
+      "median_rectangularity": 0.9155049973912212,
+      "empty_after_2m_numerical_offset": 1,
+      "geometry_seconds": 0.024639399998704903,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=51.294453462378534%2C35.741477982730814%2C51.305547161200856%2C35.750521764247026",
+        "file": "osm_tehran_3_b484254f8ed11e9c0fee.json",
+        "retrieved_utc": "2026-10-22T15:23:21.805422+00:00",
+        "sha256": "b52d9fd7ea0c2c39ab5ca3bb2d251cb251b7f56a84f036a7daf67f5d96052545",
+        "bytes": 520797,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "paris",
+      "site": 1,
+      "centre_lon_lat": [
+        2.36,
+        48.861
+      ],
+      "projected_epsg": 2154,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 1474,
+      "valid_buildings_centroid_inside": 1384,
+      "rejected": [],
+      "median_area_sqm": 160.00866083274033,
+      "median_rectangularity": 0.8413640842940955,
+      "empty_after_2m_numerical_offset": 101,
+      "geometry_seconds": 1.2704811000003247,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=2.3531293976034418%2C48.85646691591072%2C2.36686942618826%2C48.86553268376078",
+        "file": "osm_paris_1_bc2eac2a359d9e4ff5e2.json",
+        "retrieved_utc": "2026-10-22T15:23:41.193843+00:00",
+        "sha256": "e2b4409faf714c899a1b44ebc5243db6fc5f60da244a5e91315f7fb323ef566f",
+        "bytes": 11563668,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "paris",
+      "site": 2,
+      "centre_lon_lat": [
+        2.355,
+        48.887
+      ],
+      "projected_epsg": 2154,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 1552,
+      "valid_buildings_centroid_inside": 1482,
+      "rejected": [],
+      "median_area_sqm": 159.92937810935487,
+      "median_rectangularity": 0.8407922227755773,
+      "empty_after_2m_numerical_offset": 212,
+      "geometry_seconds": 1.3134376000016346,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=2.3481255386281887%2C48.88246674015007%2C2.3618732839910974%2C48.89153285921783",
+        "file": "osm_paris_2_8eb7efa82d3e20e2957d.json",
+        "retrieved_utc": "2026-10-22T15:24:02.577954+00:00",
+        "sha256": "16e428461a84584c8f4b21e6694f6b7892f22802f68cdbda2e0262cf63a9db4b",
+        "bytes": 10890831,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "paris",
+      "site": 3,
+      "centre_lon_lat": [
+        2.32,
+        48.844
+      ],
+      "projected_epsg": 2154,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 1491,
+      "valid_buildings_centroid_inside": 1423,
+      "rejected": [],
+      "median_area_sqm": 155.62149485201098,
+      "median_rectangularity": 0.8355283732741996,
+      "empty_after_2m_numerical_offset": 302,
+      "geometry_seconds": 1.2719154000005801,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=2.313128216722498%2C48.839464588163594%2C2.326870607856317%2C48.848535012111604",
+        "file": "osm_paris_3_d58c7a2b551dcb0b7968.json",
+        "retrieved_utc": "2026-10-22T15:24:06.823681+00:00",
+        "sha256": "1e476605c7733f51c47aca23a1c0179231e538578a7117d7ef30ff078d0eef06",
+        "bytes": 11048186,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "london",
+      "site": 1,
+      "centre_lon_lat": [
+        -0.14,
+        51.54
+      ],
+      "projected_epsg": 27700,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 2105,
+      "valid_buildings_centroid_inside": 1971,
+      "rejected": [],
+      "median_area_sqm": 66.98215628186514,
+      "median_rectangularity": 0.9524743410067419,
+      "empty_after_2m_numerical_offset": 68,
+      "geometry_seconds": 1.4700056000001496,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.1473880702376059%2C51.53539221658055%2C-0.13261048707102058%2C51.54460736458255",
+        "file": "osm_london_1_9d01e23e6005d8f5bb57.json",
+        "retrieved_utc": "2026-10-22T15:24:23.376794+00:00",
+        "sha256": "f8397fb095767ba1a8d0fcbf0947d18d50a983f6b9296dd943fd81a0c8428e99",
+        "bytes": 9523135,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "london",
+      "site": 2,
+      "centre_lon_lat": [
+        -0.055,
+        51.55
+      ],
+      "projected_epsg": 27700,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 1487,
+      "valid_buildings_centroid_inside": 1380,
+      "rejected": [],
+      "median_area_sqm": 74.10839745274282,
+      "median_rectangularity": 0.9137860447752726,
+      "empty_after_2m_numerical_offset": 63,
+      "geometry_seconds": 0.811877000000095,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.0623977328883836%2C51.545387210732855%2C-0.04760082379621675%2C51.55461237198374",
+        "file": "osm_london_2_435707a4b2ac16be8162.json",
+        "retrieved_utc": "2026-10-22T15:24:28.939306+00:00",
+        "sha256": "ecb51a9f894de2ac41b347a4b06304bbff2a397bd448fa28b82a37710043d1d0",
+        "bytes": 7278128,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "london",
+      "site": 3,
+      "centre_lon_lat": [
+        -0.08,
+        51.49
+      ],
+      "projected_epsg": 27700,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 853,
+      "valid_buildings_centroid_inside": 788,
+      "rejected": [],
+      "median_area_sqm": 92.02397572006154,
+      "median_rectangularity": 0.97990676917254,
+      "empty_after_2m_numerical_offset": 22,
+      "geometry_seconds": 0.6565800000025774,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.08738550943596976%2C51.48538873072228%2C-0.07261305215638689%2C51.494610852303154",
+        "file": "osm_london_3_65d3a3b6975f704e27a9.json",
+        "retrieved_utc": "2026-10-22T15:24:43.418487+00:00",
+        "sha256": "e9b73c330e42ea8076f25573a9174adee83aade685ac6b57db9ef2a9b16af3a7",
+        "bytes": 4369492,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "beijing",
+      "site": 1,
+      "centre_lon_lat": [
+        116.39,
+        39.93
+      ],
+      "projected_epsg": 32650,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 110,
+      "valid_buildings_centroid_inside": 106,
+      "rejected": [],
+      "median_area_sqm": 277.5458510007579,
+      "median_rectangularity": 0.9990052420692879,
+      "empty_after_2m_numerical_offset": 0,
+      "geometry_seconds": 0.03012289999969653,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=116.38410836852779%2C39.92546437144983%2C116.3958908644787%2C39.93453533952116",
+        "file": "osm_beijing_1_7acfd15d166d6787a438.json",
+        "retrieved_utc": "2026-10-22T15:24:33.827828+00:00",
+        "sha256": "a8c8dbfacd911a9d4999c0107ca955fd79e5ff5a06f24d5fc854725fa0383fa1",
+        "bytes": 739054,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "beijing",
+      "site": 2,
+      "centre_lon_lat": [
+        116.46,
+        39.94
+      ],
+      "projected_epsg": 32650,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 139,
+      "valid_buildings_centroid_inside": 114,
+      "rejected": [],
+      "median_area_sqm": 682.3186122205127,
+      "median_rectangularity": 0.9569582479970706,
+      "empty_after_2m_numerical_offset": 0,
+      "geometry_seconds": 0.07567669999843929,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=116.45411202063619%2C39.935467850102484%2C116.4658872119494%2C39.94453185964004",
+        "file": "osm_beijing_2_bda6547816fad7d36fd0.json",
+        "retrieved_utc": "2026-10-22T15:24:37.473532+00:00",
+        "sha256": "a70cec6427a0c963ecc5c07425fb5e7562adbd69c48b3453d3bfdd2e9d1ee3bf",
+        "bytes": 842304,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "beijing",
+      "site": 3,
+      "centre_lon_lat": [
+        116.32,
+        39.98
+      ],
+      "projected_epsg": 32650,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 223,
+      "valid_buildings_centroid_inside": 207,
+      "rejected": [],
+      "median_area_sqm": 730.1828115794066,
+      "median_rectangularity": 0.9994059181792304,
+      "empty_after_2m_numerical_offset": 0,
+      "geometry_seconds": 0.25048729999980424,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=116.3140995185492%2C39.97546090493347%2C116.32589971258115%2C39.98453880664951",
+        "file": "osm_beijing_3_5c7b7a7be76f7c93a17d.json",
+        "retrieved_utc": "2026-10-22T15:24:43.463067+00:00",
+        "sha256": "739629a12a9f61e194e7445639815df1262245b3899ad2fff941930e52c359ff",
+        "bytes": 710560,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "new_york",
+      "site": 1,
+      "centre_lon_lat": [
+        -74.0,
+        40.731
+      ],
+      "projected_epsg": 32618,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 2016,
+      "valid_buildings_centroid_inside": 1900,
+      "rejected": [],
+      "median_area_sqm": 139.4020152193484,
+      "median_rectangularity": 0.9842930766176686,
+      "empty_after_2m_numerical_offset": 20,
+      "geometry_seconds": 1.4827783000000636,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-74.00598731396619%2C40.72644491713017%2C-73.99401188795372%2C40.735554791858284",
+        "file": "osm_new_york_1_691bcb559f472a031090.json",
+        "retrieved_utc": "2026-10-22T15:24:57.227864+00:00",
+        "sha256": "2ab7463b78fee15d2817bd3c2ebfd906261e25567286c7ba5eed9b44283852e5",
+        "bytes": 6926334,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "new_york",
+      "site": 2,
+      "centre_lon_lat": [
+        -73.93,
+        40.7
+      ],
+      "projected_epsg": 32618,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 2198,
+      "valid_buildings_centroid_inside": 2074,
+      "rejected": [],
+      "median_area_sqm": 119.79651914343853,
+      "median_rectangularity": 0.9978626418982325,
+      "empty_after_2m_numerical_offset": 21,
+      "geometry_seconds": 1.4131315000013274,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-73.93598907906886%2C40.69544143720175%2C-73.92401012416255%2C40.704558273250846",
+        "file": "osm_new_york_2_4624f4464bddbb92b93d.json",
+        "retrieved_utc": "2026-10-22T15:25:03.598750+00:00",
+        "sha256": "ddb3869d1b104beb4e7968c3888801800798a4539eef8c17ddbb412957ec1c6c",
+        "bytes": 4078715,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    },
+    {
+      "city": "new_york",
+      "site": 3,
+      "centre_lon_lat": [
+        -73.87,
+        40.735
+      ],
+      "projected_epsg": 32618,
+      "window_side_m": 1000,
+      "status": "OK",
+      "query_returned_ways": 1878,
+      "valid_buildings_centroid_inside": 1746,
+      "rejected": [],
+      "median_area_sqm": 86.44749872143936,
+      "median_rectangularity": 0.9990641982222679,
+      "empty_after_2m_numerical_offset": 197,
+      "geometry_seconds": 1.1702436000014131,
+      "osm_base_timestamp": null,
+      "source": {
+        "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-73.87599619375739%2C40.73043843952704%2C-73.86400300813693%2C40.7395612715399",
+        "file": "osm_new_york_3_ab4411482496413e8e05.json",
+        "retrieved_utc": "2026-10-22T15:25:08.804671+00:00",
+        "sha256": "3b038c374e2c4c6f80b570f4cae3bb99fd7d9944cbe309e3c523f9650893d1a9",
+        "bytes": 4933634,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        }
+      },
+      "failed_attempts": []
+    }
+  ],
+  "paris_cadastre": [
+    {
+      "commune": 75103,
+      "layer": "parcelles",
+      "features": 1870,
+      "valid_geometry": 1870,
+      "source": {
+        "url": "https://cadastre.data.gouv.fr/data/etalab-cadastre/2026-09-01/geojson/communes/75/75103/cadastre-75103-parcelles.json.gz",
+        "resolved_url": "https://cadastre.s3.rbx.io.cloud.ovh.net:443/etalab-cadastre/2026-09-01/geojson/communes/75/75103/cadastre-75103-parcelles.json.gz",
+        "file": "paris_75103_parcelles_4d06f29b6575a82ddedd.bin",
+        "bytes": 142436,
+        "retrieved_utc": "2026-10-22T15:22:28.056934+00:00",
+        "content_type": "Content-Type: application/octet-stream",
+        "sha256": "b91ed98b43027ac7cfc35b70d13900cc2394d40ca81dc51b62ec0666cefafe8c"
+      }
+    },
+    {
+      "commune": 75103,
+      "layer": "batiments",
+      "features": 2747,
+      "valid_geometry": 2747,
+      "source": {
+        "url": "https://cadastre.data.gouv.fr/data/etalab-cadastre/2026-09-01/geojson/communes/75/75103/cadastre-75103-batiments.json.gz",
+        "resolved_url": "https://cadastre.s3.rbx.io.cloud.ovh.net:443/etalab-cadastre/2026-09-01/geojson/communes/75/75103/cadastre-75103-batiments.json.gz",
+        "file": "paris_75103_batiments_f04ac538f49569cc943b.bin",
+        "bytes": 203558,
+        "retrieved_utc": "2026-10-22T15:22:30.879141+00:00",
+        "content_type": "Content-Type: application/octet-stream",
+        "sha256": "3e77c6a28f4c827067516ed1a46c04913d9085ee670a594a0a9b661b06d8981c"
+      }
+    },
+    {
+      "commune": 75114,
+      "layer": "parcelles",
+      "features": 4667,
+      "valid_geometry": 4667,
+      "source": {
+        "url": "https://cadastre.data.gouv.fr/data/etalab-cadastre/2026-09-01/geojson/communes/75/75114/cadastre-75114-parcelles.json.gz",
+        "resolved_url": "https://cadastre.s3.rbx.io.cloud.ovh.net:443/etalab-cadastre/2026-09-01/geojson/communes/75/75114/cadastre-75114-parcelles.json.gz",
+        "file": "paris_75114_parcelles_fff19fb1a377fb4cf3cf.bin",
+        "bytes": 390031,
+        "retrieved_utc": "2026-10-22T15:22:37.402010+00:00",
+        "content_type": "Content-Type: application/octet-stream",
+        "sha256": "dcb6c63e175ddab9199ef03a5aa8b5eba1cab82685268d33feebf8b4d02eca19"
+      }
+    },
+    {
+      "commune": 75114,
+      "layer": "batiments",
+      "features": 7460,
+      "valid_geometry": 7460,
+      "source": {
+        "url": "https://cadastre.data.gouv.fr/data/etalab-cadastre/2026-09-01/geojson/communes/75/75114/cadastre-75114-batiments.json.gz",
+        "resolved_url": "https://cadastre.s3.rbx.io.cloud.ovh.net:443/etalab-cadastre/2026-09-01/geojson/communes/75/75114/cadastre-75114-batiments.json.gz",
+        "file": "paris_75114_batiments_29595deed9fdd1f980aa.bin",
+        "bytes": 557669,
+        "retrieved_utc": "2026-10-22T15:22:44.729640+00:00",
+        "content_type": "Content-Type: application/octet-stream",
+        "sha256": "e759a73b920457f5c4e780c13fe9b41d36ec59ddcefe436cb7ccdeee6688c8c8"
+      }
+    },
+    {
+      "commune": 75118,
+      "layer": "parcelles",
+      "features": 6896,
+      "valid_geometry": 6895,
+      "source": {
+        "url": "https://cadastre.data.gouv.fr/data/etalab-cadastre/2026-09-01/geojson/communes/75/75118/cadastre-75118-parcelles.json.gz",
+        "resolved_url": "https://cadastre.s3.rbx.io.cloud.ovh.net:443/etalab-cadastre/2026-09-01/geojson/communes/75/75118/cadastre-75118-parcelles.json.gz",
+        "file": "paris_75118_parcelles_bb025c1b413a450366f2.bin",
+        "bytes": 514484,
+        "retrieved_utc": "2026-10-22T15:22:50.788469+00:00",
+        "content_type": "Content-Type: application/octet-stream",
+        "sha256": "8e45357990dd84a6c2c0c8ac565ef89c57663fda242a7dda1c16fde4883eb1d8"
+      }
+    },
+    {
+      "commune": 75118,
+      "layer": "batiments",
+      "features": 7899,
+      "valid_geometry": 7894,
+      "source": {
+        "url": "https://cadastre.data.gouv.fr/data/etalab-cadastre/2026-09-01/geojson/communes/75/75118/cadastre-75118-batiments.json.gz",
+        "resolved_url": "https://cadastre.s3.rbx.io.cloud.ovh.net:443/etalab-cadastre/2026-09-01/geojson/communes/75/75118/cadastre-75118-batiments.json.gz",
+        "file": "paris_75118_batiments_e43b97e4d9b2905d499a.bin",
+        "bytes": 659407,
+        "retrieved_utc": "2026-10-22T15:22:58.212655+00:00",
+        "content_type": "Content-Type: application/octet-stream",
+        "sha256": "e88265693b59c5d06f5402fc89881e89dc961f8f4de49635bae115c94683fbaa"
+      }
+    }
+  ],
+  "paris_zoning": {
+    "features": 1158,
+    "source": {
+      "url": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plub_zonage/exports/geojson",
+      "file": "paris_plub_zonage_283955f84ef6900f9a34.json",
+      "retrieved_utc": "2026-10-22T15:25:20.848143+00:00",
+      "sha256": "2b03c66690c592330d96fd89b583be9ad9f968afb67724cc6865e8b03d61827f",
+      "bytes": 5236329,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      }
+    },
+    "legal_version": "UNVERIFIED; must compare against current official PLU"
+  },
+  "osm_attribution": "© OpenStreetMap contributors, ODbL; https://www.openstreetmap.org/copyright",
+  "cross_city_policy_experiments": "NOT PERFORMED; local parcel and regulatory audit required"
+}

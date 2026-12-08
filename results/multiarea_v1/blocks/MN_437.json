@@ -1,0 +1,73 @@
+{
+  "block_key": "MN_437",
+  "borough": "MN",
+  "block": "437",
+  "n": "20",
+  "mean_lotarea": "2233.4000000000000000",
+  "mean_front": "26.0090000000000000",
+  "mean_floors": "4.7000000000000000",
+  "stratum": "relative_small",
+  "selection_hash": "0471ba16cbadb0d9f2be92de97ecb4b315a63e523509939f00ba40ceff686753",
+  "role": "heldout",
+  "pluto_rows": 44,
+  "polygon_rows": 44,
+  "unique_matched_bbl": 42,
+  "duplicate_pluto_bbl": [],
+  "duplicate_polygon_bbl": [],
+  "pluto_without_polygon": [
+    "1004377501",
+    "1004377502"
+  ],
+  "polygon_without_pluto": [
+    "1004370014",
+    "1004370017"
+  ],
+  "valid_geometry": 44,
+  "rejected": [],
+  "flags": {
+    "multiple_zones": 8,
+    "commercial_overlay": 16,
+    "split_zone": 8,
+    "no_unique_pluto_match": 2,
+    "heritage": 1
+  },
+  "pluto_versions": [
+    "26v2"
+  ],
+  "median_polygon_area_sqft": 2403.332773315319,
+  "median_rectangularity": 0.9998152062635035,
+  "topology_by_border_ft": {
+    "1": {
+      "edges": 78,
+      "connected_sets_by_size": {
+        "1": 44,
+        "2": 78,
+        "3": 163,
+        "4": 337
+      }
+    },
+    "5": {
+      "edges": 75,
+      "connected_sets_by_size": {
+        "1": 44,
+        "2": 75,
+        "3": 156,
+        "4": 317
+      }
+    },
+    "10": {
+      "edges": 72,
+      "connected_sets_by_size": {
+        "1": 44,
+        "2": 72,
+        "3": 148,
+        "4": 299
+      }
+    }
+  },
+  "enumeration_seconds": 0.01941850000002887,
+  "overlap_pairs": [],
+  "near_gap_pairs": [],
+  "unverified_zoning_lots": 44,
+  "capacity_eligible_count": 0
+}

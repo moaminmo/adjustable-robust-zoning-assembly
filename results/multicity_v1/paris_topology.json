@@ -1,0 +1,294 @@
+{
+  "scope": "Official parcel connected-subset enumeration; no policy or legal eligibility inference",
+  "valid_parcels": 712,
+  "sections": [
+    {
+      "key": "paris_75103_AI",
+      "section": "AI",
+      "source": "paris_75103.parcelles.geojson",
+      "raw_features": 91,
+      "valid_parcels": 91,
+      "rejected": [],
+      "overlaps": [],
+      "topology_by_border_m": {
+        "1": {
+          "edges": 161,
+          "connected_sets_by_size": {
+            "1": 91,
+            "2": 161,
+            "3": 402,
+            "4": 1084
+          }
+        },
+        "3.048": {
+          "edges": 156,
+          "connected_sets_by_size": {
+            "1": 91,
+            "2": 156,
+            "3": 375,
+            "4": 974
+          }
+        }
+      },
+      "total_seconds": 0.029001499999139924
+    },
+    {
+      "key": "paris_75103_AN",
+      "section": "AN",
+      "source": "paris_75103.parcelles.geojson",
+      "raw_features": 105,
+      "valid_parcels": 105,
+      "rejected": [],
+      "overlaps": [],
+      "topology_by_border_m": {
+        "1": {
+          "edges": 173,
+          "connected_sets_by_size": {
+            "1": 105,
+            "2": 173,
+            "3": 335,
+            "4": 693
+          }
+        },
+        "3.048": {
+          "edges": 169,
+          "connected_sets_by_size": {
+            "1": 105,
+            "2": 169,
+            "3": 318,
+            "4": 639
+          }
+        }
+      },
+      "total_seconds": 0.02123589999973774
+    },
+    {
+      "key": "paris_75103_AO",
+      "section": "AO",
+      "source": "paris_75103.parcelles.geojson",
+      "raw_features": 50,
+      "valid_parcels": 50,
+      "rejected": [],
+      "overlaps": [],
+      "topology_by_border_m": {
+        "1": {
+          "edges": 92,
+          "connected_sets_by_size": {
+            "1": 50,
+            "2": 92,
+            "3": 228,
+            "4": 566
+          }
+        },
+        "3.048": {
+          "edges": 87,
+          "connected_sets_by_size": {
+            "1": 50,
+            "2": 87,
+            "3": 207,
+            "4": 508
+          }
+        }
+      },
+      "total_seconds": 0.014093999998294748
+    },
+    {
+      "key": "paris_75114_DO",
+      "section": "DO",
+      "source": "paris_75114.parcelles.geojson",
+      "raw_features": 101,
+      "valid_parcels": 101,
+      "rejected": [],
+      "overlaps": [],
+      "topology_by_border_m": {
+        "1": {
+          "edges": 157,
+          "connected_sets_by_size": {
+            "1": 101,
+            "2": 157,
+            "3": 303,
+            "4": 599
+          }
+        },
+        "3.048": {
+          "edges": 151,
+          "connected_sets_by_size": {
+            "1": 101,
+            "2": 151,
+            "3": 288,
+            "4": 561
+          }
+        }
+      },
+      "total_seconds": 0.024807699999655597
+    },
+    {
+      "key": "paris_75114_DR",
+      "section": "DR",
+      "source": "paris_75114.parcelles.geojson",
+      "raw_features": 86,
+      "valid_parcels": 86,
+      "rejected": [],
+      "overlaps": [],
+      "topology_by_border_m": {
+        "1": {
+          "edges": 148,
+          "connected_sets_by_size": {
+            "1": 86,
+            "2": 148,
+            "3": 354,
+            "4": 891
+          }
+        },
+        "3.048": {
+          "edges": 140,
+          "connected_sets_by_size": {
+            "1": 86,
+            "2": 140,
+            "3": 335,
+            "4": 844
+          }
+        }
+      },
+      "total_seconds": 0.027371800002583768
+    },
+    {
+      "key": "paris_75114_BL",
+      "section": "BL",
+      "source": "paris_75114.parcelles.geojson",
+      "raw_features": 71,
+      "valid_parcels": 71,
+      "rejected": [],
+      "overlaps": [],
+      "topology_by_border_m": {
+        "1": {
+          "edges": 133,
+          "connected_sets_by_size": {
+            "1": 71,
+            "2": 133,
+            "3": 331,
+            "4": 851
+          }
+        },
+        "3.048": {
+          "edges": 103,
+          "connected_sets_by_size": {
+            "1": 71,
+            "2": 103,
+            "3": 233,
+            "4": 559
+          }
+        }
+      },
+      "total_seconds": 0.01729410000189091
+    },
+    {
+      "key": "paris_75118_CC",
+      "section": "CC",
+      "source": "paris_75118.parcelles.geojson",
+      "raw_features": 43,
+      "valid_parcels": 43,
+      "rejected": [],
+      "overlaps": [
+        [
+          "75118000CC0058",
+          "75118000CC0054"
+        ],
+        [
+          "75118000CC0058",
+          "75118000CC0053"
+        ],
+        [
+          "75118000CC0030",
+          "75118000CC0048"
+        ]
+      ],
+      "topology_by_border_m": {
+        "1": {
+          "edges": 73,
+          "connected_sets_by_size": {
+            "1": 43,
+            "2": 73,
+            "3": 198,
+            "4": 601
+          }
+        },
+        "3.048": {
+          "edges": 60,
+          "connected_sets_by_size": {
+            "1": 43,
+            "2": 60,
+            "3": 154,
+            "4": 446
+          }
+        }
+      },
+      "total_seconds": 0.01261990000057267
+    },
+    {
+      "key": "paris_75118_BV",
+      "section": "BV",
+      "source": "paris_75118.parcelles.geojson",
+      "raw_features": 109,
+      "valid_parcels": 109,
+      "rejected": [],
+      "overlaps": [],
+      "topology_by_border_m": {
+        "1": {
+          "edges": 184,
+          "connected_sets_by_size": {
+            "1": 109,
+            "2": 184,
+            "3": 573,
+            "4": 2527
+          }
+        },
+        "3.048": {
+          "edges": 183,
+          "connected_sets_by_size": {
+            "1": 109,
+            "2": 183,
+            "3": 558,
+            "4": 2414
+          }
+        }
+      },
+      "total_seconds": 0.04321239999990212
+    },
+    {
+      "key": "paris_75118_CN",
+      "section": "CN",
+      "source": "paris_75118.parcelles.geojson",
+      "raw_features": 56,
+      "valid_parcels": 56,
+      "rejected": [],
+      "overlaps": [
+        [
+          "75118000CN0065",
+          "75118000CN0069"
+        ]
+      ],
+      "topology_by_border_m": {
+        "1": {
+          "edges": 111,
+          "connected_sets_by_size": {
+            "1": 56,
+            "2": 111,
+            "3": 412,
+            "4": 1888
+          }
+        },
+        "3.048": {
+          "edges": 101,
+          "connected_sets_by_size": {
+            "1": 56,
+            "2": 101,
+            "3": 342,
+            "4": 1436
+          }
+        }
+      },
+      "total_seconds": 0.028144200001406716
+    }
+  ]
+}

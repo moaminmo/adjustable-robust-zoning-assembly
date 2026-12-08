@@ -1,0 +1,714 @@
+{
+  "protocol_sha256": "18ffd123d511e632415e4bce76e52298daa511f57f43a6dc454c9bf516a7d0d5",
+  "frame_summary": [
+    {
+      "borough": "MN",
+      "stratum": "relative_small",
+      "eligible_blocks": 199,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        1090.076923076923,
+        2734.4
+      ]
+    },
+    {
+      "borough": "MN",
+      "stratum": "relative_middle",
+      "eligible_blocks": 199,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        2735.5625,
+        3840.814814814815
+      ]
+    },
+    {
+      "borough": "MN",
+      "stratum": "relative_large",
+      "eligible_blocks": 199,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        3854.5,
+        25635.439024390245
+      ]
+    },
+    {
+      "borough": "BX",
+      "stratum": "relative_small",
+      "eligible_blocks": 624,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        1640.8235294117646,
+        2705.0
+      ]
+    },
+    {
+      "borough": "BX",
+      "stratum": "relative_middle",
+      "eligible_blocks": 624,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        2705.3939393939395,
+        3399.36
+      ]
+    },
+    {
+      "borough": "BX",
+      "stratum": "relative_large",
+      "eligible_blocks": 623,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        3399.942857142857,
+        101435.7
+      ]
+    },
+    {
+      "borough": "BK",
+      "stratum": "relative_small",
+      "eligible_blocks": 1766,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        923.8571428571429,
+        2255.4857142857145
+      ]
+    },
+    {
+      "borough": "BK",
+      "stratum": "relative_middle",
+      "eligible_blocks": 1766,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        2255.875,
+        2789.2916666666665
+      ]
+    },
+    {
+      "borough": "BK",
+      "stratum": "relative_large",
+      "eligible_blocks": 1765,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        2789.4827586206898,
+        22257.32
+      ]
+    },
+    {
+      "borough": "QN",
+      "stratum": "relative_small",
+      "eligible_blocks": 2916,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        1279.0,
+        2784.3829787234044
+      ]
+    },
+    {
+      "borough": "QN",
+      "stratum": "relative_middle",
+      "eligible_blocks": 2916,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        2784.6428571428573,
+        3945.75
+      ]
+    },
+    {
+      "borough": "QN",
+      "stratum": "relative_large",
+      "eligible_blocks": 2915,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        3945.9,
+        336469.5714285714
+      ]
+    },
+    {
+      "borough": "SI",
+      "stratum": "relative_small",
+      "eligible_blocks": 918,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        842.1052631578947,
+        3629.032258064516
+      ]
+    },
+    {
+      "borough": "SI",
+      "stratum": "relative_middle",
+      "eligible_blocks": 918,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        3629.6511627906975,
+        4706.649122807017
+      ]
+    },
+    {
+      "borough": "SI",
+      "stratum": "relative_large",
+      "eligible_blocks": 917,
+      "selected_blocks": 3,
+      "mean_lotarea_range_sqft": [
+        4707.115384615385,
+        71549.66666666667
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "borough": "MN",
+      "block": "592",
+      "n": "34",
+      "mean_lotarea": "2603.9705882352941176",
+      "mean_front": "29.8579411764705882",
+      "mean_floors": "4.2720588235294118",
+      "stratum": "relative_small",
+      "selection_hash": "01d7e0e2b0e3059c68f26b1369de95409b471bf57006e9b03390e29e18c1d96a",
+      "role": "development"
+    },
+    {
+      "borough": "MN",
+      "block": "612",
+      "n": "21",
+      "mean_lotarea": "1864.7142857142857143",
+      "mean_front": "21.1152380952380952",
+      "mean_floors": "3.4285714285714286",
+      "stratum": "relative_small",
+      "selection_hash": "041c6515d5b620d1a1f634ce8c6e2c2016ff4132e9d97d6eb5822bbaae1e9dfd",
+      "role": "development"
+    },
+    {
+      "borough": "MN",
+      "block": "437",
+      "n": "20",
+      "mean_lotarea": "2233.4000000000000000",
+      "mean_front": "26.0090000000000000",
+      "mean_floors": "4.7000000000000000",
+      "stratum": "relative_small",
+      "selection_hash": "0471ba16cbadb0d9f2be92de97ecb4b315a63e523509939f00ba40ceff686753",
+      "role": "heldout"
+    },
+    {
+      "borough": "MN",
+      "block": "2045",
+      "n": "25",
+      "mean_lotarea": "3441.8000000000000000",
+      "mean_front": "42.5572000000000000",
+      "mean_floors": "5.7600000000000000",
+      "stratum": "relative_middle",
+      "selection_hash": "003e0f45cd2c559e0dddbf8ea2c66613f995e4aa7a83caea86dd6c6bf15fc7fa",
+      "role": "development"
+    },
+    {
+      "borough": "MN",
+      "block": "519",
+      "n": "33",
+      "mean_lotarea": "2771.4545454545454545",
+      "mean_front": "30.4015151515151515",
+      "mean_floors": "3.9242424242424242",
+      "stratum": "relative_middle",
+      "selection_hash": "003e161ae7847f004d6cfc0d9a0b69bdab3cd479ad1fe2426cd319dc8cdb91ae",
+      "role": "development"
+    },
+    {
+      "borough": "MN",
+      "block": "2125",
+      "n": "12",
+      "mean_lotarea": "2862.5000000000000000",
+      "mean_front": "31.6666666666666667",
+      "mean_floors": "3.5000000000000000",
+      "stratum": "relative_middle",
+      "selection_hash": "022fb6f9459b716c9de7f4a9be3e29b059bbca5b80e6b3bed6b0d8deabd28009",
+      "role": "heldout"
+    },
+    {
+      "borough": "MN",
+      "block": "2136",
+      "n": "36",
+      "mean_lotarea": "15499.638888888889",
+      "mean_front": "116.7766666666666667",
+      "mean_floors": "6.0277777777777778",
+      "stratum": "relative_large",
+      "selection_hash": "018fce359a7c0e1e12bd16cfe4bf6076088d7c5fb50304a1f45dfe285807ff6e",
+      "role": "development"
+    },
+    {
+      "borough": "MN",
+      "block": "1844",
+      "n": "13",
+      "mean_lotarea": "7685.3846153846153846",
+      "mean_front": "70.3407692307692308",
+      "mean_floors": "6.0000000000000000",
+      "stratum": "relative_large",
+      "selection_hash": "02e867d1368f21af0e743c0aeee521a4c1d268f2865a515c29fa25f6a1fb6160",
+      "role": "development"
+    },
+    {
+      "borough": "MN",
+      "block": "2011",
+      "n": "19",
+      "mean_lotarea": "5666.6842105263157895",
+      "mean_front": "56.3573684210526316",
+      "mean_floors": "5.6842105263157895",
+      "stratum": "relative_large",
+      "selection_hash": "039081e2c2ecfb11e80a6acfbd410cec11fd630ff14e47a2817f6a662f9712ae",
+      "role": "heldout"
+    },
+    {
+      "borough": "BX",
+      "block": "3712",
+      "n": "55",
+      "mean_lotarea": "2603.3272727272727273",
+      "mean_front": "25.6020000000000000",
+      "mean_floors": "2.3272727272727273",
+      "stratum": "relative_small",
+      "selection_hash": "0035db566417b8b568c83fb6c795cf06545c8da65a07c0a740c794a21e19127f",
+      "role": "development"
+    },
+    {
+      "borough": "BX",
+      "block": "4785",
+      "n": "47",
+      "mean_lotarea": "2507.2978723404255319",
+      "mean_front": "27.7731914893617021",
+      "mean_floors": "2.3563829787234043",
+      "stratum": "relative_small",
+      "selection_hash": "007de0719153278aa7dfda63c4385bca00a45a715d3444257a211f496f90dac6",
+      "role": "development"
+    },
+    {
+      "borough": "BX",
+      "block": "4510",
+      "n": "57",
+      "mean_lotarea": "2564.4736842105263158",
+      "mean_front": "25.6447368421052632",
+      "mean_floors": "2.0701754385964912",
+      "stratum": "relative_small",
+      "selection_hash": "00839e95086efda568745dbb88f3c75dbda2b5607175172011b769741aa4f92e",
+      "role": "heldout"
+    },
+    {
+      "borough": "BX",
+      "block": "4062",
+      "n": "15",
+      "mean_lotarea": "2768.0666666666666667",
+      "mean_front": "43.1873333333333333",
+      "mean_floors": "2.0769230769230769",
+      "stratum": "relative_middle",
+      "selection_hash": "002136f8da865575d9be4fb16b128173b20e6ecbb4491ff99745508fe5ef03af",
+      "role": "development"
+    },
+    {
+      "borough": "BX",
+      "block": "4394",
+      "n": "29",
+      "mean_lotarea": "3204.0000000000000000",
+      "mean_front": "31.7217241379310345",
+      "mean_floors": "1.8968965517241379",
+      "stratum": "relative_middle",
+      "selection_hash": "0034e2d7231e20c2cf78f660b3e6cd5e6bd636956131cf414c82d44b84983315",
+      "role": "development"
+    },
+    {
+      "borough": "BX",
+      "block": "4553",
+      "n": "37",
+      "mean_lotarea": "3116.0810810810810811",
+      "mean_front": "32.2821621621621622",
+      "mean_floors": "2.3762162162162162",
+      "stratum": "relative_middle",
+      "selection_hash": "005386a9122d37bc178c8a1fb858bb3568e7d5b15f669843b25d779d7a527993",
+      "role": "heldout"
+    },
+    {
+      "borough": "BX",
+      "block": "5735",
+      "n": "21",
+      "mean_lotarea": "5368.6666666666666667",
+      "mean_front": "49.4609523809523810",
+      "mean_floors": "2.1985714285714286",
+      "stratum": "relative_large",
+      "selection_hash": "00c887cb8dcffaa14f4b95b7849768c8874de69f3272832dd3857efdf649b8a9",
+      "role": "development"
+    },
+    {
+      "borough": "BX",
+      "block": "5807",
+      "n": "15",
+      "mean_lotarea": "9108.0666666666666667",
+      "mean_front": "85.6060000000000000",
+      "mean_floors": "2.2166666666666667",
+      "stratum": "relative_large",
+      "selection_hash": "01b3df999893247d20d3d3ce17b32ea60279c553ed3d9ec63418fc27a567c422",
+      "role": "development"
+    },
+    {
+      "borough": "BX",
+      "block": "2880",
+      "n": "61",
+      "mean_lotarea": "7648.6885245901639344",
+      "mean_front": "59.4990163934426230",
+      "mean_floors": "3.7131147540983607",
+      "stratum": "relative_large",
+      "selection_hash": "021b89372c49a8886255c54156415e6ade63b7fac7f2000ba55c89c64ada1f84",
+      "role": "heldout"
+    },
+    {
+      "borough": "BK",
+      "block": "8797",
+      "n": "33",
+      "mean_lotarea": "1878.7878787878787879",
+      "mean_front": "35.1154545454545455",
+      "mean_floors": "1.3787878787878788",
+      "stratum": "relative_small",
+      "selection_hash": "002d32c719dcc3a89b1995bdccafcec92d11ad53c336f1e29d8bf7afb5043fc9",
+      "role": "development"
+    },
+    {
+      "borough": "BK",
+      "block": "3811",
+      "n": "42",
+      "mean_lotarea": "1873.2142857142857143",
+      "mean_front": "18.7321428571428571",
+      "mean_floors": "2.0476190476190476",
+      "stratum": "relative_small",
+      "selection_hash": "003d6d44daae780878e3a366debfd39913519e5485587526341d60a7f7104b82",
+      "role": "development"
+    },
+    {
+      "borough": "BK",
+      "block": "5511",
+      "n": "50",
+      "mean_lotarea": "2223.2800000000000000",
+      "mean_front": "23.0034000000000000",
+      "mean_floors": "2.2150000000000000",
+      "stratum": "relative_small",
+      "selection_hash": "0081449ce22d3aef30da6e64b65e0fb91aaf05c26a0a4d272057e83d5907d9e9",
+      "role": "heldout"
+    },
+    {
+      "borough": "BK",
+      "block": "816",
+      "n": "48",
+      "mean_lotarea": "2326.5208333333333333",
+      "mean_front": "23.3335416666666667",
+      "mean_floors": "2.2083333333333333",
+      "stratum": "relative_middle",
+      "selection_hash": "0002663fe88a6fc50bb84c48de054146492d43a6b2954ddd6188e53527601a4d",
+      "role": "development"
+    },
+    {
+      "borough": "BK",
+      "block": "7867",
+      "n": "23",
+      "mean_lotarea": "2343.3913043478260870",
+      "mean_front": "24.6160869565217391",
+      "mean_floors": "2.0543478260869565",
+      "stratum": "relative_middle",
+      "selection_hash": "00d83bd7022c3dfa372c97ea9c950b9fb6393d33edeba72e863b5db5eb0c4dd7",
+      "role": "development"
+    },
+    {
+      "borough": "BK",
+      "block": "8113",
+      "n": "47",
+      "mean_lotarea": "2706.9574468085106383",
+      "mean_front": "22.1240425531914894",
+      "mean_floors": "1.9787234042553191",
+      "stratum": "relative_middle",
+      "selection_hash": "00e76be7884580a0032b3fc2927b5818d400f0a92ab958d40d6bc51aa85de325",
+      "role": "heldout"
+    },
+    {
+      "borough": "BK",
+      "block": "8260",
+      "n": "44",
+      "mean_lotarea": "3428.3636363636363636",
+      "mean_front": "29.2213636363636364",
+      "mean_floors": "1.8334090909090909",
+      "stratum": "relative_large",
+      "selection_hash": "002794534fdd3ef8b83acd6b687ed6d9ee5c22060696d44a3be83659b15e03f4",
+      "role": "development"
+    },
+    {
+      "borough": "BK",
+      "block": "3533",
+      "n": "24",
+      "mean_lotarea": "3335.5000000000000000",
+      "mean_front": "37.0816666666666667",
+      "mean_floors": "2.5416666666666667",
+      "stratum": "relative_large",
+      "selection_hash": "003d52b95faca65565df7517ca669445b361b59dec604a8e259d66fd93cfff79",
+      "role": "development"
+    },
+    {
+      "borough": "BK",
+      "block": "6495",
+      "n": "31",
+      "mean_lotarea": "3989.4838709677419355",
+      "mean_front": "33.5432258064516129",
+      "mean_floors": "2.4516129032258065",
+      "stratum": "relative_large",
+      "selection_hash": "00460d1e0a0859a94a9560fcbb3f24d5619e7b2bea1f57d336e9e21b34e66a99",
+      "role": "heldout"
+    },
+    {
+      "borough": "QN",
+      "block": "793",
+      "n": "18",
+      "mean_lotarea": "2356.8333333333333333",
+      "mean_front": "29.0583333333333333",
+      "mean_floors": "2.1111111111111111",
+      "stratum": "relative_small",
+      "selection_hash": "000be9a30831b657f314ba9d32d81da31ca01ae86432e42d55372a21a03c3d1e",
+      "role": "development"
+    },
+    {
+      "borough": "QN",
+      "block": "3387",
+      "n": "36",
+      "mean_lotarea": "2369.6666666666666667",
+      "mean_front": "23.9658333333333333",
+      "mean_floors": "2.2500000000000000",
+      "stratum": "relative_small",
+      "selection_hash": "001d79adef36b40a2b4f621627d759c146cfc1a50ad08be91d3f1516b4aafd8d",
+      "role": "development"
+    },
+    {
+      "borough": "QN",
+      "block": "9520",
+      "n": "25",
+      "mean_lotarea": "2584.6800000000000000",
+      "mean_front": "27.2968000000000000",
+      "mean_floors": "2.2100000000000000",
+      "stratum": "relative_small",
+      "selection_hash": "001e0fa696ac1634ac233ec5ffcbfbd7bae25e7aff2cb4b138008a3330e6df82",
+      "role": "heldout"
+    },
+    {
+      "borough": "QN",
+      "block": "9452",
+      "n": "13",
+      "mean_lotarea": "3201.9230769230769231",
+      "mean_front": "34.6192307692307692",
+      "mean_floors": "2.6923076923076923",
+      "stratum": "relative_middle",
+      "selection_hash": "0008cc806968233e44023e926353e6d76be971d26991b0903561c641ec5705f6",
+      "role": "development"
+    },
+    {
+      "borough": "QN",
+      "block": "12918",
+      "n": "32",
+      "mean_lotarea": "3865.3125000000000000",
+      "mean_front": "41.5625000000000000",
+      "mean_floors": "1.6575000000000000",
+      "stratum": "relative_middle",
+      "selection_hash": "0061a61a3855d95e7a2bfac0ad91fb5d16f2801349b31ebcb0a6fb309d423045",
+      "role": "development"
+    },
+    {
+      "borough": "QN",
+      "block": "16133",
+      "n": "24",
+      "mean_lotarea": "3072.3750000000000000",
+      "mean_front": "33.2862500000000000",
+      "mean_floors": "2.5208333333333333",
+      "stratum": "relative_middle",
+      "selection_hash": "008ffa3bd3afb1e907f8f437ddaff5162b2cfc2e87edc79ef19d8f52606aa40e",
+      "role": "heldout"
+    },
+    {
+      "borough": "QN",
+      "block": "15625",
+      "n": "13",
+      "mean_lotarea": "9429.1538461538461538",
+      "mean_front": "76.8938461538461538",
+      "mean_floors": "2.3076923076923077",
+      "stratum": "relative_large",
+      "selection_hash": "0009452ae05cc6a235f0d659ed7311c48afc599822ecd346b0937cb4fabdacd9",
+      "role": "development"
+    },
+    {
+      "borough": "QN",
+      "block": "5343",
+      "n": "12",
+      "mean_lotarea": "4833.3333333333333333",
+      "mean_front": "48.3333333333333333",
+      "mean_floors": "2.5000000000000000",
+      "stratum": "relative_large",
+      "selection_hash": "000b2beca8b2523d707bc01595f1c454778560969c806b228c80d2f0808008ed",
+      "role": "development"
+    },
+    {
+      "borough": "QN",
+      "block": "13769",
+      "n": "39",
+      "mean_lotarea": "4403.5897435897435897",
+      "mean_front": "42.4448717948717949",
+      "mean_floors": "1.7864102564102564",
+      "stratum": "relative_large",
+      "selection_hash": "00151d6571f40432d04a996184073adc1afd041f2d5df2051a0ba3555755c78a",
+      "role": "heldout"
+    },
+    {
+      "borough": "SI",
+      "block": "3711",
+      "n": "21",
+      "mean_lotarea": "3621.7142857142857143",
+      "mean_front": "35.5514285714285714",
+      "mean_floors": "2.1428571428571429",
+      "stratum": "relative_small",
+      "selection_hash": "0007e96209c521f05ecb59c9d7cbc4038066e2a137fa51dd9e23be405c856d7e",
+      "role": "development"
+    },
+    {
+      "borough": "SI",
+      "block": "440",
+      "n": "13",
+      "mean_lotarea": "3288.4615384615384615",
+      "mean_front": "43.8461538461538462",
+      "mean_floors": "2.0576923076923077",
+      "stratum": "relative_small",
+      "selection_hash": "002fa587c60a631151aa8394f2b8d273f110ab34e7bf7ce81652c96d3850d678",
+      "role": "development"
+    },
+    {
+      "borough": "SI",
+      "block": "5481",
+      "n": "37",
+      "mean_lotarea": "3549.8648648648648649",
+      "mean_front": "34.8556756756756757",
+      "mean_floors": "2.2162162162162162",
+      "stratum": "relative_small",
+      "selection_hash": "00367db8bd9ef681d9cc39b3fbc0045401a8839ab6905eaa5ca0c78b860a567d",
+      "role": "heldout"
+    },
+    {
+      "borough": "SI",
+      "block": "6821",
+      "n": "29",
+      "mean_lotarea": "4186.2068965517241379",
+      "mean_front": "44.6206896551724138",
+      "mean_floors": "1.6206896551724138",
+      "stratum": "relative_middle",
+      "selection_hash": "0001dfd1eceb1befda1675e5c966db7ca84a0063cc4147ea50fc367165714724",
+      "role": "development"
+    },
+    {
+      "borough": "SI",
+      "block": "1264",
+      "n": "42",
+      "mean_lotarea": "4229.2619047619047619",
+      "mean_front": "41.4166666666666667",
+      "mean_floors": "2.1111904761904762",
+      "stratum": "relative_middle",
+      "selection_hash": "00021da2459491c8385f690b56fcdb153d047d84710b6ec53cc747ba9c3f6fbb",
+      "role": "development"
+    },
+    {
+      "borough": "SI",
+      "block": "1577",
+      "n": "32",
+      "mean_lotarea": "4174.0312500000000000",
+      "mean_front": "39.8075000000000000",
+      "mean_floors": "1.8750000000000000",
+      "stratum": "relative_middle",
+      "selection_hash": "000df8fc709c7374fae3b838587075c0f55c1b8d870f18c44af638fe994ba832",
+      "role": "heldout"
+    },
+    {
+      "borough": "SI",
+      "block": "3076",
+      "n": "15",
+      "mean_lotarea": "5260.7333333333333333",
+      "mean_front": "48.1666666666666667",
+      "mean_floors": "2.0357142857142857",
+      "stratum": "relative_large",
+      "selection_hash": "00a4e0ec535da9e4cbfc62763a0a83857fe7bad946d51bb10fceee7bb1ff40b1",
+      "role": "development"
+    },
+    {
+      "borough": "SI",
+      "block": "870",
+      "n": "41",
+      "mean_lotarea": "18380.780487804878",
+      "mean_front": "101.5670731707317073",
+      "mean_floors": "2.0187500000000000",
+      "stratum": "relative_large",
+      "selection_hash": "00fed976859bb003b2f7d680cef500fd5d30e2ebd36ce8616736e4eff86b9480",
+      "role": "development"
+    },
+    {
+      "borough": "SI",
+      "block": "5329",
+      "n": "21",
+      "mean_lotarea": "4723.8095238095238095",
+      "mean_front": "46.0823809523809524",
+      "mean_floors": "1.2380952380952381",
+      "stratum": "relative_large",
+      "selection_hash": "01508c3e8c78c5f98e3559b9244234dd1675c9e7782973b9fd6107e4e5bd5bc6",
+      "role": "heldout"
+    }
+  ],
+  "screen_sources": [
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27MN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_MN_a776bed6e2e342c349d5.json",
+      "retrieved_utc": "2026-10-22T15:15:37.249076+00:00",
+      "sha256": "06be75303cde9d42a635fd31624b68ff7cf990de68322a66f6bf3f812416abeb",
+      "bytes": 89994,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNWUGExTXR5N0ItRDJ0cmVfVDNvVkNvRzVKWW8---gziqnnLlNz7A6N1AWWjaexMIcYBTXbw--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BX%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_BX_19b39afb1396acae6a14.json",
+      "retrieved_utc": "2026-10-22T15:15:43.450542+00:00",
+      "sha256": "937373f3d7f1f0f9276c227a0b2d41ebcfbd0568a62b417d3258c8c94291a680",
+      "bytes": 282412,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNnZ0NKNFhnODVnb1VCN0dvOXFEdl9zRG5tSUU---gziowBWya_p4sWLld-ijFLN4Yz5x6TA--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27BK%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_BK_99267c63df0d3acb1c93.json",
+      "retrieved_utc": "2026-10-22T15:15:38.667960+00:00",
+      "sha256": "9c2b987f50890f023737825966e23b301d42ca4fdff09256140ea40236277c0d",
+      "bytes": 799749,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTMtYVdKcEx2M3lubWUyMGs3ckU3MUtNU0k3aDQ---gzioVylK-0azxrEwrq9Bwz7OhaUxrZg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27QN%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_QN_aba335c9cca16f7a708c.json",
+      "retrieved_utc": "2026-10-22T15:15:42.604623+00:00",
+      "sha256": "bad2b8d84e43643c29155787324f39a4827ad72645ec286650ee4ab8a0045212",
+      "bytes": 1323375,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTNXcncyUF9ER2QzdV9oZjdGQU5BWVlGYlFvcHM---gzio27n35Ljz5hffR6IIM-TUiqWjSTw--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=borough%2Cblock%2Ccount%28%2A%29+as+n%2Cavg%28lotarea%29+as+mean_lotarea%2Cavg%28lotfront%29+as+mean_front%2Cavg%28numfloors%29+as+mean_floors&%24where=borough%3D%27SI%27+AND+landuse+in%281%2C2%2C3%29+AND+lotarea%3E0+AND+lotfront%3E0+AND+starts_with%28zonedist1%2C%27R%27%29&%24group=borough%2Cblock&%24having=count%28%2A%29%3E%3D12+AND+count%28%2A%29%3C%3D100&%24order=block&%24limit=50000",
+      "file": "screen_SI_4edda3490cd3248366be.json",
+      "retrieved_utc": "2026-10-22T15:15:47.988602+00:00",
+      "sha256": "120aa0eba8a002cff51607b4b8fa0202fb88f80eba979ea15302ddb12b5bc5ff",
+      "bytes": 414794,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuMjUzNjdfM18xNTM2S080SU04enNldzVTYThvZ2pHYThPbTdPbkk---gzirzU9nY_OSO66i_qjMNTAvnwkNUxg--gzip--gzip\"",
+        "Last-Modified": "Mon, 24 Aug 2026 20:20:51 GMT"
+      }
+    }
+  ]
+}

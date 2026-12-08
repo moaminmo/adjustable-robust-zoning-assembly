@@ -1,0 +1,62 @@
+{
+  "standard_development": {
+    "cases": 8,
+    "full_sum_medians_s": 2.735166400008893,
+    "lazy_sum_medians_s": 3.7310596000097576,
+    "time_reduction_fraction": -0.364106988151663,
+    "speedup_ratio": 0.7330803292452739,
+    "full_oracle_calls": 1832,
+    "lazy_oracle_calls": 1318,
+    "oracle_call_reduction_fraction": 0.2805676855895196,
+    "faster_cases": 0,
+    "all_objectives_match": true
+  },
+  "standard_validation": {
+    "cases": 8,
+    "full_sum_medians_s": 3.586118599996553,
+    "lazy_sum_medians_s": 4.971655099994678,
+    "time_reduction_fraction": -0.3863610366928345,
+    "speedup_ratio": 0.7213128279957296,
+    "full_oracle_calls": 1970,
+    "lazy_oracle_calls": 1590,
+    "oracle_call_reduction_fraction": 0.19289340101522845,
+    "faster_cases": 1,
+    "all_objectives_match": true
+  },
+  "fine_development": {
+    "cases": 8,
+    "full_sum_medians_s": 9.111297500006913,
+    "lazy_sum_medians_s": 8.102702399992268,
+    "time_reduction_fraction": 0.11069719762897434,
+    "speedup_ratio": 1.1244763845720913,
+    "full_oracle_calls": 1832,
+    "lazy_oracle_calls": 1213,
+    "oracle_call_reduction_fraction": 0.33788209606986896,
+    "faster_cases": 6,
+    "all_objectives_match": true
+  },
+  "fine_validation": {
+    "cases": 8,
+    "full_sum_medians_s": 10.495353899990732,
+    "lazy_sum_medians_s": 9.701102699997136,
+    "time_reduction_fraction": 0.07567645717923788,
+    "speedup_ratio": 1.0818722597374246,
+    "full_oracle_calls": 1970,
+    "lazy_oracle_calls": 1550,
+    "oracle_call_reduction_fraction": 0.21319796954314718,
+    "faster_cases": 4,
+    "all_objectives_match": true
+  },
+  "metadata_bounds_development": {
+    "cases": 8,
+    "full_sum_medians_s": 2.785663399990881,
+    "lazy_sum_medians_s": 4.3111544999992475,
+    "time_reduction_fraction": -0.5476221929804443,
+    "speedup_ratio": 0.646152532921603,
+    "full_oracle_calls": 1832,
+    "lazy_oracle_calls": 1541,
+    "oracle_call_reduction_fraction": 0.15884279475982532,
+    "faster_cases": 1,
+    "all_objectives_match": true
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "city": "tehran",
+  "site": "narmak",
+  "centre": [
+    51.49,
+    35.735
+  ],
+  "epsg": 32639,
+  "main_figure": true,
+  "accepted": 533,
+  "raw_bbox_rows": 550,
+  "rejected": [],
+  "duplicate_ids": [],
+  "source_feature_memberships": {
+    "Microsoft ML Buildings": 522,
+    "OpenStreetMap": 11
+  },
+  "median_area_sqm": 330.3959778010759,
+  "median_rectangularity": 0.9368494153580383,
+  "empty_after_2m_numerical_offset": 20,
+  "kernel_seconds": [
+    0.15690319999703206,
+    0.1572502999988501,
+    0.15395369999896502
+  ],
+  "median_kernel_seconds": 0.15690319999703206,
+  "raw_path": "data\\raw\\tehran_v2\\narmak.parquet",
+  "provenance": {
+    "command": [
+      "C:\\Program Files\\Python314\\python.exe",
+      "-m",
+      "overturemaps",
+      "download",
+      "--bbox=51.4844436479273,35.730469352034724,51.4955569752573,35.73953039793345",
+      "-f",
+      "geoparquet",
+      "--type",
+      "building",
+      "--release",
+      "2026-10-21.0",
+      "--connect_timeout",
+      "10",
+      "--request_timeout",
+      "30",
+      "-o",
+      "D:\\chatgpt\\zahra_paper\\data\\raw\\tehran_v2\\narmak.parquet"
+    ],
+    "bbox_wgs84": [
+      51.4844436479273,
+      35.730469352034724,
+      51.4955569752573,
+      35.73953039793345
+    ],
+    "release": "2026-10-21.0",
+    "client_version": "1.0.2",
+    "retrieved_utc": "2026-10-22T15:43:15.560824+00:00",
+    "sha256": "4c1b98007a8cde6c41620ddad49daf9a120ea652fc770b07bb869938bb6a77f8",
+    "bytes": 110465,
+    "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+    "license": "ODbL",
+    "feature_provenance": "sources column retained in raw Parquet and processed GeoJSON",
+    "file": "narmak.parquet"
+  }
+}

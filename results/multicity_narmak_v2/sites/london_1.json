@@ -1,0 +1,63 @@
+{
+  "city": "london",
+  "site": "1",
+  "centre": [
+    -0.14,
+    51.54
+  ],
+  "epsg": 27700,
+  "main_figure": true,
+  "accepted": 2015,
+  "raw_bbox_rows": 2153,
+  "rejected": [],
+  "duplicate_ids": [],
+  "source_feature_memberships": {
+    "OpenStreetMap": 1974,
+    "Microsoft ML Buildings": 232
+  },
+  "median_area_sqm": 66.54074365573531,
+  "median_rectangularity": 0.9537818945242661,
+  "empty_after_2m_numerical_offset": 85,
+  "kernel_seconds": [
+    0.6151936000023852,
+    0.604454699998314,
+    0.613341299998865
+  ],
+  "median_kernel_seconds": 0.613341299998865,
+  "raw_path": "data\\raw\\multicity_narmak_v2\\london_1.parquet",
+  "provenance": {
+    "file": "london_1.parquet",
+    "release": "2026-10-21.0",
+    "command": [
+      "C:\\Program Files\\Python314\\python.exe",
+      "-m",
+      "overturemaps",
+      "download",
+      "--bbox=-0.1473880702376059,51.53539221658055,-0.13261048707102058,51.54460736458255",
+      "-f",
+      "geoparquet",
+      "--type",
+      "building",
+      "--release",
+      "2026-10-21.0",
+      "--connect_timeout",
+      "10",
+      "--request_timeout",
+      "30",
+      "-o",
+      "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\london_1.parquet"
+    ],
+    "bbox_wgs84": [
+      -0.1473880702376059,
+      51.53539221658055,
+      -0.13261048707102058,
+      51.54460736458255
+    ],
+    "retrieved_utc": "2026-10-22T15:50:38.138361+00:00",
+    "client_version": "1.0.2",
+    "sha256": "5b326c9641c570e5d1f0f45bf6f3aaffebaeb13a9b0d0ec26e12b7d4eae27e76",
+    "bytes": 407247,
+    "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+    "license": "ODbL"
+  }
+}

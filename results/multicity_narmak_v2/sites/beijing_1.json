@@ -1,0 +1,63 @@
+{
+  "city": "beijing",
+  "site": "1",
+  "centre": [
+    116.39,
+    39.93
+  ],
+  "epsg": 32650,
+  "main_figure": true,
+  "accepted": 1996,
+  "raw_bbox_rows": 2053,
+  "rejected": [],
+  "duplicate_ids": [],
+  "source_feature_memberships": {
+    "OpenStreetMap": 106,
+    "doi:10.5281/zenodo.8174931": 1890
+  },
+  "median_area_sqm": 53.77194648431845,
+  "median_rectangularity": 0.9986518746984757,
+  "empty_after_2m_numerical_offset": 457,
+  "kernel_seconds": [
+    0.4577643000011449,
+    0.4708678999959375,
+    0.4563276000044425
+  ],
+  "median_kernel_seconds": 0.4577643000011449,
+  "raw_path": "data\\raw\\multicity_narmak_v2\\beijing_1.parquet",
+  "provenance": {
+    "file": "beijing_1.parquet",
+    "release": "2026-10-21.0",
+    "command": [
+      "C:\\Program Files\\Python314\\python.exe",
+      "-m",
+      "overturemaps",
+      "download",
+      "--bbox=116.38410836852779,39.92546437144983,116.3958908644787,39.93453533952116",
+      "-f",
+      "geoparquet",
+      "--type",
+      "building",
+      "--release",
+      "2026-10-21.0",
+      "--connect_timeout",
+      "10",
+      "--request_timeout",
+      "30",
+      "-o",
+      "D:\\chatgpt\\zahra_paper\\data\\raw\\multicity_narmak_v2\\beijing_1.parquet"
+    ],
+    "bbox_wgs84": [
+      116.38410836852779,
+      39.92546437144983,
+      116.3958908644787,
+      39.93453533952116
+    ],
+    "retrieved_utc": "2026-10-22T15:50:22.472770+00:00",
+    "client_version": "1.0.2",
+    "sha256": "4a4e53fb96ddb55f0d51e831d010c487fad185f6ded1f9023ad052706ef213d7",
+    "bytes": 266683,
+    "source": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/",
+    "license": "ODbL"
+  }
+}

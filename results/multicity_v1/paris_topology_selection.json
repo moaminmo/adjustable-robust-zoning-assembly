@@ -1,0 +1,60 @@
+{
+  "selection": "Three sections per commune, size 30..120, lowest SHA256(paris-topology-v1:source:section); before timing/counts",
+  "scope": "Section-boundary-limited computational test, not city policy sample",
+  "sections": [
+    {
+      "key": "paris_75103_AI",
+      "section": "AI",
+      "source": "paris_75103.parcelles.geojson",
+      "raw_features": 91
+    },
+    {
+      "key": "paris_75103_AN",
+      "section": "AN",
+      "source": "paris_75103.parcelles.geojson",
+      "raw_features": 105
+    },
+    {
+      "key": "paris_75103_AO",
+      "section": "AO",
+      "source": "paris_75103.parcelles.geojson",
+      "raw_features": 50
+    },
+    {
+      "key": "paris_75114_DO",
+      "section": "DO",
+      "source": "paris_75114.parcelles.geojson",
+      "raw_features": 101
+    },
+    {
+      "key": "paris_75114_DR",
+      "section": "DR",
+      "source": "paris_75114.parcelles.geojson",
+      "raw_features": 86
+    },
+    {
+      "key": "paris_75114_BL",
+      "section": "BL",
+      "source": "paris_75114.parcelles.geojson",
+      "raw_features": 71
+    },
+    {
+      "key": "paris_75118_CC",
+      "section": "CC",
+      "source": "paris_75118.parcelles.geojson",
+      "raw_features": 43
+    },
+    {
+      "key": "paris_75118_BV",
+      "section": "BV",
+      "source": "paris_75118.parcelles.geojson",
+      "raw_features": 109
+    },
+    {
+      "key": "paris_75118_CN",
+      "section": "CN",
+      "source": "paris_75118.parcelles.geojson",
+      "raw_features": 56
+    }
+  ]
+}
